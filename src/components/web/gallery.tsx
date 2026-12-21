@@ -40,7 +40,7 @@ export function Gallery({ photos, title }: { photos: PublicPhoto[]; title: strin
         <button
           type="button"
           onClick={() => open(0)}
-          className="relative aspect-[4/3] cursor-zoom-in overflow-hidden rounded-lg bg-sand sm:col-span-2 sm:row-span-2 sm:aspect-auto sm:min-h-[26rem] sm:rounded-r-none"
+          className={`relative aspect-[4/3] cursor-zoom-in overflow-hidden rounded-lg bg-sand sm:row-span-2 sm:aspect-auto sm:min-h-[26rem] ${tiles.length ? "sm:col-span-2 sm:rounded-r-none" : "sm:col-span-4"}`}
           aria-label={`Zvětšit: ${alt(0)}`}
         >
           <Image src={photos[0].src} alt={alt(0)} fill priority sizes="(min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-500 hover:scale-[1.02]" />
@@ -48,12 +48,21 @@ export function Gallery({ photos, title }: { photos: PublicPhoto[]; title: strin
         {tiles.map((p, k) => {
           const i = k + 1;
           const last = i === 4 && photos.length > 5;
+          // Méně než 5 fotek: dlaždice se roztáhnou, aby v mřížce nezůstala díra.
+          const span =
+            tiles.length === 1
+              ? "sm:col-span-2 sm:row-span-2 sm:aspect-auto sm:rounded-r-lg"
+              : tiles.length === 2
+                ? "sm:col-span-2 sm:aspect-auto"
+                : tiles.length === 3 && i === 3
+                  ? "sm:col-span-2 sm:aspect-auto sm:rounded-br-lg"
+                  : "";
           return (
             <button
               key={p.src + i}
               type="button"
               onClick={() => open(i)}
-              className={`relative hidden aspect-[4/3] cursor-zoom-in overflow-hidden bg-sand sm:block ${i === 2 ? "sm:rounded-tr-lg" : ""} ${i === 4 ? "sm:rounded-br-lg" : ""}`}
+              className={`relative hidden aspect-[4/3] cursor-zoom-in overflow-hidden bg-sand sm:block ${i === 2 || (tiles.length === 2 && i === 1) ? "sm:rounded-tr-lg" : ""} ${i === 4 || (tiles.length === 2 && i === 2) ? "sm:rounded-br-lg" : ""} ${span}`}
               aria-label={last ? `Zobrazit všech ${photos.length} fotek` : `Zvětšit: ${alt(i)}`}
             >
               <Image src={p.src} alt={alt(i)} fill sizes="25vw" className="object-cover transition-transform duration-500 hover:scale-[1.03]" />

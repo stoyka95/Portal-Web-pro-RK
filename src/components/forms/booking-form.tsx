@@ -20,6 +20,12 @@ export function BookingForm({ slug }: { slug: string }) {
   const [slot, setSlot] = useState<string | null>(state.values?.start ?? null);
   const [reloadKey, setReloadKey] = useState(0);
   const strip = useRef<HTMLDivElement>(null);
+  const [edges, setEdges] = useState({ start: true, end: false });
+  const measure = () => {
+    const el = strip.current;
+    if (!el) return;
+    setEdges({ start: el.scrollLeft < 12, end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 12 });
+  };
 
   useEffect(() => {
     let alive = true;
@@ -31,6 +37,12 @@ export function BookingForm({ slug }: { slug: string }) {
       alive = false;
     };
   }, [slug, reloadKey, state.errors?.start]);
+
+  // Po načtení termínů zjisti, jestli jde pás dní posunout.
+  useEffect(() => {
+    const id = requestAnimationFrame(measure);
+    return () => cancelAnimationFrame(id);
+  }, [load]);
 
   const byDay = useMemo(() => {
     const map = new Map<string, string[]>();
@@ -77,7 +89,7 @@ export function BookingForm({ slug }: { slug: string }) {
           </p>
         ) : (
           <div className="relative">
-            <div ref={strip} className="-mx-1 flex snap-x gap-2 overflow-x-auto scroll-smooth px-1 pt-1 pb-2 [scrollbar-width:none]" role="tablist" aria-label="Dny">
+            <div ref={strip} onScroll={measure} className="-mx-1 flex snap-x gap-2 overflow-x-auto scroll-smooth px-1 pt-1 pb-2 [scrollbar-width:none]" role="tablist" aria-label="Dny">
               {days.map((d) => {
                 const first = byDay.get(d)![0];
                 const on = d === activeDay;
@@ -100,8 +112,21 @@ export function BookingForm({ slug }: { slug: string }) {
                 );
               })}
             </div>
-            {days.length > 4 ? (
-              <div className="pointer-events-none absolute inset-y-1 -right-1 hidden items-center sm:flex">
+            {days.length > 4 && !edges.start ? (
+              <div className="pointer-events-none absolute inset-y-1 -left-1 flex items-center">
+                <button
+                  type="button"
+                  onClick={() => scroll(-1)}
+                  aria-label="Předchozí dny"
+                  className="pointer-events-auto grid size-8 cursor-pointer place-items-center rounded-full bg-surface shadow-card ring-1 ring-line hover:ring-ink/40"
+                >
+                  <Chevron flip />
+                </button>
+                <span className="h-full w-8 bg-gradient-to-r from-surface to-transparent" />
+              </div>
+            ) : null}
+            {days.length > 4 && !edges.end ? (
+              <div className="pointer-events-none absolute inset-y-1 -right-1 flex items-center">
                 <span className="h-full w-8 bg-gradient-to-l from-surface to-transparent" />
                 <button
                   type="button"
@@ -182,9 +207,9 @@ function Step({ n, children }: { n: number; children: ReactNode }) {
   );
 }
 
-function Chevron() {
+function Chevron({ flip = false }: { flip?: boolean }) {
   return (
-    <svg viewBox="0 0 20 20" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+    <svg viewBox="0 0 20 20" className={`size-4 ${flip ? "rotate-180" : ""}`} fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
       <path d="M8 5l5 5-5 5" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );

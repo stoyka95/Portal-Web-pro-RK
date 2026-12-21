@@ -48,14 +48,14 @@ export async function SiteFooter() {
   const tel = phone ? `tel:${phone.replace(/\s/g, "")}` : null;
 
   return (
-    <footer className="pt-16 pb-3 print:hidden">
+    <footer className="pt-12 pb-3 print:hidden">
       <Container>
         <div className="overflow-hidden rounded-card bg-primary-deep text-on-primary">
           {/* Výzva k akci */}
-          <div className="flex flex-col gap-6 border-b border-on-primary/10 p-8 sm:p-12 lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex flex-col gap-4 border-b border-on-primary/10 px-6 py-6 sm:px-10 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-xl">
-              <p className="text-xs font-semibold tracking-[0.18em] text-on-primary/60 uppercase">Prodáváte nebo pronajímáte?</p>
-              <p className="mt-2 font-serif text-3xl leading-tight sm:text-4xl">Odhad ceny vaší nemovitosti do 48 hodin, zdarma.</p>
+              <p className="text-[11px] font-semibold tracking-[0.16em] text-on-primary/60 uppercase">Prodáváte nebo pronajímáte?</p>
+              <p className="mt-1 font-serif text-xl leading-snug sm:text-2xl">Odhad ceny vaší nemovitosti do 48 hodin, zdarma.</p>
             </div>
             <div className="flex flex-wrap items-center gap-3">
               <Link href="/prodat-nemovitost#odhad-formular" className={buttonClass("accent", "", true)}>
@@ -72,15 +72,15 @@ export async function SiteFooter() {
           </div>
 
           {/* Odkazy a kontakty */}
-          <div className="grid gap-10 p-8 sm:grid-cols-2 sm:p-12 lg:grid-cols-[1.3fr_repeat(3,1fr)]">
-            <div>
-              <p className="font-serif text-3xl">
+          <div className="grid grid-cols-2 gap-x-6 gap-y-8 px-6 py-8 sm:grid-cols-3 sm:px-10 lg:grid-cols-[1.4fr_repeat(4,1fr)] lg:gap-6">
+            <div className="col-span-2 sm:col-span-3 lg:col-span-1">
+              <p className="font-serif text-xl">
                 Dvorek <span className="text-[#f0a184]">&amp;</span> Klíč
               </p>
-              <p className="mt-3 max-w-xs text-sm leading-relaxed text-on-primary/75">
+              <p className="mt-2 max-w-xs text-[13px] leading-relaxed text-on-primary/70">
                 Prodej a pronájem bytů, domů a pozemků. Každou nemovitost známe osobně a ke každé řekneme i to nepříjemné dřív, než to zjistíte sami.
               </p>
-              <ul className="mt-6 space-y-2.5 text-sm">
+              <ul className="mt-4 space-y-1.5 text-[13px]">
                 {tel ? (
                   <li className="flex items-center gap-3">
                     <PhoneIcon />
@@ -105,8 +105,8 @@ export async function SiteFooter() {
             </div>
             {COLUMNS.map((col) => (
               <nav key={col.title} aria-label={col.title}>
-                <p className="text-xs font-semibold tracking-[0.18em] text-on-primary/60 uppercase">{col.title}</p>
-                <ul className="mt-4 space-y-2.5 text-sm">
+                <p className="text-[11px] font-semibold tracking-[0.16em] text-on-primary/55 uppercase">{col.title}</p>
+                <ul className="mt-3 space-y-1.5 text-[13px]">
                   {col.links.map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-on-primary/85 transition-colors hover:text-on-primary hover:underline underline-offset-4">
@@ -117,38 +117,29 @@ export async function SiteFooter() {
                 </ul>
               </nav>
             ))}
+            <div>
+              <p className="text-[11px] font-semibold tracking-[0.16em] text-on-primary/55 uppercase">Pobočky</p>
+              <ul className="mt-3 space-y-3 text-[13px]">
+                {branches.map((b) => (
+                  <li key={b.name}>
+                    <address className="not-italic">
+                      <p className="font-semibold">{b.name}</p>
+                      {b.address ? <p className="text-on-primary/70">{b.address}</p> : null}
+                      {b.phone ? (
+                        <a href={`tel:${b.phone.replace(/\s/g, "")}`} className="text-on-primary/85 hover:underline">
+                          {b.phone}
+                        </a>
+                      ) : null}
+                    </address>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
 
-          {/* Pobočky */}
-          {branches.length ? (
-            <div className="grid gap-3 px-8 pb-8 sm:grid-cols-2 sm:px-12 sm:pb-12 lg:grid-cols-3">
-              {branches.map((b) => (
-                <address key={b.name} className="rounded-2xl bg-on-primary/5 p-5 text-sm not-italic ring-1 ring-on-primary/10">
-                  <p className="flex items-center gap-2 font-semibold">
-                    <PinIcon />
-                    {b.name}
-                  </p>
-                  {b.address ? <p className="mt-2 text-on-primary/75">{b.address}</p> : null}
-                  <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
-                    {b.phone ? (
-                      <a href={`tel:${b.phone.replace(/\s/g, "")}`} className="hover:underline">
-                        {b.phone}
-                      </a>
-                    ) : null}
-                    {b.email ? (
-                      <a href={`mailto:${b.email}`} className="text-on-primary/75 hover:text-on-primary hover:underline">
-                        {b.email}
-                      </a>
-                    ) : null}
-                  </p>
-                </address>
-              ))}
-            </div>
-          ) : null}
-
           {/* Právní řádek */}
-          <div className="flex flex-col gap-3 border-t border-on-primary/10 px-8 py-6 text-xs text-on-primary/65 sm:px-12 lg:flex-row lg:items-center lg:justify-between">
-            <p>
+          <div className="flex flex-col gap-2 border-t border-on-primary/10 px-6 py-4 text-[11px] text-on-primary/55 sm:px-10 lg:flex-row lg:items-center lg:justify-between lg:gap-6">
+            <p className="max-w-3xl">
               © {new Date().getFullYear()} {agency.name}
               {agency.ico ? ` · IČO ${agency.ico}` : ""} · Realitní zprostředkovatel podle zákona č. 39/2020 Sb., pojištěný pro případ odpovědnosti za škodu.
             </p>
@@ -194,14 +185,6 @@ function ClockIcon() {
     <svg viewBox="0 0 20 20" className={icon} fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
       <circle cx="10" cy="10" r="7.5" />
       <path d="M10 6v4l2.5 2" strokeLinecap="round" />
-    </svg>
-  );
-}
-function PinIcon() {
-  return (
-    <svg viewBox="0 0 20 20" className={icon} fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
-      <path d="M10 17.5s-5.5-5-5.5-9a5.5 5.5 0 0 1 11 0c0 4-5.5 9-5.5 9z" />
-      <circle cx="10" cy="8.5" r="1.8" />
     </svg>
   );
 }

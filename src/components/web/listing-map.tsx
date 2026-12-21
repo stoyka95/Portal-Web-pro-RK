@@ -157,7 +157,7 @@ export function ListingMap({ pins, total, children }: Props) {
   }, []);
 
   return (
-    <div className="relative h-[calc(100dvh-10rem)] min-h-[30rem] overflow-hidden border-y border-line bg-sand sm:mx-3 sm:rounded-card sm:border lg:mx-4">
+    <div className="relative h-[calc(100dvh-10rem)] min-h-[30rem] overflow-hidden rounded-card border border-line bg-sand">
       <div className="absolute inset-0">
         <div ref={el} className="h-full w-full" role="region" aria-label="Mapa nabídek (přibližné polohy)" />
       </div>

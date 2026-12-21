@@ -186,7 +186,7 @@ async function ListingResults({ offerType, category, city, searchParams }: Props
         </div>
       </Container>
       {view === "mapa" ? (
-        <div className="mt-4">
+        <Container className="mt-4">
           <ListingMap pins={pins} total={result.total}>
             {result.items.length === 0 ? (
               <p className="p-4 text-sm text-muted">Filtru neodpovídá žádná nabídka.</p>
@@ -201,10 +201,8 @@ async function ListingResults({ offerType, category, city, searchParams }: Props
             )}
             {pagination}
           </ListingMap>
-          <Container>
-            <WatchdogInline offerType={offerType} category={category} filters={filters} />
-          </Container>
-        </div>
+          <WatchdogInline offerType={offerType} category={category} filters={filters} />
+        </Container>
       ) : (
         <Container>
           {list}

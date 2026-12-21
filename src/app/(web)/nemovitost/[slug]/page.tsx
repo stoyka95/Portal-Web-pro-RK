@@ -124,9 +124,10 @@ async function Detail({ l }: { l: PublicListingDetail }) {
           ]}
         />
         <div className="mt-5 flex flex-wrap items-start justify-between gap-4">
-          <div>
+          <div className="min-w-0 flex-1 basis-full">
             <ListingBadges listing={l} />
-            <h1 className="mt-3 text-3xl sm:text-5xl">{l.title}</h1>
+            {/* Bez vyvažování řádků: nadpis využije celou šířku karty. */}
+            <h1 className="mt-3 text-3xl [text-wrap:pretty] sm:text-4xl lg:text-5xl">{l.title}</h1>
             <p className="mt-2 text-muted">
               {location}
               {l.region ? `, ${l.region}` : ""} · č. {l.refCode}
