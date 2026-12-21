@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useRef, useState, useTransition, type ReactNode } from "react";
+import { addTransitionType, useEffect, useRef, useState, useTransition, type ReactNode } from "react";
 import {
   CONDITIONS,
   CONSTRUCTIONS,
@@ -32,7 +32,11 @@ function useFilterUrl() {
     mutate(next);
     next.delete("strana");
     const qs = next.toString();
-    startTransition(() => router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false }));
+    startTransition(() => {
+      // Změna filtru není přechod na jinou stránku: obsah se neprolíná.
+      addTransitionType("filter");
+      router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+    });
   };
   const setValue = (key: string, value: string) => push((p) => (value ? p.set(key, value) : p.delete(key)));
   const toggle = (key: string, value: string) =>

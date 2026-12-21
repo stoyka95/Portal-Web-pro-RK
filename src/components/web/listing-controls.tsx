@@ -1,6 +1,7 @@
 "use client";
 
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { addTransitionType, startTransition } from "react";
 import { SORTS } from "@/lib/filters";
 
 const VIEWS = [
@@ -21,7 +22,10 @@ export function ListingControls() {
     else next.delete(key);
     if (key === "razeni") next.delete("strana");
     const qs = next.toString();
-    router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+    startTransition(() => {
+      addTransitionType("filter");
+      router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+    });
   };
 
   const view = params.get("zobrazeni") ?? "";

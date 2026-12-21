@@ -327,3 +327,33 @@
     transform: none !important;
   }
 }
+
+/* Přechody mezi stránkami (View Transitions): starý obsah rychle zmizí, nový se jemně zvedne a objeví. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 160ms;
+}
+::view-transition-old(.page-out) {
+  animation: rk-page-out 120ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+::view-transition-new(.page-in) {
+  animation: rk-page-in 240ms cubic-bezier(0.2, 0.7, 0.2, 1) 60ms both;
+}
+@keyframes rk-page-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes rk-page-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
