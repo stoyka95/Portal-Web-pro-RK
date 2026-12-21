@@ -53,7 +53,7 @@ export default async function Page({ params }: Props) {
       <Container className="mt-4 sm:mt-6">
         <Card as="section" tone="sand" aria-labelledby="nabidky" className="p-4 sm:p-8">
           <SectionHeading id="nabidky" eyebrow="Nabídky" title={`Co má ${m.name.split(" ")[0]} v nabídce`} />
-          {listings.length ? <PropertyGrid items={listings} /> : <EmptyState title="Zrovna nic v nabídce">Zavolejte – nové nabídky často přidáváme dřív, než se dostanou na web.</EmptyState>}
+          {listings.length ? <PropertyGrid items={listings} /> : <EmptyState title="Zrovna nic v nabídce" icon="home">Zavolejte – nové nabídky často přidáváme dřív, než se dostanou na web.</EmptyState>}
         </Card>
       </Container>
     </>

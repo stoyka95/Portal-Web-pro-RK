@@ -49,7 +49,7 @@ export function CompareView() {
 
   if (!key || (items && items.length < 2))
     return (
-      <EmptyState title="Vyberte aspoň dvě nabídky">
+      <EmptyState title="Vyberte aspoň dvě nabídky" icon="compare">
         <p>Uložte si nabídky srdíčkem a v oblíbených zaškrtněte, které chcete porovnat.</p>
         <Link href="/oblibene" className={buttonClass("primary", "mt-6")}>
           Přejít na oblíbené

@@ -6,16 +6,21 @@ import type { PublicListingSummary } from "@/server/public/types";
 import { ListingBadges } from "./badges";
 import { CardPhotos } from "./card-photos";
 import { FavoriteButton } from "./favorite-button";
-import { Tilt } from "@/components/motion/tilt";
 import { Reveal } from "@/components/motion/reveal";
 
-export function listingFacts(l: Pick<PublicListingSummary, "category" | "subtype" | "usableArea" | "plotArea">): string[] {
+export function listingFacts(
+  l: Pick<
+    PublicListingSummary,
+    "category" | "subtype" | "usableArea" | "plotArea"
+  >,
+): string[] {
   const facts: string[] = [];
   if (l.category === "flat" && l.subtype) facts.push(l.subtype);
   else if (l.subtype) facts.push(subtypeLabel[l.subtype] ?? l.subtype);
   else facts.push(categoryLabel[l.category].toLowerCase());
   if (l.usableArea) facts.push(formatArea(l.usableArea));
-  if (l.plotArea && l.category !== "flat") facts.push(`pozemek ${formatArea(l.plotArea)}`);
+  if (l.plotArea && l.category !== "flat")
+    facts.push(`pozemek ${formatArea(l.plotArea)}`);
   return facts;
 }
 
@@ -31,73 +36,161 @@ export function PropertyCard({
   /** Náhled v administraci: bez odkazu a bez oblíbených. */
   preview?: boolean;
 }) {
-  const perM2 = listing.category !== "land" ? pricePerM2(listing.priceCzk, listing.usableArea) : pricePerM2(listing.priceCzk, listing.plotArea);
+  const perM2 =
+    listing.category !== "land"
+      ? pricePerM2(listing.priceCzk, listing.usableArea)
+      : pricePerM2(listing.priceCzk, listing.plotArea);
   const location = [listing.city, listing.district].filter(Boolean).join(" – ");
   if (layout === "compact") {
     const photo = listing.photos[0];
     return (
       <article className="group/card relative flex gap-3 rounded-2xl p-2 transition-colors hover:bg-surface-muted">
         <div className="relative aspect-[4/3] w-28 shrink-0 overflow-hidden rounded-xl bg-sand">
-          {photo ? <Image src={photo.src} alt="" fill sizes="112px" className="object-cover" /> : null}
+          {photo ? (
+            <Image
+              src={photo.src}
+              alt=""
+              fill
+              sizes="112px"
+              className="object-cover"
+            />
+          ) : null}
         </div>
         <div className="min-w-0 py-0.5">
-          <p className="font-semibold">{formatPrice(listing.priceCzk, listing.priceNote, listing.offerType)}</p>
+          <p className="font-semibold">
+            {formatPrice(
+              listing.priceCzk,
+              listing.priceNote,
+              listing.offerType,
+            )}
+          </p>
           <h3 className="mt-0.5 line-clamp-2 font-sans text-sm leading-snug tracking-normal">
-            <Link href={`/nemovitost/${listing.slug}`} className="after:absolute after:inset-0 hover:text-primary">
+            <Link
+              href={`/nemovitost/${listing.slug}`}
+              className="after:absolute after:inset-0 hover:text-primary"
+            >
               {listing.title}
             </Link>
           </h3>
-          <p className="mt-1 truncate text-xs text-muted">{[location, ...listingFacts(listing).slice(1)].join(" · ")}</p>
+          <p className="mt-1 truncate text-xs text-muted">
+            {[location, ...listingFacts(listing).slice(1)].join(" · ")}
+          </p>
         </div>
       </article>
     );
   }
   return (
     <article
-      className={`card card-hover group/card relative h-full p-2.5 ${layout === "row" ? "grid gap-5 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]" : "flex flex-col"}`}
+      className={`card card-hover group/card relative h-full p-2.5 ${layout === "row" ? "grid gap-2 sm:grid-cols-[17rem_minmax(0,1fr)] sm:gap-5 lg:grid-cols-[21rem_minmax(0,1fr)]" : "flex flex-col"}`}
     >
       <div className="relative">
-        <CardPhotos photos={listing.photos} title={listing.title} priority={priority} />
+        <CardPhotos
+          photos={listing.photos}
+          title={listing.title}
+          priority={priority}
+        />
         <div className="pointer-events-none absolute inset-x-3 top-3 flex items-start justify-between gap-2">
           <ListingBadges listing={listing} />
-          {preview ? null : <FavoriteButton slug={listing.slug} title={listing.title} className="pointer-events-auto ml-auto" />}
+          {preview ? null : (
+            <FavoriteButton
+              slug={listing.slug}
+              title={listing.title}
+              className="pointer-events-auto ml-auto"
+            />
+          )}
         </div>
       </div>
-      <div className={layout === "row" ? "self-center p-3 sm:p-4" : "flex flex-1 flex-col px-3 pb-3 pt-4"}>
-        <p className="text-xs font-medium uppercase tracking-wider text-muted">{location}</p>
-        <h3 className="mt-1.5 text-lg leading-snug">
+      <div
+        className={
+          layout === "row"
+            ? "flex flex-col px-3 pb-3 pt-2 sm:py-4 sm:pl-0 sm:pr-4"
+            : "flex flex-1 flex-col px-3 pb-3 pt-4"
+        }
+      >
+        <p className="text-xs font-medium uppercase tracking-wider text-muted">
+          {location}
+        </p>
+        <h3
+          className={`mt-1.5 leading-snug ${layout === "row" ? "text-lg sm:text-xl" : "text-lg"}`}
+        >
           {preview ? (
             listing.title
           ) : (
-            <Link href={`/nemovitost/${listing.slug}`} className="hover:text-primary hover:underline underline-offset-4">
+            <Link
+              href={`/nemovitost/${listing.slug}`}
+              className="hover:text-primary hover:underline underline-offset-4"
+            >
               {listing.title}
             </Link>
           )}
         </h3>
-        <ul className="mt-3 flex flex-wrap gap-1.5 text-xs" aria-label="Parametry">
+        <ul
+          className="mt-3 flex flex-wrap gap-1.5 text-xs"
+          aria-label="Parametry"
+        >
           {listingFacts(listing).map((f) => (
-            <li key={f} className="rounded-full bg-surface-muted px-2.5 py-1 ring-1 ring-line">
+            <li
+              key={f}
+              className="rounded-full bg-surface-muted px-2.5 py-1 ring-1 ring-line"
+            >
               {f}
             </li>
           ))}
         </ul>
         <p className="mt-auto flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 pt-4">
-          <span className="font-serif text-xl text-primary">{formatPrice(listing.priceCzk, listing.priceNote, listing.offerType)}</span>
-          {perM2 && listing.offerType === "sale" ? <span className="text-xs text-muted">{perM2}</span> : null}
+          <span className="font-serif text-xl text-primary">
+            {formatPrice(
+              listing.priceCzk,
+              listing.priceNote,
+              listing.offerType,
+            )}
+          </span>
+          {perM2 && listing.offerType === "sale" ? (
+            <span className="text-xs text-muted">{perM2}</span>
+          ) : null}
         </p>
+        {layout === "row" && !preview ? (
+          <p className="mt-3 hidden items-center gap-2 border-t border-line pt-3 text-sm font-medium text-primary sm:flex">
+            <Link
+              href={`/nemovitost/${listing.slug}`}
+              tabIndex={-1}
+              aria-hidden="true"
+              className="inline-flex items-center gap-2 hover:underline underline-offset-4"
+            >
+              Zobrazit detail
+              <svg
+                viewBox="0 0 20 20"
+                className="size-4 transition-transform group-hover/card:translate-x-[3px]"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                aria-hidden="true"
+              >
+                <path d="M4 10h11M11 5l5 5-5 5" />
+              </svg>
+            </Link>
+            <span className="ml-auto text-xs font-normal text-muted">
+              č. {listing.refCode}
+            </span>
+          </p>
+        ) : null}
       </div>
     </article>
   );
 }
 
-export function PropertyGrid({ items, priorityFirst = false }: { items: PublicListingSummary[]; priorityFirst?: boolean }) {
+export function PropertyGrid({
+  items,
+  priorityFirst = false,
+}: {
+  items: PublicListingSummary[];
+  priorityFirst?: boolean;
+}) {
   return (
     <ul className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
       {items.map((l, i) => (
         <Reveal as="li" key={l.slug} index={i}>
-          <Tilt className="h-full">
-            <PropertyCard listing={l} priority={priorityFirst && i < 3} />
-          </Tilt>
+          <PropertyCard listing={l} priority={priorityFirst && i < 3} />
         </Reveal>
       ))}
     </ul>

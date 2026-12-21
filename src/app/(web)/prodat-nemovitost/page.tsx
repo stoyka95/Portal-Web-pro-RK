@@ -39,12 +39,12 @@ export default async function Page() {
       />
       <Container className="mt-4 grid gap-4 sm:mt-6 sm:gap-6 lg:grid-cols-12">
         <div className="grid gap-4 sm:gap-6 lg:col-span-7">
-          <div className="grid gap-4 sm:grid-cols-3 sm:gap-6">
+          <div className="grid grid-cols-3 gap-2 sm:gap-6">
             {PROMISES.map((p, i) => (
               <Reveal key={p.l} index={i}>
-                <Card tone={i === 0 ? "dark" : i === 1 ? "sage" : "sand"} className="h-full p-6">
-                  <p className="font-serif text-5xl">{p.n}</p>
-                  <p className={`mt-2 text-sm ${i === 0 ? "opacity-85" : "text-muted"}`}>{p.l}</p>
+                <Card tone={i === 0 ? "dark" : i === 1 ? "sage" : "sand"} className="h-full p-4 sm:p-6">
+                  <p className="font-serif text-3xl sm:text-5xl">{p.n}</p>
+                  <p className={`mt-2 text-xs sm:text-sm ${i === 0 ? "opacity-85" : "text-muted"}`}>{p.l}</p>
                 </Card>
               </Reveal>
             ))}

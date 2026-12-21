@@ -24,3 +24,13 @@ export function plural(n: number, one: string, few: string, many: string): strin
   if (n >= 2 && n <= 4) return few;
   return many;
 }
+
+/**
+ * Česká typografie v krátkých textech (názvy nabídek): číslo se nezalomí od jednotky
+ * a jednopísmenná předložka nezůstane na konci řádku. Používá nezlomitelnou mezeru.
+ */
+export function typo(text: string): string {
+  return text
+    .replace(/(\d) (m²|m2|Kč|ha|km|min|%)/g, "$1\u00a0$2")
+    .replace(/(^|[\s(])([kKsSvVzZoOuUiIaA]) /g, "$1$2\u00a0");
+}

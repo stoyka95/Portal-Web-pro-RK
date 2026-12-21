@@ -63,8 +63,8 @@ export function ListingPage({ offerType, category, city, searchParams }: Props) 
       <Breadcrumbs items={crumbs} />
       <h1 className="mt-4 text-3xl sm:text-5xl">{listingHeading(offerType, category, city)}</h1>
       <p className="mt-3 max-w-2xl text-muted">{landingIntro(offerType, category, city)}</p>
-      <nav aria-label="Kategorie" className="mt-6">
-        <ul className="flex flex-wrap gap-2 text-sm">
+      <nav aria-label="Kategorie" className="-mx-6 mt-6 overflow-x-auto px-6 [scrollbar-width:none] sm:mx-0 sm:px-0">
+        <ul className="flex gap-2 text-sm whitespace-nowrap sm:flex-wrap">
           {[undefined, ...categories].map((c) => {
             const active = c === category;
             return (

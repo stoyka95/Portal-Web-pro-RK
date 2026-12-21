@@ -2,7 +2,7 @@ import "server-only";
 import { cacheLife, cacheTag } from "next/cache";
 import { and, asc, desc, eq, gte, inArray, isNotNull, lte, ne, sql, type SQL } from "drizzle-orm";
 import { FEATURES, type ListingFilters } from "@/lib/filters";
-import { formatPrice } from "@/lib/format";
+import { formatPrice, typo } from "@/lib/format";
 import { slugify } from "@/lib/slug";
 import { getDb } from "@/server/db/client";
 import { appUsers, properties, propertyMedia, propertyPriceHistory } from "@/server/db/generated/schema";
@@ -109,7 +109,7 @@ function toSummary(row: SummaryRow, photos: PublicPhoto[], discounted: boolean, 
     category: row.category,
     subtype: row.subtype,
     status: row.status,
-    title: row.title,
+    title: typo(row.title),
     city: row.city,
     district: row.district,
     priceCzk: row.priceCzk,

@@ -79,7 +79,7 @@
   }
   .card-hover:hover,
   .card-hover:focus-within {
-    transform: translateY(-4px);
+    transform: translateY(-3px);
     box-shadow: var(--rk-shadow-hover);
   }
 
@@ -275,12 +275,14 @@
     transform-style: preserve-3d;
   }
 
+  /* Jemné přiblížení jen u právě viditelné fotky; každý snímek má vlastní ořez. */
   .photo-zoom img {
-    transition: transform 700ms var(--rk-ease);
+    transition: transform 900ms var(--rk-ease);
+    will-change: transform;
   }
   .photo-zoom:hover img,
   .photo-zoom:focus-within img {
-    transform: scale(1.05);
+    transform: scale(1.035);
   }
 }
 

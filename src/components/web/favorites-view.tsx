@@ -29,14 +29,14 @@ export function FavoritesView() {
 
   if (!key)
     return (
-      <EmptyState title="Zatím nemáte nic uloženého">
+      <EmptyState title="Zatím nemáte nic uloženého" icon="heart">
         <p>Klikněte na srdíčko u nabídky a najdete ji tady. Ukládá se jen ve vašem prohlížeči, bez registrace.</p>
         <Link href="/prodej" className={buttonClass("primary", "mt-6")}>
           Prohlédnout nabídky
         </Link>
       </EmptyState>
     );
-  if (error) return <EmptyState title="Oblíbené se nepodařilo načíst">Zkuste prosím stránku obnovit.</EmptyState>;
+  if (error) return <EmptyState title="Oblíbené se nepodařilo načíst" icon="alert">Zkuste prosím stránku obnovit.</EmptyState>;
   if (!items) return <CardGridSkeleton count={Math.min(slugs.length, 6)} />;
 
   const visible = items.filter((i) => slugs.includes(i.slug));

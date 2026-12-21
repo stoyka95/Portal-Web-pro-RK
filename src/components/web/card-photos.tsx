@@ -54,7 +54,7 @@ export function CardPhotos({
         {photos.map((p, i) => (
           <div
             key={p.src + i}
-            className="relative h-full w-full shrink-0 snap-start"
+            className="relative h-full w-full shrink-0 snap-start overflow-hidden"
           >
             {i > 0 && !armed ? null : (
               <Image
@@ -74,21 +74,47 @@ export function CardPhotos({
           <button
             type="button"
             onClick={() => go(index - 1)}
-            className="absolute left-2 top-1/2 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-surface/90 text-ink shadow-card transition-opacity sm:opacity-0 sm:group-hover/photos:opacity-100 sm:focus-visible:opacity-100"
+            className="absolute left-2 top-1/2 hidden size-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-surface/95 text-ink shadow-card opacity-0 transition-opacity duration-200 group-hover/photos:opacity-100 focus-visible:opacity-100 [@media(hover:hover)]:flex"
             aria-label="Předchozí fotka"
           >
-            <span aria-hidden="true">‹</span>
+            <svg
+              viewBox="0 0 20 20"
+              className="size-4"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 5l-5 5 5 5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
           </button>
           <button
             type="button"
             onClick={() => go(index + 1)}
-            className="absolute right-2 top-1/2 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-surface/90 text-ink shadow-card transition-opacity sm:opacity-0 sm:group-hover/photos:opacity-100 sm:focus-visible:opacity-100"
+            className="absolute right-2 top-1/2 hidden size-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-surface/95 text-ink shadow-card opacity-0 transition-opacity duration-200 group-hover/photos:opacity-100 focus-visible:opacity-100 [@media(hover:hover)]:flex"
             aria-label="Další fotka"
           >
-            <span aria-hidden="true">›</span>
+            <svg
+              viewBox="0 0 20 20"
+              className="size-4"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              aria-hidden="true"
+            >
+              <path
+                d="M8 5l5 5-5 5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
           </button>
           <p
-            className="absolute bottom-2 right-2 rounded-full bg-ink/70 px-2 py-0.5 text-xs text-surface"
+            className="absolute right-2 bottom-2 rounded-full bg-ink/65 px-2 py-0.5 text-[11px] font-medium text-surface backdrop-blur-sm"
             aria-live="polite"
           >
             {index + 1} / {photos.length}
