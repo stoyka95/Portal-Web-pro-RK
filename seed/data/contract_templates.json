@@ -1,0 +1,56 @@
+[
+ {
+  "id": "11584131-1c25-4bd8-a146-fb14497ace28",
+  "code": "brokerage_exclusive",
+  "version": 1,
+  "name": "Zprostředkovatelská smlouva – výhradní",
+  "body": "# Smlouva o realitním zprostředkování (výhradní) č. {{cislo}}\n> **VZOR PRO UKÁZKU – nepoužívat bez kontroly advokátem.**\n\n**Zprostředkovatel:** {{kancelar.nazev}}, IČO {{kancelar.ico}}, zastoupený makléřem {{makler.jmeno}}\n**Zájemce:** {{klient.jmeno}}, {{klient.adresa}}, {{klient.kontakt}}\n\n## 1. Předmět převodu nebo užívání\n{{nemovitost.popis}}, {{nemovitost.adresa}}\n\n## 2. Cena / nájemné\n{{cena}}\n\n## 3. Provize\n{{provize}}\n\n## 4. Výhradnost a doba trvání\nSmlouva je výhradní a uzavírá se na dobu určitou do {{platnost_do}}. Je-li zájemce spotřebitel, nejdéle na 6 měsíců; prodloužení lze sjednat nejdříve 30 dnů před koncem.\n\n## 5. Povinnosti zprostředkovatele\n- Předat výpis z katastru nemovitostí ne starší než 3 pracovní dny, nejpozději v den uzavření smlouvy.\n- Informovat o závadách a omezeních nemovitosti a o provizi sjednané s další osobou.\n- Být po celou dobu pojištěn pro případ újmy způsobené zprostředkováním.\n\n## 6. Úschova peněz\nJen na zvláštní žádost zájemce na samostatné listině, bezhotovostně.\n\nDatum: {{datum}}\n",
+  "is_active": true,
+  "legal_reviewed_at": null
+ },
+ {
+  "id": "05a9242f-acb6-4158-a971-05472e0b0e8a",
+  "code": "brokerage_open",
+  "version": 1,
+  "name": "Zprostředkovatelská smlouva – nevýhradní",
+  "body": "# Smlouva o realitním zprostředkování (nevýhradní) č. {{cislo}}\n> **VZOR PRO UKÁZKU – nepoužívat bez kontroly advokátem.**\n\n**Zprostředkovatel:** {{kancelar.nazev}}, IČO {{kancelar.ico}}, zastoupený makléřem {{makler.jmeno}}\n**Zájemce:** {{klient.jmeno}}, {{klient.adresa}}, {{klient.kontakt}}\n\n## 1. Předmět převodu nebo užívání\n{{nemovitost.popis}}, {{nemovitost.adresa}}\n\n## 2. Cena / nájemné\n{{cena}}\n\n## 3. Provize\n{{provize}}\n\n\n## 4. Doba trvání\nDo {{platnost_do}}. Zájemce smí jednat i s jinými zprostředkovateli.\n\n## 5. Povinnosti zprostředkovatele\n- Předat výpis z katastru nemovitostí ne starší než 3 pracovní dny, nejpozději v den uzavření smlouvy.\n- Informovat o závadách a omezeních nemovitosti a o provizi sjednané s další osobou.\n- Být po celou dobu pojištěn pro případ újmy způsobené zprostředkováním.\n\n## 6. Úschova peněz\nJen na zvláštní žádost zájemce na samostatné listině, bezhotovostně.\n\nDatum: {{datum}}\n",
+  "is_active": true,
+  "legal_reviewed_at": null
+ },
+ {
+  "id": "3dfc1aa0-b895-44a4-a33a-f5d8e6137fcd",
+  "code": "reservation",
+  "version": 1,
+  "name": "Rezervační smlouva",
+  "body": "# Rezervační smlouva č. {{cislo}}\n> **VZOR PRO UKÁZKU – nepoužívat bez kontroly advokátem.**\n\n**Zprostředkovatel:** {{kancelar.nazev}}, IČO {{kancelar.ico}}\n**Zájemce o koupi:** {{protistrana.jmeno}}\n**Vlastník:** {{klient.jmeno}}, {{klient.adresa}}\n\n## Předmět rezervace\n{{nemovitost.popis}}, {{nemovitost.adresa}}\n\n## Cena a rezervační poplatek\nKupní cena: {{cena}}. Výši poplatku, podmínky vrácení a lhůtu pro podpis kupní smlouvy doplní právník.\n\nPlatnost rezervace do {{platnost_do}}.\n\nDatum: {{datum}}\n",
+  "is_active": true,
+  "legal_reviewed_at": null
+ },
+ {
+  "id": "f9c3355a-4176-4428-a5ed-377b6496df65",
+  "code": "lease",
+  "version": 1,
+  "name": "Nájemní smlouva",
+  "body": "# Nájemní smlouva č. {{cislo}}\n> **VZOR PRO UKÁZKU – nepoužívat bez kontroly advokátem.**\n\n**Pronajímatel:** {{klient.jmeno}}, {{klient.adresa}}\n**Nájemce:** {{protistrana.jmeno}}\n\n## Předmět nájmu\n{{nemovitost.popis}}, {{nemovitost.adresa}}\n\n## Nájemné\n{{cena}}\n\nDoba nájmu do {{platnost_do}}. Jistota, zálohy na služby, předání a výpověď se doplní podle občanského zákoníku.\n\nDatum: {{datum}}\n",
+  "is_active": true,
+  "legal_reviewed_at": null
+ },
+ {
+  "id": "08fe339c-3735-4946-a942-7dd6b0a6c450",
+  "code": "handover",
+  "version": 1,
+  "name": "Předávací protokol",
+  "body": "# Předávací protokol č. {{cislo}}\n> **VZOR PRO UKÁZKU – nepoužívat bez kontroly advokátem.**\n\n**Předávající:** {{klient.jmeno}}, {{klient.adresa}}\n**Přebírající:** {{protistrana.jmeno}}\n**Nemovitost:** {{nemovitost.popis}}, {{nemovitost.adresa}}\n\n| Položka | Stav / hodnota |\n|---|---|\n| Elektroměr | |\n| Plynoměr | |\n| Vodoměr studená / teplá | |\n| Klíče (počet) | |\n| Zjištěné vady | |\n\nDatum: {{datum}}\n",
+  "is_active": true,
+  "legal_reviewed_at": null
+ },
+ {
+  "id": "21acc7df-25c1-41d0-ab75-1ee61abfdb8d",
+  "code": "gdpr",
+  "version": 1,
+  "name": "Informace o zpracování osobních údajů",
+  "body": "# Informace o zpracování osobních údajů č. {{cislo}}\n> **VZOR PRO UKÁZKU – nepoužívat bez kontroly advokátem.**\n\nSprávce: {{kancelar.nazev}}, IČO {{kancelar.ico}}. Subjekt údajů: {{klient.jmeno}}.\n\nDoplnit: účely, právní základy, doby uchování (včetně AML), příjemce (portály, služba elektronického podpisu), práva subjektu údajů a kontakt.\n\nDatum: {{datum}}\n",
+  "is_active": true,
+  "legal_reviewed_at": null
+ }
+]

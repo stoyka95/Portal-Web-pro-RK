@@ -1,0 +1,332 @@
+[
+ {
+  "id": "f7b5154e-0101-4069-a2a9-0ff64e460025",
+  "to_email": "tomas.hajek211@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1002 Brno.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:30:00+01:00",
+  "sent_at": "2026-12-20T10:30:00+01:00"
+ },
+ {
+  "id": "d667e0cd-c901-4686-afef-b7bac2edbea0",
+  "to_email": "eva.ruzickova188@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1004 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:00:00+01:00",
+  "sent_at": "2026-12-20T10:00:00+01:00"
+ },
+ {
+  "id": "3de3e937-d36f-4410-ad74-8733f14ab2e8",
+  "to_email": "marketa.novakova198@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1006 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:15:00+01:00",
+  "sent_at": "2026-12-20T10:15:00+01:00"
+ },
+ {
+  "id": "53a788a4-418c-4b43-a447-8ebd02d30255",
+  "to_email": "veronika.novotna160@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1011 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:45:00+01:00",
+  "sent_at": "2026-12-20T10:45:00+01:00"
+ },
+ {
+  "id": "71cd756e-27f8-41fb-ae66-1658e9414517",
+  "to_email": "klara.prochazkova111@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1012 Brno.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:45:00+01:00",
+  "sent_at": "2026-12-20T10:45:00+01:00"
+ },
+ {
+  "id": "03eec923-127f-42f7-a9eb-066f405ba4c4",
+  "to_email": "jana.pospisilova256@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1012 Brno.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:30:00+01:00",
+  "sent_at": "2026-12-20T10:30:00+01:00"
+ },
+ {
+  "id": "e3933701-94fb-40be-a8df-2a42575aff5f",
+  "to_email": "tereza.sedlackova109@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1021 České Budějovice.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:00:00+01:00",
+  "sent_at": "2026-12-20T10:00:00+01:00"
+ },
+ {
+  "id": "5d2f07db-1e27-4d88-aad9-eb2bcc04d57c",
+  "to_email": "jakub.kral141@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1023 Brno.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:00:00+01:00",
+  "sent_at": "2026-12-20T10:00:00+01:00"
+ },
+ {
+  "id": "9c0f847d-76fe-4bcd-ae3b-fcc7792c6a68",
+  "to_email": "katerina.novakova247@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1028 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:45:00+01:00",
+  "sent_at": "2026-12-20T10:45:00+01:00"
+ },
+ {
+  "id": "19d89f15-d5d5-4af6-a003-01a5dbb44e08",
+  "to_email": "martina.dolezalova228@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1032 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:00:00+01:00",
+  "sent_at": "2026-12-20T10:00:00+01:00"
+ },
+ {
+  "id": "a6d58928-e77e-4230-acde-3018e2282388",
+  "to_email": "michal.ruzicka183@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1032 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:15:00+01:00",
+  "sent_at": "2026-12-20T10:15:00+01:00"
+ },
+ {
+  "id": "dc22a44d-8cdf-4f28-a127-31d6bd0af893",
+  "to_email": "ales.pokorny184@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1033 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:00:00+01:00",
+  "sent_at": "2026-12-20T10:00:00+01:00"
+ },
+ {
+  "id": "8fe4b3ce-50ca-46ca-a707-8eef41791acb",
+  "to_email": "katerina.cerna225@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1035 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-18T10:30:00+01:00",
+  "sent_at": "2026-12-18T10:30:00+01:00"
+ },
+ {
+  "id": "60fe2a54-046f-413b-adfc-53580dc92112",
+  "to_email": "ales.cerny117@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1035 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:45:00+01:00",
+  "sent_at": "2026-12-20T10:45:00+01:00"
+ },
+ {
+  "id": "d570ffe2-091d-4be6-abf9-d1957a67b05b",
+  "to_email": "eva.fialova116@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1036 Kladno.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:30:00+01:00",
+  "sent_at": "2026-12-20T10:30:00+01:00"
+ },
+ {
+  "id": "cf260cf7-359c-4598-a483-ef09615f2efc",
+  "to_email": "alena.jelinkova249@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1043 Liberec.",
+  "status": "sent",
+  "created_at": "2026-12-18T10:30:00+01:00",
+  "sent_at": "2026-12-18T10:30:00+01:00"
+ },
+ {
+  "id": "53589a95-bda5-42cb-a626-0ff6c744fc0a",
+  "to_email": "martina.cerna179@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1045 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:00:00+01:00",
+  "sent_at": "2026-12-20T10:00:00+01:00"
+ },
+ {
+  "id": "57789f0d-6ee9-41f5-ade7-3ec4442d345c",
+  "to_email": "lucie.nemcova171@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1046 Olomouc.",
+  "status": "sent",
+  "created_at": "2026-12-15T10:00:00+01:00",
+  "sent_at": "2026-12-15T10:00:00+01:00"
+ },
+ {
+  "id": "1dd71b66-0462-4fe6-adca-a8494a6671ab",
+  "to_email": "ondrej.novak128@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1049 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:15:00+01:00",
+  "sent_at": "2026-12-20T10:15:00+01:00"
+ },
+ {
+  "id": "0a79cde9-51fc-44b1-aa3a-cf3d3830c8f0",
+  "to_email": "hana.svobodova217@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1054 České Budějovice.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:15:00+01:00",
+  "sent_at": "2026-12-20T10:15:00+01:00"
+ },
+ {
+  "id": "ec28e9f4-b681-420a-ad83-ca1a174b7873",
+  "to_email": "tereza.nemcova110@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1055 Černošice.",
+  "status": "sent",
+  "created_at": "2026-12-17T10:45:00+01:00",
+  "sent_at": "2026-12-17T10:45:00+01:00"
+ },
+ {
+  "id": "51a929c5-36e8-4c5b-acb9-fe2b6236d3bb",
+  "to_email": "radek.sedlacek201@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1064 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:45:00+01:00",
+  "sent_at": "2026-12-20T10:45:00+01:00"
+ },
+ {
+  "id": "9252a85b-19d1-4ac7-ac7f-2d6f8f4ee452",
+  "to_email": "vojtech.fiala176@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1066 Říčany.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:45:00+01:00",
+  "sent_at": "2026-12-20T10:45:00+01:00"
+ },
+ {
+  "id": "83701369-0372-4a4d-a9b5-2ce3c2570664",
+  "to_email": "barbora.sedlackova254@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1066 Říčany.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:00:00+01:00",
+  "sent_at": "2026-12-20T10:00:00+01:00"
+ },
+ {
+  "id": "ae7b06f2-324f-43b3-a5ee-8ecf683fd278",
+  "to_email": "martina.cerna179@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1079 Brno.",
+  "status": "sent",
+  "created_at": "2026-12-19T10:45:00+01:00",
+  "sent_at": "2026-12-19T10:45:00+01:00"
+ },
+ {
+  "id": "3682f080-78f1-4420-a867-c47f485f8949",
+  "to_email": "tereza.benesova163@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1081 Plzeň.",
+  "status": "sent",
+  "created_at": "2026-12-17T10:45:00+01:00",
+  "sent_at": "2026-12-17T10:45:00+01:00"
+ },
+ {
+  "id": "2fc06aa3-ac81-495d-ad25-c655e63dab4b",
+  "to_email": "petra.jelinkova194@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1081 Plzeň.",
+  "status": "sent",
+  "created_at": "2026-12-17T10:30:00+01:00",
+  "sent_at": "2026-12-17T10:30:00+01:00"
+ },
+ {
+  "id": "ae8eca1e-b9ce-45f9-afc0-be097fb03ffd",
+  "to_email": "petra.novakova195@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1085 Brno.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:00:00+01:00",
+  "sent_at": "2026-12-20T10:00:00+01:00"
+ },
+ {
+  "id": "1ef626d1-c857-4202-a2c2-f89d6cd792e3",
+  "to_email": "martin.pospisil120@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1089 Plzeň.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:15:00+01:00",
+  "sent_at": "2026-12-20T10:15:00+01:00"
+ },
+ {
+  "id": "90f271d4-f9ee-4bd9-a830-cbf6ca1fcb6d",
+  "to_email": "martina.benesova152@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1104 Říčany.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:15:00+01:00",
+  "sent_at": "2026-12-20T10:15:00+01:00"
+ },
+ {
+  "id": "c2e04d18-569a-43b8-a42b-1bc5bb437ca6",
+  "to_email": "radek.cerny199@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1108 Brno.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:30:00+01:00",
+  "sent_at": "2026-12-20T10:30:00+01:00"
+ },
+ {
+  "id": "ec654ac4-ae7e-4df6-a206-e8725d94ccea",
+  "to_email": "jakub.kral141@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1111 Praha.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:00:00+01:00",
+  "sent_at": "2026-12-20T10:00:00+01:00"
+ },
+ {
+  "id": "36ba4db9-5801-426e-a889-91f45f2a9360",
+  "to_email": "veronika.ruzickova143@example.com",
+  "template": "viewing_confirmation",
+  "subject": "Potvrzení prohlídky",
+  "body": "Dobrý den, potvrzujeme prohlídku: Prohlídka: DK-1118 Černošice.",
+  "status": "sent",
+  "created_at": "2026-12-20T10:45:00+01:00",
+  "sent_at": "2026-12-20T10:45:00+01:00"
+ }
+]

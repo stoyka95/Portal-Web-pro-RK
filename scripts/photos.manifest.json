@@ -1,0 +1,414 @@
+{
+ "_info": "ID fotek opsána z vyhledávacích stránek unsplash.com 21. 12. 2026 (bez Unsplash+). Stažení nebylo z vývojového prostředí testováno. Licence: https://unsplash.com/license",
+ "base": "https://images.unsplash.com/",
+ "categories": {
+  "dum": [
+   {
+    "id": "photo-1570129477492-45c003edd2be",
+    "author": "todd kent"
+   },
+   {
+    "id": "photo-1781797221329-c3d083ab6d99",
+    "author": "Roger Starnes Sr"
+   },
+   {
+    "id": "photo-1600596542815-ffad4c1539a9",
+    "author": "Frames For Your Heart"
+   },
+   {
+    "id": "photo-1787094497609-5efe6029b950",
+    "author": "Roger Starnes Sr"
+   },
+   {
+    "id": "photo-1598228723793-52759bba239c",
+    "author": "Johnson"
+   },
+   {
+    "id": "photo-1580587771525-78b9dba3b914",
+    "author": "Ярослав Алексеенко"
+   },
+   {
+    "id": "photo-1777428762767-e3a797da389a",
+    "author": "QY Liu"
+   },
+   {
+    "id": "photo-1568605114967-8130f3a36994",
+    "author": "vu anh"
+   },
+   {
+    "id": "photo-1786550860372-116b871a1697",
+    "author": "Brian Zajac"
+   },
+   {
+    "id": "photo-1583608205776-bfd35f0d9f83",
+    "author": "Sieuwert Otterloo"
+   },
+   {
+    "id": "photo-1758158452965-ef267a639880",
+    "author": "Roger Starnes Sr"
+   },
+   {
+    "id": "photo-1523217582562-09d0def993a6",
+    "author": "Pixasquare"
+   },
+   {
+    "id": "photo-1628624747186-a941c476b7ef",
+    "author": "Zac Gudakov"
+   },
+   {
+    "id": "photo-1512917774080-9991f1c4c750",
+    "author": "Frames For Your Heart"
+   },
+   {
+    "id": "photo-1605276374104-dee2a0ed3cd6",
+    "author": "Dillon Kydd"
+   }
+  ],
+  "bytovy-dum": [
+   {
+    "id": "photo-1515263487990-61b07816b324",
+    "author": "Luke van Zyl"
+   },
+   {
+    "id": "photo-1784853879843-f3c5aacf2569",
+    "author": "SM Rodriguez"
+   },
+   {
+    "id": "photo-1479839672679-a46483c0e7c8",
+    "author": "Joel Filipe"
+   },
+   {
+    "id": "photo-1760235674447-fe0cc115b697",
+    "author": "Dmytro Yarish"
+   },
+   {
+    "id": "photo-1612637968894-660373e23b03",
+    "author": "Isaac Quesada"
+   },
+   {
+    "id": "photo-1545324418-cc1a3fa10c00",
+    "author": "Marlene Céline Nordvik"
+   },
+   {
+    "id": "photo-1775733924031-521cd86c69cc",
+    "author": "Aalo Lens"
+   },
+   {
+    "id": "photo-1624204386084-dd8c05e32226",
+    "author": "Tobias Wilden"
+   },
+   {
+    "id": "photo-1762172453959-38ab954a7aa4",
+    "author": "Vitali Holstinin"
+   },
+   {
+    "id": "photo-1780653503232-8d0bb70550bb",
+    "author": "heino eisner"
+   },
+   {
+    "id": "photo-1460317442991-0ec209397118",
+    "author": "Brandon Griggs"
+   },
+   {
+    "id": "photo-1580216643062-cf460548a66a",
+    "author": "Malcolm Shadrach"
+   }
+  ],
+  "obyvak": [
+   {
+    "id": "photo-1613575831056-0acd5da8f085",
+    "author": "Med Badr Chemmaoui"
+   },
+   {
+    "id": "photo-1630699144867-37acec97df5a",
+    "author": "Point3D Commercial Imaging Ltd."
+   },
+   {
+    "id": "photo-1665249934445-1de680641f50",
+    "author": "Danilo Rios"
+   },
+   {
+    "id": "photo-1738168246881-40f35f8aba0a",
+    "author": "Prydumano Design"
+   },
+   {
+    "id": "photo-1629042306558-7d1e15cc02fa",
+    "author": "Zac Gudakov"
+   },
+   {
+    "id": "photo-1713832139688-79676097edde",
+    "author": "MD SHAFAAT HOSSAIN"
+   },
+   {
+    "id": "photo-1713832139677-a03a41b602e3",
+    "author": "MD SHAFAAT HOSSAIN"
+   },
+   {
+    "id": "photo-1666532937489-331f2f8f4668",
+    "author": "Evan Wise"
+   },
+   {
+    "id": "photo-1663756915304-40b7eda63e41",
+    "author": "Bozica Uglesic"
+   },
+   {
+    "id": "photo-1600493505873-cddd69453072",
+    "author": "Collov Home Design"
+   },
+   {
+    "id": "photo-1629042306548-afec37a5e46b",
+    "author": "Zac Gudakov"
+   },
+   {
+    "id": "photo-1654506012740-09321c969dc2",
+    "author": "Parth Savani"
+   },
+   {
+    "id": "photo-1629042306541-85e77116aed3",
+    "author": "Zac Gudakov"
+   },
+   {
+    "id": "photo-1629042306547-c1d7c6c85ffa",
+    "author": "Zac Gudakov"
+   },
+   {
+    "id": "photo-1630699294897-723e02620662",
+    "author": "Point3D Commercial Imaging Ltd."
+   }
+  ],
+  "kuchyn": [
+   {
+    "id": "photo-1600489000022-c2086d79f9d4",
+    "author": "Collov Home Design"
+   },
+   {
+    "id": "photo-1786053538161-501fbdd89629",
+    "author": "asd asd"
+   },
+   {
+    "id": "photo-1556911220-bff31c812dba",
+    "author": "Jason Briscoe"
+   },
+   {
+    "id": "photo-1785535573585-8f962fa3cda5",
+    "author": "Franco Debartolo"
+   },
+   {
+    "id": "photo-1617228069096-4638a7ffc906",
+    "author": "Cat Han"
+   },
+   {
+    "id": "photo-1484154218962-a197022b5858",
+    "author": "Naomi Hébert"
+   },
+   {
+    "id": "photo-1778731660397-6a66493be391",
+    "author": "Franco Debartolo"
+   },
+   {
+    "id": "photo-1622372738946-62e02505feb3",
+    "author": "Kam Idris"
+   },
+   {
+    "id": "photo-1771372125074-5c7c4332095f",
+    "author": "GoodLifeConstruction"
+   },
+   {
+    "id": "photo-1769326541248-5e09a8ace25b",
+    "author": "Puscas Adryan"
+   },
+   {
+    "id": "photo-1632583824020-937ae9564495",
+    "author": "Kam Idris"
+   },
+   {
+    "id": "photo-1588854337221-4cf9fa96059c",
+    "author": "Lotus Design N Print"
+   },
+   {
+    "id": "photo-1507089947368-19c1da9775ae",
+    "author": "Aaron Huber"
+   },
+   {
+    "id": "photo-1588854337236-6889d631faa8",
+    "author": "Lotus Design N Print"
+   }
+  ],
+  "loznice": [
+   {
+    "id": "photo-1616594039964-ae9021a400a0",
+    "author": "Spacejoy"
+   },
+   {
+    "id": "photo-1778731525620-ae459167c176",
+    "author": "Franco Debartolo"
+   },
+   {
+    "id": "photo-1615874959474-d609969a20ed",
+    "author": "Spacejoy"
+   },
+   {
+    "id": "photo-1768487422639-7ba3900d0f02",
+    "author": "Clay Banks"
+   },
+   {
+    "id": "photo-1770941633927-b7a15557e0e1",
+    "author": "Clay Banks"
+   },
+   {
+    "id": "photo-1560185893-a55cbc8c57e8",
+    "author": "Francesca Tosolini"
+   },
+   {
+    "id": "photo-1774578342100-f779e988c83d",
+    "author": "Franco Debartolo"
+   },
+   {
+    "id": "photo-1616486029423-aaa4789e8c9a",
+    "author": "Spacejoy"
+   },
+   {
+    "id": "photo-1758060215425-303300b1c7e2",
+    "author": "Clay Banks"
+   },
+   {
+    "id": "photo-1595526114035-0d45ed16cfbf",
+    "author": "Lotus Design N Print"
+   },
+   {
+    "id": "photo-1566665797739-1674de7a421a",
+    "author": "mark champs"
+   }
+  ],
+  "koupelna": [
+   {
+    "id": "photo-1584622650111-993a426fbf0a",
+    "author": "Lotus Design N Print"
+   },
+   {
+    "id": "photo-1763485956310-55f3c0e822d5",
+    "author": "Peter Muniz"
+   },
+   {
+    "id": "photo-1631889993959-41b4e9c6e3c5",
+    "author": "Backbone"
+   },
+   {
+    "id": "photo-1781344334947-60c704bafd51",
+    "author": "Ibrar Tariq"
+   },
+   {
+    "id": "photo-1661107259637-4e1c55462428",
+    "author": "serjan midili"
+   },
+   {
+    "id": "photo-1620626011761-996317b8d101",
+    "author": "Steven Ungermann"
+   },
+   {
+    "id": "photo-1771372012124-f7696f374a5a",
+    "author": "GoodLifeConstruction"
+   },
+   {
+    "id": "photo-1733426107854-ee00a25d72a7",
+    "author": "Murad Kerimli"
+   },
+   {
+    "id": "photo-1771681278369-e2a5480b8c29",
+    "author": "Clay Banks"
+   },
+   {
+    "id": "photo-1763485956292-7b9bed7b3c10",
+    "author": "Peter Muniz"
+   },
+   {
+    "id": "photo-1643949719317-4342d8d4031e",
+    "author": "Bilal Mansuri"
+   },
+   {
+    "id": "photo-1507652313519-d4e9174996dd",
+    "author": "Jared Rice"
+   },
+   {
+    "id": "photo-1576698483491-8c43f0862543",
+    "author": "Amira Aboalnaga"
+   },
+   {
+    "id": "photo-1603825491103-bd638b1873b0",
+    "author": "Raquel Navalon Alvarez"
+   },
+   {
+    "id": "photo-1650894622076-e09ab837c502",
+    "author": "Alona Gross"
+   }
+  ],
+  "pozemek": [
+   {
+    "id": "photo-1744986924390-b0a96741b014",
+    "author": "Valentina Kondrasyuk"
+   },
+   {
+    "id": "photo-1749622699549-688f03c6a63a",
+    "author": "Oleh Korzh"
+   },
+   {
+    "id": "photo-1717522234330-b68b9cc44f51",
+    "author": "Hector Uribe"
+   },
+   {
+    "id": "photo-1551868130-6d1b5bbc73a9",
+    "author": "Michalis Mantelos"
+   },
+   {
+    "id": "photo-1629752697417-29761e4c6ec4",
+    "author": "Paolo Gregotti"
+   },
+   {
+    "id": "photo-1653834510539-f7b5675de5ca",
+    "author": "Eugene"
+   },
+   {
+    "id": "photo-1744986924684-27a90b6e1557",
+    "author": "Valentina Kondrasyuk"
+   }
+  ],
+  "kancelar": [
+   {
+    "id": "photo-1497366811353-6870744d04b2",
+    "author": "Nastuh Abootalebi"
+   },
+   {
+    "id": "photo-1497215728101-856f4ea42174",
+    "author": "Alesia Kazantceva"
+   },
+   {
+    "id": "photo-1763306934305-39de4bbf19d9",
+    "author": "Brooke Balentine"
+   },
+   {
+    "id": "photo-1497366754035-f200968a6e72",
+    "author": "Nastuh Abootalebi"
+   },
+   {
+    "id": "photo-1768836180167-6d4a25c421b2",
+    "author": "insung yoon"
+   },
+   {
+    "id": "photo-1783581040348-2bfff0b1559d",
+    "author": "Maverick Frame"
+   },
+   {
+    "id": "photo-1780639681636-d5e1878d567e",
+    "author": "HYEWON HWANG"
+   },
+   {
+    "id": "photo-1579487785973-74d2ca7abdd5",
+    "author": "Jose Losada"
+   },
+   {
+    "id": "photo-1780639681568-0e71735c3d27",
+    "author": "HYEWON HWANG"
+   }
+  ]
+ }
+}

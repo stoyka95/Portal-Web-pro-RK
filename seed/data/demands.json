@@ -1,0 +1,1245 @@
+[
+ {
+  "id": "83db5cea-5fad-426e-a74b-e0162c4df69f",
+  "contact_id": "913a4411-1a97-494f-af5c-d0d4faab594b",
+  "offer_type": "sale",
+  "categories": [
+   "land"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Říčany",
+   "Brno"
+  ],
+  "price_max_czk": 7100000,
+  "area_min": 51,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": null,
+  "created_at": "2026-09-24T14:30:00+02:00"
+ },
+ {
+  "id": "49031ebf-f1aa-4b92-aae1-1b6b36b93886",
+  "contact_id": "2a0db9a6-4ed6-4598-a0d0-5a06c126963f",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+1",
+   "3+kk"
+  ],
+  "cities": [
+   "Říčany",
+   "Brno"
+  ],
+  "price_max_czk": 6300000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "note": null,
+  "created_at": "2026-10-12T18:15:00+02:00"
+ },
+ {
+  "id": "fa32bbc0-47ec-4e8c-a48d-40f4490a3470",
+  "contact_id": "a918d31b-ab63-4f5e-a4c3-a51e56f4f59e",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+1",
+   "2+kk"
+  ],
+  "cities": [
+   "Olomouc",
+   "Brno"
+  ],
+  "price_max_czk": 13000000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "note": null,
+  "created_at": "2026-08-10T14:15:00+02:00"
+ },
+ {
+  "id": "491d72d9-81d7-4036-abea-de0c918c92b0",
+  "contact_id": "b9e469b2-fbbb-4dac-af3c-b9f5cf90469f",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+kk",
+   "2+kk"
+  ],
+  "cities": [
+   "Brno",
+   "Ostrava"
+  ],
+  "price_max_czk": 10300000,
+  "area_min": 55,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": null,
+  "created_at": "2026-10-01T13:30:00+02:00"
+ },
+ {
+  "id": "dd6fe009-7724-4948-ad96-3cef11920950",
+  "contact_id": "fb3f8aa5-3fed-4c72-a873-af9ee89e6f47",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+1",
+   "1+kk"
+  ],
+  "cities": [
+   "Říčany",
+   "Ostrava"
+  ],
+  "price_max_czk": 10100000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": null,
+  "created_at": "2026-10-03T18:30:00+02:00"
+ },
+ {
+  "id": "fae5effa-4ae8-4457-aad0-095f24d9ab64",
+  "contact_id": "c5d7d52e-3c80-4efe-aff2-0a78c2cc08a9",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+1",
+   "2+kk"
+  ],
+  "cities": [
+   "Olomouc",
+   "Brno"
+  ],
+  "price_max_czk": 25000,
+  "area_min": 83,
+  "status": "paused",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "note": "Chce balkon.",
+  "created_at": "2026-12-05T13:45:00+01:00"
+ },
+ {
+  "id": "fb85f34f-1d18-4232-a5bf-822e01f1ef6f",
+  "contact_id": "b9e74bd7-1812-40ec-a6a7-b2334da37fd4",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+kk",
+   "2+1"
+  ],
+  "cities": [
+   "Brno",
+   "Plzeň"
+  ],
+  "price_max_czk": 13700000,
+  "area_min": 65,
+  "status": "paused",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": null,
+  "created_at": "2026-09-13T14:30:00+02:00"
+ },
+ {
+  "id": "8e7a051f-f685-4650-a30d-070c2e848350",
+  "contact_id": "fbaa0666-a9e1-4171-a35e-33a7bff773e2",
+  "offer_type": "sale",
+  "categories": [
+   "house"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Brno"
+  ],
+  "price_max_czk": 4700000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": "Jen cihla.",
+  "created_at": "2026-12-20T09:30:00+01:00"
+ },
+ {
+  "id": "0d21545f-5690-4df3-a540-90b75d373197",
+  "contact_id": "742411ed-4a22-423c-a7a2-bdf309c1a861",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+1",
+   "3+1"
+  ],
+  "cities": [
+   "Olomouc",
+   "Plzeň"
+  ],
+  "price_max_czk": 5800000,
+  "area_min": 55,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": null,
+  "created_at": "2026-08-24T08:45:00+02:00"
+ },
+ {
+  "id": "027830c2-0a27-4b42-a56c-d0af769c493d",
+  "contact_id": "686e3299-e776-4d89-a71d-4067bd4ddad1",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+kk",
+   "3+1"
+  ],
+  "cities": [
+   "Brno",
+   "Olomouc"
+  ],
+  "price_max_czk": 7100000,
+  "area_min": 55,
+  "status": "active",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": null,
+  "created_at": "2026-08-23T09:30:00+02:00"
+ },
+ {
+  "id": "b65a4d3b-9eeb-40ab-afda-20202428116b",
+  "contact_id": "fb84dfc3-6cc7-45f8-af06-9a85d67fbab0",
+  "offer_type": "rent",
+  "categories": [
+   "house"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Praha"
+  ],
+  "price_max_czk": 32000,
+  "area_min": 49,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": null,
+  "created_at": "2026-08-02T10:00:00+02:00"
+ },
+ {
+  "id": "d090408c-15bc-4d2f-a778-b76c64681963",
+  "contact_id": "195401a0-99df-4612-ac40-0a6cfb503267",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+1",
+   "3+kk"
+  ],
+  "cities": [
+   "Plzeň"
+  ],
+  "price_max_czk": 29000,
+  "area_min": 55,
+  "status": "active",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": null,
+  "created_at": "2026-10-12T13:15:00+02:00"
+ },
+ {
+  "id": "3679e2e9-80d8-47bc-aa07-878174af7b96",
+  "contact_id": "663a8b5b-3a2a-418d-ac82-05f94bf98167",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+1",
+   "2+kk"
+  ],
+  "cities": [
+   "Brno",
+   "Říčany"
+  ],
+  "price_max_czk": 4100000,
+  "area_min": 35,
+  "status": "active",
+  "broker_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "note": "Chce balkon.",
+  "created_at": "2026-09-20T10:30:00+02:00"
+ },
+ {
+  "id": "4e45121d-3932-4158-a572-e13b2bc43f51",
+  "contact_id": "33a90605-4218-4733-ab96-8979d6754c72",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+1",
+   "2+kk"
+  ],
+  "cities": [
+   "Olomouc",
+   "Říčany"
+  ],
+  "price_max_czk": 12500000,
+  "area_min": 90,
+  "status": "active",
+  "broker_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "note": "Nutné parkování.",
+  "created_at": "2026-08-26T14:00:00+02:00"
+ },
+ {
+  "id": "33781a01-deff-4c1f-ae81-a873f67dd6e8",
+  "contact_id": "1a9187fc-4263-4f6a-a137-7583ff2c269f",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+kk",
+   "3+1"
+  ],
+  "cities": [
+   "Říčany"
+  ],
+  "price_max_czk": 20000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "note": null,
+  "created_at": "2026-12-18T13:00:00+01:00"
+ },
+ {
+  "id": "b8e1d5df-10f5-4ba7-a9db-09107d127935",
+  "contact_id": "8166268e-05d6-439d-a115-2a93bb44b040",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+1",
+   "2+kk"
+  ],
+  "cities": [
+   "Říčany"
+  ],
+  "price_max_czk": 17000,
+  "area_min": 71,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": null,
+  "created_at": "2026-12-17T10:15:00+01:00"
+ },
+ {
+  "id": "c2ac5f17-5c9a-4d33-a0b4-e1ff481b9ffe",
+  "contact_id": "ba83c2bd-be6a-4b17-a233-029c0e03d1ee",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+1",
+   "2+kk"
+  ],
+  "cities": [
+   "Říčany"
+  ],
+  "price_max_czk": 12500000,
+  "area_min": 37,
+  "status": "active",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": "Chce balkon.",
+  "created_at": "2026-11-09T12:15:00+01:00"
+ },
+ {
+  "id": "be24c2aa-caba-4b10-a35d-b9f306dfdcfd",
+  "contact_id": "0b4a356c-8baa-4d88-a061-73d04750bc7e",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+kk",
+   "3+kk"
+  ],
+  "cities": [
+   "Říčany",
+   "Olomouc"
+  ],
+  "price_max_czk": 5600000,
+  "area_min": 84,
+  "status": "active",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "note": "Má psa.",
+  "created_at": "2026-12-09T12:00:00+01:00"
+ },
+ {
+  "id": "c895605d-5cf2-43be-adea-4e46371fd98c",
+  "contact_id": "9b124da2-0934-49fa-a650-afde786d0041",
+  "offer_type": "rent",
+  "categories": [
+   "house"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Brno",
+   "Olomouc"
+  ],
+  "price_max_czk": 33000,
+  "area_min": 73,
+  "status": "active",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "note": null,
+  "created_at": "2026-10-24T13:30:00+02:00"
+ },
+ {
+  "id": "66c70231-5518-46ce-a4e0-fa5846876602",
+  "contact_id": "613d44af-ea07-44f0-a1a0-a5185f8fefe0",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "1+kk",
+   "2+kk"
+  ],
+  "cities": [
+   "Olomouc",
+   "Ostrava"
+  ],
+  "price_max_czk": 32000,
+  "area_min": 47,
+  "status": "active",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": null,
+  "created_at": "2026-07-27T10:30:00+02:00"
+ },
+ {
+  "id": "4ddd1c57-d306-4d84-a516-57b3307e0c5d",
+  "contact_id": "9c574576-b3d2-44b5-a24b-b91f6b40d914",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+kk",
+   "3+kk"
+  ],
+  "cities": [
+   "Praha"
+  ],
+  "price_max_czk": 12300000,
+  "area_min": 88,
+  "status": "active",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": "Jen cihla.",
+  "created_at": "2026-10-23T18:00:00+02:00"
+ },
+ {
+  "id": "c90111ac-4a6a-409a-a68d-1bfffe2a6cd7",
+  "contact_id": "9e4400f4-e2e0-4b0c-a275-c7f11685488d",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "1+kk",
+   "2+kk"
+  ],
+  "cities": [
+   "Plzeň"
+  ],
+  "price_max_czk": 27000,
+  "area_min": 46,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": null,
+  "created_at": "2026-11-04T18:15:00+01:00"
+ },
+ {
+  "id": "f54a8386-bcca-480c-a286-c2959c384589",
+  "contact_id": "5163fb46-64d4-48fc-a80c-f3f159ec598b",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "1+kk",
+   "2+kk"
+  ],
+  "cities": [
+   "Praha"
+  ],
+  "price_max_czk": 3800000,
+  "area_min": null,
+  "status": "paused",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": null,
+  "created_at": "2026-09-14T18:45:00+02:00"
+ },
+ {
+  "id": "354b0cc3-ece5-41d9-a050-06f9b9d93fdc",
+  "contact_id": "7ed5d741-17eb-47e8-ad40-7baaed530912",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+kk",
+   "3+1"
+  ],
+  "cities": [
+   "Říčany",
+   "Praha"
+  ],
+  "price_max_czk": 33000,
+  "area_min": 89,
+  "status": "fulfilled",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": null,
+  "created_at": "2026-08-31T08:45:00+02:00"
+ },
+ {
+  "id": "431b2056-8ecf-4c65-a287-7b783a8a7fe8",
+  "contact_id": "393ddd9f-76dc-4094-a6bc-a4cacce6d9ac",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "1+kk",
+   "2+1"
+  ],
+  "cities": [
+   "Říčany",
+   "Brno"
+  ],
+  "price_max_czk": 7800000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": null,
+  "created_at": "2026-09-16T18:45:00+02:00"
+ },
+ {
+  "id": "62227704-d572-4fe8-a4b0-cc23df403fb7",
+  "contact_id": "39548df4-aaf8-400f-a70b-cf024e21ca09",
+  "offer_type": "sale",
+  "categories": [
+   "house"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Praha",
+   "Ostrava"
+  ],
+  "price_max_czk": 7100000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": null,
+  "created_at": "2026-08-29T17:45:00+02:00"
+ },
+ {
+  "id": "9f90f163-4e41-4291-acc8-96638491448e",
+  "contact_id": "b6d4fd0b-e00f-468f-acfd-18bb9c1090df",
+  "offer_type": "sale",
+  "categories": [
+   "land"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Brno"
+  ],
+  "price_max_czk": 3700000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "note": null,
+  "created_at": "2026-08-28T08:00:00+02:00"
+ },
+ {
+  "id": "15ebcac4-9894-4a1b-a112-635d4563fa6c",
+  "contact_id": "12251319-f08f-448c-af80-54714235e951",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+1",
+   "3+kk"
+  ],
+  "cities": [
+   "Plzeň",
+   "Ostrava"
+  ],
+  "price_max_czk": 3700000,
+  "area_min": 52,
+  "status": "active",
+  "broker_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "note": null,
+  "created_at": "2026-10-13T13:45:00+02:00"
+ },
+ {
+  "id": "7a4ea4ff-d201-480c-a1f9-b02e1a07916b",
+  "contact_id": "5a0eba5a-53c7-4078-a067-eb915aacc31f",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "1+kk",
+   "2+kk"
+  ],
+  "cities": [
+   "Plzeň",
+   "Praha"
+  ],
+  "price_max_czk": 13000000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": null,
+  "created_at": "2026-10-02T16:45:00+02:00"
+ },
+ {
+  "id": "ec159a1a-293e-4b9b-a9bc-1c4736e175eb",
+  "contact_id": "48634d6c-5fb7-4d34-ac72-fd8005b73eea",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+1",
+   "2+kk"
+  ],
+  "cities": [
+   "Praha",
+   "Plzeň"
+  ],
+  "price_max_czk": 16000,
+  "area_min": 67,
+  "status": "fulfilled",
+  "broker_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "note": "Jen cihla.",
+  "created_at": "2026-09-11T13:15:00+02:00"
+ },
+ {
+  "id": "b06cfe34-e79e-4480-afcb-4d01e9f7d0e6",
+  "contact_id": "9d4bbd71-26e2-4548-a03e-6169fb5c7fbc",
+  "offer_type": "sale",
+  "categories": [
+   "house"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Říčany",
+   "Olomouc"
+  ],
+  "price_max_czk": 3800000,
+  "area_min": 73,
+  "status": "active",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "note": null,
+  "created_at": "2026-08-22T15:45:00+02:00"
+ },
+ {
+  "id": "26eef936-888c-4bf0-a1da-490ea60cb23c",
+  "contact_id": "a1b4c6bf-fd7f-40fc-abf7-939df8d712c9",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+1",
+   "3+kk"
+  ],
+  "cities": [
+   "Olomouc"
+  ],
+  "price_max_czk": 28000,
+  "area_min": 83,
+  "status": "active",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": "Jen cihla.",
+  "created_at": "2026-09-23T08:15:00+02:00"
+ },
+ {
+  "id": "94be5740-a97c-4085-a5c4-3c7d0266f200",
+  "contact_id": "f9dbcb21-a009-45f5-a0c5-f763083d717b",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+kk",
+   "1+kk"
+  ],
+  "cities": [
+   "Brno"
+  ],
+  "price_max_czk": 7700000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": null,
+  "created_at": "2026-10-09T18:30:00+02:00"
+ },
+ {
+  "id": "2c9641d4-0fab-4fea-ad26-3d72e32502df",
+  "contact_id": "5760509c-1c5d-40b9-a755-e1893dd0b7b3",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "1+kk",
+   "2+1"
+  ],
+  "cities": [
+   "Praha"
+  ],
+  "price_max_czk": 27000,
+  "area_min": null,
+  "status": "fulfilled",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": "Má psa.",
+  "created_at": "2026-11-22T14:15:00+01:00"
+ },
+ {
+  "id": "77b0c48e-7922-49f7-a62c-8a198838050b",
+  "contact_id": "b3c61a29-4370-46c5-a21a-ec46e84f9742",
+  "offer_type": "sale",
+  "categories": [
+   "land"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Ostrava"
+  ],
+  "price_max_czk": 9900000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "note": null,
+  "created_at": "2026-10-26T12:00:00+01:00"
+ },
+ {
+  "id": "6c754ede-b598-4e69-a976-9de61e71be5f",
+  "contact_id": "df18860a-5d7f-4a2f-ade8-4dd1f12c242e",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+1",
+   "3+kk"
+  ],
+  "cities": [
+   "Praha"
+  ],
+  "price_max_czk": 5000000,
+  "area_min": 38,
+  "status": "active",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": null,
+  "created_at": "2026-08-07T09:15:00+02:00"
+ },
+ {
+  "id": "129757c7-1130-42b0-a45d-a99cd6f97e32",
+  "contact_id": "454fe69a-1526-4a1c-a2a7-13eec3b47da9",
+  "offer_type": "sale",
+  "categories": [
+   "land"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Olomouc",
+   "Praha"
+  ],
+  "price_max_czk": 11100000,
+  "area_min": 51,
+  "status": "active",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "note": null,
+  "created_at": "2026-12-09T13:30:00+01:00"
+ },
+ {
+  "id": "4f8391f2-307a-4b7c-ae53-8efe8f97d9a9",
+  "contact_id": "97a8f676-d7a5-421e-a614-3e461280ec3f",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+1",
+   "1+kk"
+  ],
+  "cities": [
+   "Brno",
+   "Olomouc"
+  ],
+  "price_max_czk": 4100000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": null,
+  "created_at": "2026-12-19T14:30:00+01:00"
+ },
+ {
+  "id": "431e81af-3387-4c72-a275-a7cae8a1079e",
+  "contact_id": "db9da5bb-84ac-4147-a39f-ae34b058209f",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+1",
+   "3+kk"
+  ],
+  "cities": [
+   "Olomouc",
+   "Praha"
+  ],
+  "price_max_czk": 10400000,
+  "area_min": 89,
+  "status": "active",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": null,
+  "created_at": "2026-08-29T14:00:00+02:00"
+ },
+ {
+  "id": "4b5e8961-1204-4d80-a149-4c92037831c5",
+  "contact_id": "d39c2c94-b19d-46c7-aec2-4111fe9486c4",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+kk",
+   "3+1"
+  ],
+  "cities": [
+   "Olomouc"
+  ],
+  "price_max_czk": 7500000,
+  "area_min": 53,
+  "status": "active",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": null,
+  "created_at": "2026-10-19T17:45:00+02:00"
+ },
+ {
+  "id": "f9c92eaf-68fa-4e80-a2ef-e95ba4315930",
+  "contact_id": "076d6da0-c872-4fab-a5bd-fea295d69fad",
+  "offer_type": "sale",
+  "categories": [
+   "land"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Olomouc"
+  ],
+  "price_max_czk": 8000000,
+  "area_min": 61,
+  "status": "paused",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": null,
+  "created_at": "2026-11-27T14:00:00+01:00"
+ },
+ {
+  "id": "8953884d-beed-479f-a0c5-1cba0ba7296c",
+  "contact_id": "ec6ec313-20cb-4a05-aed9-a18488611f1e",
+  "offer_type": "sale",
+  "categories": [
+   "land"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Olomouc"
+  ],
+  "price_max_czk": 10300000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": "Má psa.",
+  "created_at": "2026-07-24T11:00:00+02:00"
+ },
+ {
+  "id": "004477f4-b4ce-4d5e-abce-d3ec0bb8b5c1",
+  "contact_id": "816c387c-7344-428f-acdf-7c221e8f14c2",
+  "offer_type": "sale",
+  "categories": [
+   "house"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Plzeň",
+   "Říčany"
+  ],
+  "price_max_czk": 8900000,
+  "area_min": 42,
+  "status": "active",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "note": "Chce balkon.",
+  "created_at": "2026-09-24T09:15:00+02:00"
+ },
+ {
+  "id": "3d2d0a97-897d-46d4-afbb-5d625a577386",
+  "contact_id": "c610133e-6e70-4669-a283-ba5c3a3cfeaa",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+1",
+   "1+kk"
+  ],
+  "cities": [
+   "Říčany"
+  ],
+  "price_max_czk": 19000,
+  "area_min": 73,
+  "status": "active",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": "Má psa.",
+  "created_at": "2026-08-09T15:30:00+02:00"
+ },
+ {
+  "id": "08f0ed50-a9cf-4810-a06e-fda281b26243",
+  "contact_id": "7b15aa2f-499c-4129-aa1c-b8ec1e4fc445",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+1",
+   "3+kk"
+  ],
+  "cities": [
+   "Praha",
+   "Brno"
+  ],
+  "price_max_czk": 6200000,
+  "area_min": 55,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": "Chce balkon.",
+  "created_at": "2026-12-14T13:30:00+01:00"
+ },
+ {
+  "id": "034ec5ec-2bec-4114-a977-efc144575541",
+  "contact_id": "946c6257-5622-4720-a4f9-6efb5ab4e525",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "1+kk",
+   "2+kk"
+  ],
+  "cities": [
+   "Říčany"
+  ],
+  "price_max_czk": 5400000,
+  "area_min": 77,
+  "status": "active",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "note": null,
+  "created_at": "2026-10-04T12:30:00+02:00"
+ },
+ {
+  "id": "8fb7244f-6d35-49a4-aa21-c3453ed394c2",
+  "contact_id": "dc9cf72e-cd1b-460b-a7bc-e7c0c756bb3a",
+  "offer_type": "sale",
+  "categories": [
+   "land"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Ostrava"
+  ],
+  "price_max_czk": 10000000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "note": "Chce balkon.",
+  "created_at": "2026-08-21T13:30:00+02:00"
+ },
+ {
+  "id": "bb8449f1-982b-412d-acdd-fd8b5980c5f8",
+  "contact_id": "40566df4-0e84-477e-a0b2-84155bb3ce44",
+  "offer_type": "sale",
+  "categories": [
+   "house"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Olomouc"
+  ],
+  "price_max_czk": 14000000,
+  "area_min": 50,
+  "status": "active",
+  "broker_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "note": null,
+  "created_at": "2026-08-11T13:30:00+02:00"
+ },
+ {
+  "id": "fbf90fea-5fb6-4bb2-a3e5-07fb7112a33f",
+  "contact_id": "51fc27cf-7ffe-4a50-add3-13969c0b6993",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+kk",
+   "2+1"
+  ],
+  "cities": [
+   "Praha",
+   "Plzeň"
+  ],
+  "price_max_czk": 12400000,
+  "area_min": 57,
+  "status": "fulfilled",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": "Jen cihla.",
+  "created_at": "2026-09-09T10:45:00+02:00"
+ },
+ {
+  "id": "332fb4e2-9f4c-4b59-acab-b3e2aed2a0c4",
+  "contact_id": "cae63ddf-f2a9-4ff4-a09e-e795a8421203",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+kk",
+   "1+kk"
+  ],
+  "cities": [
+   "Praha"
+  ],
+  "price_max_czk": 32000,
+  "area_min": 80,
+  "status": "active",
+  "broker_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "note": null,
+  "created_at": "2026-12-15T17:45:00+01:00"
+ },
+ {
+  "id": "513c78a4-5c26-4869-a3bf-7a7c5bef14b3",
+  "contact_id": "c00f2bbf-500a-480a-afc1-f3248141faa4",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+kk",
+   "3+1"
+  ],
+  "cities": [
+   "Říčany"
+  ],
+  "price_max_czk": 13400000,
+  "area_min": 49,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": null,
+  "created_at": "2026-12-12T15:00:00+01:00"
+ },
+ {
+  "id": "1077c8f0-0bf5-4656-a996-7a618e481649",
+  "contact_id": "a363c217-9f11-4001-a8ca-5db8e9043f2d",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+1",
+   "2+kk"
+  ],
+  "cities": [
+   "Praha",
+   "Ostrava"
+  ],
+  "price_max_czk": 6000000,
+  "area_min": 59,
+  "status": "active",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "note": "Jen cihla.",
+  "created_at": "2026-07-24T15:00:00+02:00"
+ },
+ {
+  "id": "40ca77ae-5518-4b54-acf5-375557bce7e1",
+  "contact_id": "c743e6d4-fb21-40c2-afa9-f24b32a02e0d",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "1+kk",
+   "3+1"
+  ],
+  "cities": [
+   "Praha",
+   "Plzeň"
+  ],
+  "price_max_czk": 4000000,
+  "area_min": 54,
+  "status": "active",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": null,
+  "created_at": "2026-09-11T15:30:00+02:00"
+ },
+ {
+  "id": "df962cdf-a688-4c4d-ad18-7fe1c929159d",
+  "contact_id": "6d7d4505-6323-4621-a39f-f1eb2c751990",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+kk",
+   "2+1"
+  ],
+  "cities": [
+   "Plzeň"
+  ],
+  "price_max_czk": 11100000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": null,
+  "created_at": "2026-07-27T10:00:00+02:00"
+ },
+ {
+  "id": "e9e8a88d-1154-44fd-a946-08a92995f937",
+  "contact_id": "6bf8bda1-b382-4fb5-a069-7d88a99e6108",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "2+kk",
+   "3+kk"
+  ],
+  "cities": [
+   "Praha"
+  ],
+  "price_max_czk": 9500000,
+  "area_min": 65,
+  "status": "active",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": "Chce balkon.",
+  "created_at": "2026-09-28T13:00:00+02:00"
+ },
+ {
+  "id": "ba7df521-9a98-47c6-aea7-7137801dd1e5",
+  "contact_id": "04f01ead-d179-47fb-a35f-aa6d1c2fa6f5",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "1+kk",
+   "2+kk"
+  ],
+  "cities": [
+   "Olomouc",
+   "Ostrava"
+  ],
+  "price_max_czk": 34000,
+  "area_min": 60,
+  "status": "paused",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "note": "Chce balkon.",
+  "created_at": "2026-07-29T15:00:00+02:00"
+ },
+ {
+  "id": "5d546b4f-2c30-45b2-a7f4-a7b932b6ed7d",
+  "contact_id": "7d013b38-a33b-4c8d-a2d0-f480a46fdcf9",
+  "offer_type": "sale",
+  "categories": [
+   "land"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Praha"
+  ],
+  "price_max_czk": 9400000,
+  "area_min": null,
+  "status": "active",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": null,
+  "created_at": "2026-10-05T13:45:00+02:00"
+ },
+ {
+  "id": "8cce6c30-f530-4dc3-abd8-2a16e6f5bef9",
+  "contact_id": "f800af6a-f245-48a6-a253-f2480ca18622",
+  "offer_type": "rent",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "1+kk",
+   "3+kk"
+  ],
+  "cities": [
+   "Plzeň"
+  ],
+  "price_max_czk": 34000,
+  "area_min": 50,
+  "status": "fulfilled",
+  "broker_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "note": null,
+  "created_at": "2026-10-11T17:30:00+02:00"
+ },
+ {
+  "id": "7ed828f4-3ecc-4f62-a17d-dda101cb5470",
+  "contact_id": "53e146fb-7676-4cee-a348-5ac2c6b1952c",
+  "offer_type": "sale",
+  "categories": [
+   "land"
+  ],
+  "subtypes": [],
+  "cities": [
+   "Ostrava"
+  ],
+  "price_max_czk": 9900000,
+  "area_min": 55,
+  "status": "active",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "note": "Chce balkon.",
+  "created_at": "2026-11-12T14:00:00+01:00"
+ },
+ {
+  "id": "e46263da-117f-4d3d-aa31-8bdd861644dd",
+  "contact_id": "75013c24-439e-43a4-ab5d-34d1f6985f50",
+  "offer_type": "sale",
+  "categories": [
+   "flat"
+  ],
+  "subtypes": [
+   "3+kk",
+   "2+1"
+  ],
+  "cities": [
+   "Říčany",
+   "Brno"
+  ],
+  "price_max_czk": 6000000,
+  "area_min": 55,
+  "status": "active",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "note": "Nutné parkování.",
+  "created_at": "2026-10-24T13:00:00+02:00"
+ }
+]

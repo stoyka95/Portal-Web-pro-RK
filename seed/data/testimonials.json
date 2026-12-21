@@ -1,0 +1,50 @@
+[
+ {
+  "id": "744258ef-01e1-4614-a180-c0d1de3f2562",
+  "author": "Radek H. (ukázka)",
+  "body": "Prodej proběhl v klidu a o každém kroku jsme věděli.",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "is_demo": true,
+  "published": true
+ },
+ {
+  "id": "fc90307b-2e00-4e99-acbb-591a0481ded1",
+  "author": "Jana H. (ukázka)",
+  "body": "Makléřka přišla připravená a fotky byly výborné.",
+  "broker_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "is_demo": true,
+  "published": true
+ },
+ {
+  "id": "062721d3-351d-4127-af60-8adb036f586b",
+  "author": "Klára H. (ukázka)",
+  "body": "Pronájem jsme měli vyřešený rychle, včetně protokolu.",
+  "broker_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "is_demo": true,
+  "published": true
+ },
+ {
+  "id": "6813a347-4b05-40c0-a680-f73320a33e6d",
+  "author": "Tereza K. (ukázka)",
+  "body": "Oceňuju, že nám nic nesliboval navíc.",
+  "broker_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "is_demo": true,
+  "published": true
+ },
+ {
+  "id": "070ad4af-e25a-486d-a423-0b5f0208ac64",
+  "author": "Klára F. (ukázka)",
+  "body": "S pozemkem jsme dostali i srozumitelné vysvětlení územního plánu.",
+  "broker_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "is_demo": true,
+  "published": true
+ },
+ {
+  "id": "9fdeac38-c03d-46ac-a7f3-014424010d1f",
+  "author": "Lucie B. (ukázka)",
+  "body": "Telefon vždy někdo zvedl.",
+  "broker_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "is_demo": true,
+  "published": true
+ }
+]

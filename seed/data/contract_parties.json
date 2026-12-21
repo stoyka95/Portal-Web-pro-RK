@@ -1,0 +1,3620 @@
+[
+ {
+  "id": "6cf2688e-0802-46ab-a11b-bbf0ccec7af5",
+  "contract_id": "3e39d8bd-f743-40e9-a588-56d34036145a",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-06T12:00:00+01:00"
+ },
+ {
+  "id": "8eff9610-5bf6-46f8-a922-4980a621b7ed",
+  "contract_id": "3e39d8bd-f743-40e9-a588-56d34036145a",
+  "contact_id": "2be898be-e0c1-48ec-a89d-99436028fe37",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-06T13:00:00+01:00"
+ },
+ {
+  "id": "7f84d280-b959-422b-a05a-da9536465f44",
+  "contract_id": "ff5b083a-63fb-4997-a788-a292acecb00e",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-29T12:00:00+01:00"
+ },
+ {
+  "id": "a6778880-bf3b-4847-abc3-0ea917bef6e5",
+  "contract_id": "ff5b083a-63fb-4997-a788-a292acecb00e",
+  "contact_id": "eaca86ae-e7af-4ae4-a051-e04bee9fb9ed",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-29T13:00:00+01:00"
+ },
+ {
+  "id": "0ff47c26-5765-405c-a107-340b35f0e45c",
+  "contract_id": "aa26cf5f-9756-4610-a005-41a9c4ae8d2f",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "3d89d7d1-5061-4fc9-a8ed-8dcbfc72aaee",
+  "contract_id": "aa26cf5f-9756-4610-a005-41a9c4ae8d2f",
+  "contact_id": "8b01c86c-1758-424e-abd3-d65ddd4d956d",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "4738d214-ebe1-4b25-a387-b68d2aece0c3",
+  "contract_id": "3815e7ea-ae2d-4c88-a243-9261c60ad187",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-12-05T12:00:00+01:00"
+ },
+ {
+  "id": "4e6a7e7f-b292-49c7-afbf-fc666303f923",
+  "contract_id": "3815e7ea-ae2d-4c88-a243-9261c60ad187",
+  "contact_id": "4d1a489e-355d-48e7-ad12-9eebeaf985b5",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-12-05T13:00:00+01:00"
+ },
+ {
+  "id": "ae81052d-2ff1-46cf-a5c9-f7995fa0af7e",
+  "contract_id": "b390f973-357f-4fbd-af09-61c6381e3c20",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-03T12:00:00+02:00"
+ },
+ {
+  "id": "a3926564-c56f-47e2-a371-01e8d0ed1af6",
+  "contract_id": "b390f973-357f-4fbd-af09-61c6381e3c20",
+  "contact_id": "84caba31-6ef7-4b05-a0a2-600d3ac2dad9",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-03T13:00:00+02:00"
+ },
+ {
+  "id": "31f33563-651c-402d-abb4-ad0921066152",
+  "contract_id": "5f9dd0de-c4b3-4ac8-a57c-1dec37ae462e",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-30T12:00:00+01:00"
+ },
+ {
+  "id": "e77e7d77-11d0-4c25-ab69-697608b2d21f",
+  "contract_id": "5f9dd0de-c4b3-4ac8-a57c-1dec37ae462e",
+  "contact_id": "84caba31-6ef7-4b05-a0a2-600d3ac2dad9",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-30T13:00:00+01:00"
+ },
+ {
+  "id": "b9a14afd-c4a4-4872-a2d7-047d3fe49695",
+  "contract_id": "5f9dd0de-c4b3-4ac8-a57c-1dec37ae462e",
+  "contact_id": "12251319-f08f-448c-af80-54714235e951",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-10-30T14:00:00+01:00"
+ },
+ {
+  "id": "124badb6-ab52-4151-a478-868c79793f03",
+  "contract_id": "3e6bac09-51e5-4156-a78d-cbbaea440f32",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-16T12:00:00+01:00"
+ },
+ {
+  "id": "f963b434-7acb-4ad2-abe9-d0d2d52f8123",
+  "contract_id": "3e6bac09-51e5-4156-a78d-cbbaea440f32",
+  "contact_id": "84caba31-6ef7-4b05-a0a2-600d3ac2dad9",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-16T13:00:00+01:00"
+ },
+ {
+  "id": "6c1e5b17-3fa9-4ff9-a79e-9213696218cd",
+  "contract_id": "3e6bac09-51e5-4156-a78d-cbbaea440f32",
+  "contact_id": "12251319-f08f-448c-af80-54714235e951",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-11-16T14:00:00+01:00"
+ },
+ {
+  "id": "811b83ca-321e-4673-a652-d3f2e3262ce9",
+  "contract_id": "3a2e5de3-3cb4-486f-a2b1-7bbe15f2d3cc",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-29T12:00:00+01:00"
+ },
+ {
+  "id": "e5fd8801-6323-4f43-a3cc-05e560567d98",
+  "contract_id": "3a2e5de3-3cb4-486f-a2b1-7bbe15f2d3cc",
+  "contact_id": "ae43ebe4-ca75-4fd2-a4d3-74e6f03c6a3f",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-29T13:00:00+01:00"
+ },
+ {
+  "id": "26273e19-1454-46be-a71f-4930012de0f2",
+  "contract_id": "62b02d18-ec0e-4c5d-a9b9-b7a744287afe",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "762b8062-dd81-4360-a3ca-feebc47f23d7",
+  "contract_id": "62b02d18-ec0e-4c5d-a9b9-b7a744287afe",
+  "contact_id": "f8d37109-8ffa-4a35-a038-7b9552c3163b",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "c8cd9029-21b2-4beb-aa3b-b8b9f0d7936f",
+  "contract_id": "ed5df0d1-5789-4f00-a8ad-64df92788fd2",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-05T12:00:00+01:00"
+ },
+ {
+  "id": "75d9e2ec-3db4-4cd1-a740-58821a395ce4",
+  "contract_id": "ed5df0d1-5789-4f00-a8ad-64df92788fd2",
+  "contact_id": "93f38c75-5e2a-4e48-ae2c-766e2ebeebec",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-05T13:00:00+01:00"
+ },
+ {
+  "id": "fe888f72-c18e-46ba-a202-62f6add67695",
+  "contract_id": "6a9963e7-8b32-4f32-a63c-6809ebf51ade",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-09T12:00:00+02:00"
+ },
+ {
+  "id": "34149eff-c001-4ea8-a0de-387cf59a642a",
+  "contract_id": "6a9963e7-8b32-4f32-a63c-6809ebf51ade",
+  "contact_id": "0b48220c-cca5-4fdb-aff8-986f8899cf72",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-09T13:00:00+02:00"
+ },
+ {
+  "id": "947da5a4-65e7-449d-a82b-d7f898fbcdd1",
+  "contract_id": "59a74fcd-e5b3-4edb-a20e-5c27bc8cc163",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-31T12:00:00+01:00"
+ },
+ {
+  "id": "d2b8bff6-b52e-44a5-a9b9-a701f7b53287",
+  "contract_id": "59a74fcd-e5b3-4edb-a20e-5c27bc8cc163",
+  "contact_id": "0b48220c-cca5-4fdb-aff8-986f8899cf72",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-31T13:00:00+01:00"
+ },
+ {
+  "id": "9f574eb9-6bf9-4945-a9b1-b2406d5e32c9",
+  "contract_id": "59a74fcd-e5b3-4edb-a20e-5c27bc8cc163",
+  "contact_id": "e1d2b9a5-bd81-44d8-a226-a0679273ae96",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-10-31T14:00:00+01:00"
+ },
+ {
+  "id": "30e27f3a-c496-4087-a7b4-74a6b1b557b9",
+  "contract_id": "88e3d46e-9bee-41e7-aa4d-0b9faa148bb7",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-12-05T12:00:00+01:00"
+ },
+ {
+  "id": "aee4aaf1-fb64-4a46-ad03-d58b878aa796",
+  "contract_id": "88e3d46e-9bee-41e7-aa4d-0b9faa148bb7",
+  "contact_id": "0516a91e-0715-484e-a932-92a23085e5c8",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-12-05T13:00:00+01:00"
+ },
+ {
+  "id": "35a66363-8d47-45fd-a47e-0af6ca49ef9a",
+  "contract_id": "0d861806-116f-45b7-ac3f-177596f7e9de",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-12-05T12:00:00+01:00"
+ },
+ {
+  "id": "2d2c2a36-dbc7-4267-af40-8627e564e777",
+  "contract_id": "0d861806-116f-45b7-ac3f-177596f7e9de",
+  "contact_id": "ca436005-692e-4962-adfb-6613e1843aea",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-12-05T13:00:00+01:00"
+ },
+ {
+  "id": "a8e113c0-7ec7-4449-a201-1c98ef1fb274",
+  "contract_id": "8099dfea-8d55-4045-a342-a9a9a9861fbe",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-26T12:00:00+01:00"
+ },
+ {
+  "id": "c9b98eba-a123-4c59-ab41-792f76040814",
+  "contract_id": "8099dfea-8d55-4045-a342-a9a9a9861fbe",
+  "contact_id": "88532d73-96ac-40c2-a8d5-0def1b416ff5",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-26T13:00:00+01:00"
+ },
+ {
+  "id": "696aae21-6f81-4f2a-a1ab-6bb651b0a969",
+  "contract_id": "53bdf816-57a4-44b6-abdc-5ecf02aa5c80",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-06-30T12:00:00+02:00"
+ },
+ {
+  "id": "8e94847c-1cb5-4d02-aceb-30f48e74bed4",
+  "contract_id": "53bdf816-57a4-44b6-abdc-5ecf02aa5c80",
+  "contact_id": "2741882a-d303-4f4d-a72f-0a8c54ba1330",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-06-30T13:00:00+02:00"
+ },
+ {
+  "id": "4a70b7d9-b17c-42c8-aa28-4df79dc113d6",
+  "contract_id": "f9f810c3-6ef0-43d8-a667-b52e0dfaeac8",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-28T12:00:00+01:00"
+ },
+ {
+  "id": "0175c896-ad33-4fe5-aa76-fff9ae23706a",
+  "contract_id": "f9f810c3-6ef0-43d8-a667-b52e0dfaeac8",
+  "contact_id": "aba7256b-80f8-402a-ad1b-dce27a2cb9af",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-28T13:00:00+01:00"
+ },
+ {
+  "id": "f244a789-44dc-4a54-a69e-eb2ffd57565a",
+  "contract_id": "a61505b1-345a-46a5-a5de-3f49cb8904a5",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-06-30T12:00:00+02:00"
+ },
+ {
+  "id": "50896125-dd15-43e4-a3cc-d033e196fec7",
+  "contract_id": "a61505b1-345a-46a5-a5de-3f49cb8904a5",
+  "contact_id": "8f470637-433d-4f60-aade-1e922758f13d",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-06-30T13:00:00+02:00"
+ },
+ {
+  "id": "24dadeb7-255e-44b6-aca6-25c1211fa355",
+  "contract_id": "4fb635d5-98fd-413c-ab69-4f3dadba2051",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-30T12:00:00+02:00"
+ },
+ {
+  "id": "8ba6d7ea-37f8-4faf-a99c-2b05dab6b443",
+  "contract_id": "4fb635d5-98fd-413c-ab69-4f3dadba2051",
+  "contact_id": "0a93a5a9-f3b9-41b6-a793-016829efab7b",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-30T13:00:00+02:00"
+ },
+ {
+  "id": "d7d1e151-75f3-4a25-a11a-41bd3f5dfc57",
+  "contract_id": "9f20f680-a57a-4419-a5c8-31bb1bd74913",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-10T12:00:00+02:00"
+ },
+ {
+  "id": "23d6205b-6e0c-44c4-a9a9-53f734d65b8e",
+  "contract_id": "9f20f680-a57a-4419-a5c8-31bb1bd74913",
+  "contact_id": "6a0035f9-10df-4edb-afa6-7632838789a5",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-10T13:00:00+02:00"
+ },
+ {
+  "id": "991a4e92-1ed0-49ac-a0ba-f99392fecb8e",
+  "contract_id": "81223ede-703a-47f1-ad10-32567aaaa55e",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-04-24T12:00:00+02:00"
+ },
+ {
+  "id": "10d6ef04-e63d-4f57-a9e4-4fd2ee1589e7",
+  "contract_id": "81223ede-703a-47f1-ad10-32567aaaa55e",
+  "contact_id": "25ab151e-b949-4b23-abb1-0966346fdcbe",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-04-24T13:00:00+02:00"
+ },
+ {
+  "id": "cee71780-f0f1-4740-a0a5-afeb8d99c1bb",
+  "contract_id": "4dc3901f-e1c3-4e2e-a479-b03e50cb520f",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-29T12:00:00+02:00"
+ },
+ {
+  "id": "29074a06-08b7-4a45-a713-a490e61bf4fe",
+  "contract_id": "4dc3901f-e1c3-4e2e-a479-b03e50cb520f",
+  "contact_id": "25ab151e-b949-4b23-abb1-0966346fdcbe",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-29T13:00:00+02:00"
+ },
+ {
+  "id": "0c46523c-72bf-4ed6-ae05-cae4b257260c",
+  "contract_id": "4dc3901f-e1c3-4e2e-a479-b03e50cb520f",
+  "contact_id": "97a8f676-d7a5-421e-a614-3e461280ec3f",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-08-29T14:00:00+02:00"
+ },
+ {
+  "id": "c69b4515-d66f-408a-a96b-6587cdf7fffc",
+  "contract_id": "225a335f-8c98-411c-a4d9-b2da537d266d",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-08T12:00:00+01:00"
+ },
+ {
+  "id": "0da6dc65-95de-47f5-aba5-4e44bd75d3cf",
+  "contract_id": "225a335f-8c98-411c-a4d9-b2da537d266d",
+  "contact_id": "5390d73b-aacd-4402-aabc-c47a955f30b3",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-08T13:00:00+01:00"
+ },
+ {
+  "id": "400324cb-5c33-4cda-adce-9c558d549b4f",
+  "contract_id": "6d5597c5-1552-476c-a7c9-2755f3a35659",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-14T12:00:00+01:00"
+ },
+ {
+  "id": "3b76b3df-f4b2-45fc-a02a-590f97220e77",
+  "contract_id": "6d5597c5-1552-476c-a7c9-2755f3a35659",
+  "contact_id": "b41973e1-2ad4-4faf-a4a5-67c5bf5565f3",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-14T13:00:00+01:00"
+ },
+ {
+  "id": "b96fa155-aff0-4df2-a7bc-6984f83221d6",
+  "contract_id": "2ab41e39-7d59-4b2d-af1e-01435266da3e",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-20T12:00:00+02:00"
+ },
+ {
+  "id": "08c4a30b-17ad-447b-a2a3-4154bb564b7f",
+  "contract_id": "2ab41e39-7d59-4b2d-af1e-01435266da3e",
+  "contact_id": "8976e153-acc4-471e-a2c2-b2210183d529",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-20T13:00:00+02:00"
+ },
+ {
+  "id": "cdacb2ec-8a55-42d2-a6e9-9a18e8749180",
+  "contract_id": "2cffe98a-5658-44e1-ae2f-c3bb3dbc3e33",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-07T12:00:00+02:00"
+ },
+ {
+  "id": "e334c963-5e49-4ba4-a1d9-a13c0fbd2b88",
+  "contract_id": "2cffe98a-5658-44e1-ae2f-c3bb3dbc3e33",
+  "contact_id": "6a0035f9-10df-4edb-afa6-7632838789a5",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-07T13:00:00+02:00"
+ },
+ {
+  "id": "7648bb62-0d76-45b0-a589-a3f19c05767e",
+  "contract_id": "ebed980d-bfe5-46a6-a1ed-2151b94fee0b",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-11T12:00:00+02:00"
+ },
+ {
+  "id": "842a03d3-7c9c-4ffc-a526-4509663357c0",
+  "contract_id": "ebed980d-bfe5-46a6-a1ed-2151b94fee0b",
+  "contact_id": "39757773-17ce-4d2d-a2aa-23e612d1d67c",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-11T13:00:00+02:00"
+ },
+ {
+  "id": "debcdd1e-c08a-45f6-adef-1b88d6e0bd3b",
+  "contract_id": "3f3fc92d-4fbb-421c-aa5e-bfb6327931db",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-16T12:00:00+01:00"
+ },
+ {
+  "id": "60fc2e03-98b0-4342-a5e6-fc103e65970a",
+  "contract_id": "3f3fc92d-4fbb-421c-aa5e-bfb6327931db",
+  "contact_id": "9a23581f-83d9-43fb-a043-b6d35001256a",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-16T13:00:00+01:00"
+ },
+ {
+  "id": "2caba2a3-b144-4401-a3da-080063b14148",
+  "contract_id": "3157b936-d864-4eb8-a3a4-a43b86dbca39",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-20T12:00:00+02:00"
+ },
+ {
+  "id": "7dfeaa75-4613-44a2-a4c3-8039f4aab963",
+  "contract_id": "3157b936-d864-4eb8-a3a4-a43b86dbca39",
+  "contact_id": "e1c13eaf-4666-42bd-afd1-8c339be402e9",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-20T13:00:00+02:00"
+ },
+ {
+  "id": "074102bc-a0d7-458f-a222-7b03cc1531b0",
+  "contract_id": "16f29dca-e0a2-49e5-a0de-58d4ac14b550",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-08T12:00:00+01:00"
+ },
+ {
+  "id": "a8dd0e3c-57a6-4da5-abe3-31a74ae96ebe",
+  "contract_id": "16f29dca-e0a2-49e5-a0de-58d4ac14b550",
+  "contact_id": "4ead2e46-cb2a-4d60-a2d3-ebcf7d21c7d0",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-08T13:00:00+01:00"
+ },
+ {
+  "id": "074c0777-204d-4d81-a86e-99e108960008",
+  "contract_id": "2e4d55f0-4f21-40c4-a21e-e7686976cce7",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-24T12:00:00+01:00"
+ },
+ {
+  "id": "086eefda-3063-4e85-aa87-0c75df8503c1",
+  "contract_id": "2e4d55f0-4f21-40c4-a21e-e7686976cce7",
+  "contact_id": "68895b32-9d56-44c5-a009-6ad8e2427a90",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-24T13:00:00+01:00"
+ },
+ {
+  "id": "ca080867-5b2c-4ff6-a098-d6b4570a184a",
+  "contract_id": "f4fd71ad-4a7a-4ce6-af9b-3a38dcafacec",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-22T12:00:00+01:00"
+ },
+ {
+  "id": "b02c7cf6-4e27-448e-a7d3-cad11547a1ac",
+  "contract_id": "f4fd71ad-4a7a-4ce6-af9b-3a38dcafacec",
+  "contact_id": "9cee8f1c-4dca-4d07-a1bd-57085486d652",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-22T13:00:00+01:00"
+ },
+ {
+  "id": "66829cfc-c270-471b-adbb-25b0301273fb",
+  "contract_id": "5639e64b-36bb-474b-a7c3-dd6abcd81e95",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-19T12:00:00+02:00"
+ },
+ {
+  "id": "5c70d159-5ba6-43c0-a687-d09fb7a2fab3",
+  "contract_id": "5639e64b-36bb-474b-a7c3-dd6abcd81e95",
+  "contact_id": "a96dbe13-e918-4502-aa8c-f535f1f13568",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-19T13:00:00+02:00"
+ },
+ {
+  "id": "b52c0eb0-7e97-470e-a9ea-8b0d6aff9233",
+  "contract_id": "b5521b03-d752-4ad5-aa43-ff23a2c5b107",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "1c643b52-cd1d-4d1d-a51d-6ee439e9db2c",
+  "contract_id": "b5521b03-d752-4ad5-aa43-ff23a2c5b107",
+  "contact_id": "60826c4b-dda3-4afa-a80f-54e4a36bd744",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "ac869bfc-849b-4234-ade1-68dc551752c5",
+  "contract_id": "00019b5a-73f3-49a3-ae8e-da89ad924eb8",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-12-04T12:00:00+01:00"
+ },
+ {
+  "id": "01398f40-d480-4102-abfa-e3b822ca2556",
+  "contract_id": "00019b5a-73f3-49a3-ae8e-da89ad924eb8",
+  "contact_id": "aa624b55-489a-4911-aac8-247b26425652",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-12-04T13:00:00+01:00"
+ },
+ {
+  "id": "4d9e2964-0c74-4ece-a51d-fdb6c4dbaa86",
+  "contract_id": "576e2a4e-ef1c-4783-ab09-f8be019fbb83",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-20T12:00:00+02:00"
+ },
+ {
+  "id": "8b00b471-fcfe-493e-ae28-b85570733745",
+  "contract_id": "576e2a4e-ef1c-4783-ab09-f8be019fbb83",
+  "contact_id": "1c248fc6-071e-4f48-a085-feb762887b0a",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-20T13:00:00+02:00"
+ },
+ {
+  "id": "ee32bddf-17a1-4acf-af04-1aa20f4a5ede",
+  "contract_id": "5fa7353c-62c7-4ea2-ab74-e5e84e76efeb",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-04-11T12:00:00+02:00"
+ },
+ {
+  "id": "d5eb6efc-5b72-418c-ad3c-b3f2d34f1bb7",
+  "contract_id": "5fa7353c-62c7-4ea2-ab74-e5e84e76efeb",
+  "contact_id": "624cc241-5683-4c70-a780-825ed7c74b8a",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-04-11T13:00:00+02:00"
+ },
+ {
+  "id": "ca41aca0-80f3-4790-abdc-3dac7fd0bab3",
+  "contract_id": "61b6e456-0b18-42ea-a307-7cce9d7fcc84",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-22T12:00:00+02:00"
+ },
+ {
+  "id": "24e36fbd-ddfd-474f-a3ed-e50af3ec2f43",
+  "contract_id": "61b6e456-0b18-42ea-a307-7cce9d7fcc84",
+  "contact_id": "624cc241-5683-4c70-a780-825ed7c74b8a",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-22T13:00:00+02:00"
+ },
+ {
+  "id": "4af44007-0c2b-4a96-af43-10bc1aad73b8",
+  "contract_id": "61b6e456-0b18-42ea-a307-7cce9d7fcc84",
+  "contact_id": "c743e6d4-fb21-40c2-afa9-f24b32a02e0d",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-08-22T14:00:00+02:00"
+ },
+ {
+  "id": "1ba6458e-c6af-404b-ac86-8d7e286d5b7b",
+  "contract_id": "3b321ce0-d295-4715-a85a-a3c625156126",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-01T12:00:00+02:00"
+ },
+ {
+  "id": "ab77960a-77fe-48ad-aa29-55f1a619a96c",
+  "contract_id": "3b321ce0-d295-4715-a85a-a3c625156126",
+  "contact_id": "624cc241-5683-4c70-a780-825ed7c74b8a",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-01T13:00:00+02:00"
+ },
+ {
+  "id": "00152d00-b155-4133-ad46-862d01b2f55c",
+  "contract_id": "3b321ce0-d295-4715-a85a-a3c625156126",
+  "contact_id": "c743e6d4-fb21-40c2-afa9-f24b32a02e0d",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-10-01T14:00:00+02:00"
+ },
+ {
+  "id": "d05f02a3-ccd2-400a-a5df-ce9091b9f589",
+  "contract_id": "2db2fcc7-0f23-40c2-ab73-700ff63ac8c3",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-11T12:00:00+02:00"
+ },
+ {
+  "id": "d950d356-bd29-48fb-a34b-d1c558d27f6f",
+  "contract_id": "2db2fcc7-0f23-40c2-ab73-700ff63ac8c3",
+  "contact_id": "4e5622d0-271e-4c61-af1c-bba263f398fe",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-11T13:00:00+02:00"
+ },
+ {
+  "id": "94469d9e-8058-4128-a6ac-206542e908e0",
+  "contract_id": "99d478c6-d3df-43f7-a042-5af84930cb22",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-13T12:00:00+02:00"
+ },
+ {
+  "id": "4d9e11b8-9dec-4a32-acf1-5e39492198a9",
+  "contract_id": "99d478c6-d3df-43f7-a042-5af84930cb22",
+  "contact_id": "ce38ae1f-41ee-42ce-a078-a23b59157d58",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-13T13:00:00+02:00"
+ },
+ {
+  "id": "13e4c3f5-c35f-46df-a0ec-ad1ea776913d",
+  "contract_id": "24100057-c835-49c7-ac28-6cef9c0d2082",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-11T12:00:00+02:00"
+ },
+ {
+  "id": "9f9e122b-ccc4-4709-abbc-7a6bf3b3a44a",
+  "contract_id": "24100057-c835-49c7-ac28-6cef9c0d2082",
+  "contact_id": "61460474-10ff-44e1-afff-ee10a257e482",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-11T13:00:00+02:00"
+ },
+ {
+  "id": "cf88abb4-9a89-4193-aaba-f1c36537c033",
+  "contract_id": "8a8de05f-3a90-4f60-a4b4-6c40a0150b30",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-05T12:00:00+02:00"
+ },
+ {
+  "id": "f5171666-d7a4-4e85-a55c-956c7fa943ee",
+  "contract_id": "8a8de05f-3a90-4f60-a4b4-6c40a0150b30",
+  "contact_id": "b124d3ef-d85d-4ced-aa49-86701c01d2d7",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-05T13:00:00+02:00"
+ },
+ {
+  "id": "2584e98d-5366-40e3-ad94-68faf50b3062",
+  "contract_id": "f21ac654-1f2a-4c24-a3c9-8d8a78b5f1bd",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-16T12:00:00+02:00"
+ },
+ {
+  "id": "5c1c107f-dee1-4994-ac8e-91eb389bf216",
+  "contract_id": "f21ac654-1f2a-4c24-a3c9-8d8a78b5f1bd",
+  "contact_id": "b124d3ef-d85d-4ced-aa49-86701c01d2d7",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-16T13:00:00+02:00"
+ },
+ {
+  "id": "f6faeb6e-d21e-4637-adfd-e831ea867bef",
+  "contract_id": "f21ac654-1f2a-4c24-a3c9-8d8a78b5f1bd",
+  "contact_id": "48634d6c-5fb7-4d34-ac72-fd8005b73eea",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-10-16T14:00:00+02:00"
+ },
+ {
+  "id": "c26aa4f2-d6f4-4686-a3df-92864a41d260",
+  "contract_id": "4e52dff3-803c-4021-a551-d138cf5bdea8",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-05-03T12:00:00+02:00"
+ },
+ {
+  "id": "b83cbe9b-e20a-4efc-ae68-6583cf617283",
+  "contract_id": "4e52dff3-803c-4021-a551-d138cf5bdea8",
+  "contact_id": "b58942fc-1349-45a4-a5ec-3bfed4ec8709",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-05-03T13:00:00+02:00"
+ },
+ {
+  "id": "c56acd00-af99-4b72-a1f7-576f6ec82cbb",
+  "contract_id": "c4e57070-7123-4ece-a245-d80075a4188b",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-31T12:00:00+02:00"
+ },
+ {
+  "id": "496ae41f-5830-487c-a48b-954463c31021",
+  "contract_id": "c4e57070-7123-4ece-a245-d80075a4188b",
+  "contact_id": "b58942fc-1349-45a4-a5ec-3bfed4ec8709",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-31T13:00:00+02:00"
+ },
+ {
+  "id": "444764b0-c5a5-4960-a24d-4c91c7300a43",
+  "contract_id": "c4e57070-7123-4ece-a245-d80075a4188b",
+  "contact_id": "23868994-812f-4c54-ad93-471efaa86120",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-08-31T14:00:00+02:00"
+ },
+ {
+  "id": "f7504881-78c5-4a31-a9e1-5c7af4a190b2",
+  "contract_id": "7315c4bc-e541-4878-a246-da13d00100b6",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-07T12:00:00+02:00"
+ },
+ {
+  "id": "00244025-b402-4ac3-a640-7d4ae0d7abaa",
+  "contract_id": "7315c4bc-e541-4878-a246-da13d00100b6",
+  "contact_id": "b58942fc-1349-45a4-a5ec-3bfed4ec8709",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-07T13:00:00+02:00"
+ },
+ {
+  "id": "c07651ce-74ef-422e-a134-ac12d1309d99",
+  "contract_id": "7315c4bc-e541-4878-a246-da13d00100b6",
+  "contact_id": "23868994-812f-4c54-ad93-471efaa86120",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-10-07T14:00:00+02:00"
+ },
+ {
+  "id": "5800be0c-5a04-4f74-a181-88c8a3218ce0",
+  "contract_id": "728398d0-5d83-4755-a59b-af81129617c0",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-29T12:00:00+02:00"
+ },
+ {
+  "id": "a4e79b1a-2bf3-4f9d-a54c-f1636da2cdbe",
+  "contract_id": "728398d0-5d83-4755-a59b-af81129617c0",
+  "contact_id": "27ca5350-7bf5-4052-a65b-14186f372eb8",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-29T13:00:00+02:00"
+ },
+ {
+  "id": "a508ff92-56ca-46f0-ae1e-c868e8077c83",
+  "contract_id": "ecab7106-0332-4390-ad8e-36909d8fa6b6",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-19T12:00:00+02:00"
+ },
+ {
+  "id": "0431b1fb-5b95-4805-aa02-8eeaf518ea73",
+  "contract_id": "ecab7106-0332-4390-ad8e-36909d8fa6b6",
+  "contact_id": "4b6f881d-925e-418c-af2d-da5d4569aa11",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-19T13:00:00+02:00"
+ },
+ {
+  "id": "b2791fe6-269f-4634-ab7b-42cb166019d5",
+  "contract_id": "671b4a7f-0da8-4c1a-a19c-1655312e09f5",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-17T12:00:00+02:00"
+ },
+ {
+  "id": "a2b83e3a-e9e4-486e-a196-abc850eaffff",
+  "contract_id": "671b4a7f-0da8-4c1a-a19c-1655312e09f5",
+  "contact_id": "1ae09928-aa8e-43f6-ae0d-eb9ea6b20f92",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-17T13:00:00+02:00"
+ },
+ {
+  "id": "5caffdfd-bac1-4697-aa62-bd444dd16416",
+  "contract_id": "a1a0e787-7e3e-4006-a0d6-a1e5538a4600",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-09T12:00:00+01:00"
+ },
+ {
+  "id": "f0d3e048-d195-4b85-a583-d540b4ab87d0",
+  "contract_id": "a1a0e787-7e3e-4006-a0d6-a1e5538a4600",
+  "contact_id": "391e1f54-0f5a-4989-a2b4-99a9a5d4b238",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-09T13:00:00+01:00"
+ },
+ {
+  "id": "2e1572e9-1a35-4dd4-a8d9-76cc1beec832",
+  "contract_id": "144edc7f-6551-4d93-a57c-bceb419c0041",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-06T12:00:00+02:00"
+ },
+ {
+  "id": "12d2910c-91e4-46db-ac45-9e693e76de42",
+  "contract_id": "144edc7f-6551-4d93-a57c-bceb419c0041",
+  "contact_id": "61d7a37d-d596-4233-a333-89a074a6cd7e",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-06T13:00:00+02:00"
+ },
+ {
+  "id": "f2f3ae07-16fc-45a0-a8f6-b1c14e78250e",
+  "contract_id": "4c776aad-0819-4b13-acfa-67d4eb837799",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-02T12:00:00+02:00"
+ },
+ {
+  "id": "7fd1a56c-174e-424d-ad2d-c3b1c3240371",
+  "contract_id": "4c776aad-0819-4b13-acfa-67d4eb837799",
+  "contact_id": "61460474-10ff-44e1-afff-ee10a257e482",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-02T13:00:00+02:00"
+ },
+ {
+  "id": "b6cc32b2-1583-4515-a8a1-0cb9391059c9",
+  "contract_id": "b9996682-8468-4192-a557-4e3239b85126",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-23T12:00:00+02:00"
+ },
+ {
+  "id": "b87f18b5-3e0e-4ae3-a337-c0ffddb6e519",
+  "contract_id": "b9996682-8468-4192-a557-4e3239b85126",
+  "contact_id": "40196839-db4c-4f5e-a0b7-df2c4dd6ff46",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-23T13:00:00+02:00"
+ },
+ {
+  "id": "f417c8b4-5b15-48e5-ac31-9d91a0370dec",
+  "contract_id": "ee24b03e-de5e-4535-ad3a-b77c81988847",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-11T12:00:00+01:00"
+ },
+ {
+  "id": "2210995e-3150-401d-ac1e-e18ac3c7a9e3",
+  "contract_id": "ee24b03e-de5e-4535-ad3a-b77c81988847",
+  "contact_id": "40196839-db4c-4f5e-a0b7-df2c4dd6ff46",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-11T13:00:00+01:00"
+ },
+ {
+  "id": "25e7dff9-d11c-4dcb-a13a-c3f137292fde",
+  "contract_id": "ee24b03e-de5e-4535-ad3a-b77c81988847",
+  "contact_id": "acbf0b49-4b28-491c-a6ad-f1ab8737d6a8",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-11-11T14:00:00+01:00"
+ },
+ {
+  "id": "6bee992c-39fa-457a-ad1e-404782ecc298",
+  "contract_id": "a90d03bf-df04-4b4e-ad77-139e87e652fa",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-05-15T12:00:00+02:00"
+ },
+ {
+  "id": "f92641e4-6529-47b2-af0e-e4179353d1f9",
+  "contract_id": "a90d03bf-df04-4b4e-ad77-139e87e652fa",
+  "contact_id": "4ac2af79-2cd7-48cc-a095-1dd0e08be745",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-05-15T13:00:00+02:00"
+ },
+ {
+  "id": "9295cd6e-4542-4408-afc3-77c6c9180eb7",
+  "contract_id": "baf493da-f636-4455-aba0-4a6138cc4632",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-06T12:00:00+02:00"
+ },
+ {
+  "id": "a9874fbd-3f2b-4a47-a941-b08cdbd5108f",
+  "contract_id": "baf493da-f636-4455-aba0-4a6138cc4632",
+  "contact_id": "4ac2af79-2cd7-48cc-a095-1dd0e08be745",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-06T13:00:00+02:00"
+ },
+ {
+  "id": "d6d29814-a3c8-4cd0-a4ba-ed8dab4c63aa",
+  "contract_id": "baf493da-f636-4455-aba0-4a6138cc4632",
+  "contact_id": "c743e6d4-fb21-40c2-afa9-f24b32a02e0d",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-09-06T14:00:00+02:00"
+ },
+ {
+  "id": "1294b08b-c864-4c43-a070-5472533d9d7b",
+  "contract_id": "ff942d23-a665-4871-aaaf-8864dc6c0db5",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-12-03T12:00:00+01:00"
+ },
+ {
+  "id": "eb297708-8e6b-4a24-aa8d-48ac8c40509a",
+  "contract_id": "ff942d23-a665-4871-aaaf-8864dc6c0db5",
+  "contact_id": "5467f13e-abe4-45c2-a8c9-ed2df0db80c0",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-12-03T13:00:00+01:00"
+ },
+ {
+  "id": "662c0160-90a2-4f22-a37b-890a1b4d860f",
+  "contract_id": "0e66049f-23c3-4f1f-aa25-f62a3b0f4d11",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-21T12:00:00+02:00"
+ },
+ {
+  "id": "58af268f-93e1-4b84-adf8-97ca9095c89a",
+  "contract_id": "0e66049f-23c3-4f1f-aa25-f62a3b0f4d11",
+  "contact_id": "c5ba2994-1b01-4cb5-a222-fc3169d471c5",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-21T13:00:00+02:00"
+ },
+ {
+  "id": "918527ca-d848-46cf-a98c-c923dfb2bfaa",
+  "contract_id": "0454a2d7-dfab-4488-aba1-4fda8cf2e3e6",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-14T12:00:00+02:00"
+ },
+ {
+  "id": "57a0694c-a5bc-4318-a69c-7dcc9b7896df",
+  "contract_id": "0454a2d7-dfab-4488-aba1-4fda8cf2e3e6",
+  "contact_id": "aba7256b-80f8-402a-ad1b-dce27a2cb9af",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-14T13:00:00+02:00"
+ },
+ {
+  "id": "e15f2a06-1ec1-4767-a831-abac8180da97",
+  "contract_id": "9818555a-01a4-4b76-ad20-b3a8f9ac3a22",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-03T12:00:00+02:00"
+ },
+ {
+  "id": "0377fe18-c0a7-4320-a42a-9c267cc40d20",
+  "contract_id": "9818555a-01a4-4b76-ad20-b3a8f9ac3a22",
+  "contact_id": "f04e7462-d71c-4793-afc0-7988298d27e5",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-03T13:00:00+02:00"
+ },
+ {
+  "id": "7c1719bf-2a48-438b-a4bb-d1975cf5d458",
+  "contract_id": "a86bea2f-81c8-4487-abca-bb50a925dc01",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-27T12:00:00+01:00"
+ },
+ {
+  "id": "c5a91389-7083-4d6d-a9e5-e3332fd6e5f4",
+  "contract_id": "a86bea2f-81c8-4487-abca-bb50a925dc01",
+  "contact_id": "ff4cd35e-7fe5-43dd-a03c-94c299b0009c",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-27T13:00:00+01:00"
+ },
+ {
+  "id": "0ba845c5-3a30-45e6-a722-b93c8d5bc558",
+  "contract_id": "7d180d6b-21de-4986-ad56-a188f6e0b630",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-22T12:00:00+01:00"
+ },
+ {
+  "id": "a4ec3ad4-cc54-4bf1-acfb-34cf0503ce1b",
+  "contract_id": "7d180d6b-21de-4986-ad56-a188f6e0b630",
+  "contact_id": "c79cce9e-cb47-4647-ad57-5d7de205550b",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-22T13:00:00+01:00"
+ },
+ {
+  "id": "3ca7a652-2841-4286-a163-5fed914baa6a",
+  "contract_id": "00019941-aa18-4d54-a7ac-46982c9a42f4",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-10T12:00:00+02:00"
+ },
+ {
+  "id": "e638eb19-935b-4cd6-a08d-fdd3b8e134d0",
+  "contract_id": "00019941-aa18-4d54-a7ac-46982c9a42f4",
+  "contact_id": "46b71d59-e1c8-4201-a3ee-9a7a92fab877",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-10T13:00:00+02:00"
+ },
+ {
+  "id": "e9925617-4d1d-4dd4-ae9d-9f13e9d08b78",
+  "contract_id": "6476cac7-67f0-4f70-a741-105983e99192",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-22T12:00:00+02:00"
+ },
+ {
+  "id": "c69a53a3-66d0-4c40-ae33-e506b7fe723f",
+  "contract_id": "6476cac7-67f0-4f70-a741-105983e99192",
+  "contact_id": "a18e1578-1077-46a1-a3ad-cc3ec857ef96",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-22T13:00:00+02:00"
+ },
+ {
+  "id": "08773367-8079-4008-a7f8-7480754f97fa",
+  "contract_id": "30410292-154f-467d-a393-5d7d5a17a27e",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-10T12:00:00+02:00"
+ },
+ {
+  "id": "ce6c0ad0-d990-41fc-a583-dd3d2863b0d8",
+  "contract_id": "30410292-154f-467d-a393-5d7d5a17a27e",
+  "contact_id": "2fb8e175-7cea-47c5-a100-540f105f5554",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-10T13:00:00+02:00"
+ },
+ {
+  "id": "302ab8b9-45db-48e3-a57e-9cd5ac405789",
+  "contract_id": "45cde37b-f62b-4bec-ab8d-a6850aecb7e9",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-27T12:00:00+02:00"
+ },
+ {
+  "id": "ea2eabd0-6009-4a89-aa2d-d8021a9f2dd0",
+  "contract_id": "45cde37b-f62b-4bec-ab8d-a6850aecb7e9",
+  "contact_id": "703d7dca-8760-429a-a507-3477997209c1",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-27T13:00:00+02:00"
+ },
+ {
+  "id": "2863391a-5e34-470d-afc7-640da1857e88",
+  "contract_id": "14b7519b-12f3-418d-ab30-5b454dfece9a",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-19T12:00:00+02:00"
+ },
+ {
+  "id": "ecf1eba1-d683-4178-afd6-aba3e8287e28",
+  "contract_id": "14b7519b-12f3-418d-ab30-5b454dfece9a",
+  "contact_id": "3f6df48e-1dc4-437a-a0bb-1bda4d39db62",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-19T13:00:00+02:00"
+ },
+ {
+  "id": "5e47ae3c-4af7-47c2-a7c9-0c29b8e64d97",
+  "contract_id": "1e88871a-5b1a-484d-a0a9-017fbcf312f0",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-03-04T12:00:00+01:00"
+ },
+ {
+  "id": "d879f5bc-04c4-4485-ae3c-53ee191c3021",
+  "contract_id": "1e88871a-5b1a-484d-a0a9-017fbcf312f0",
+  "contact_id": "02ae7e0c-3679-4386-af77-75dc507d9406",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-03-04T13:00:00+01:00"
+ },
+ {
+  "id": "46c4f562-920a-4599-a83e-df70336c5d1b",
+  "contract_id": "d5ffb180-199e-4c83-acbb-d1340b7d8a74",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-01T12:00:00+02:00"
+ },
+ {
+  "id": "3418f05e-8acf-43bc-ac92-5b7e724af63a",
+  "contract_id": "d5ffb180-199e-4c83-acbb-d1340b7d8a74",
+  "contact_id": "02ae7e0c-3679-4386-af77-75dc507d9406",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-01T13:00:00+02:00"
+ },
+ {
+  "id": "3aff2768-00d4-4cb2-a104-7a14c3b66fca",
+  "contract_id": "d5ffb180-199e-4c83-acbb-d1340b7d8a74",
+  "contact_id": "b6559c00-a9a8-41ba-a7cf-c1326705ca33",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-08-01T14:00:00+02:00"
+ },
+ {
+  "id": "73e107d8-a68c-4c67-a456-85ebf69d25e5",
+  "contract_id": "c48f0edf-0fea-47d5-af69-c5977a662848",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-17T12:00:00+02:00"
+ },
+ {
+  "id": "0f0d64b6-074e-4a33-a8d6-829411930b56",
+  "contract_id": "c48f0edf-0fea-47d5-af69-c5977a662848",
+  "contact_id": "02ae7e0c-3679-4386-af77-75dc507d9406",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-17T13:00:00+02:00"
+ },
+ {
+  "id": "3f3f61a4-7a73-4041-affa-f3840e1702ab",
+  "contract_id": "c48f0edf-0fea-47d5-af69-c5977a662848",
+  "contact_id": "b6559c00-a9a8-41ba-a7cf-c1326705ca33",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-09-17T14:00:00+02:00"
+ },
+ {
+  "id": "f3596960-276f-478f-ad9f-4368cf5c7068",
+  "contract_id": "39cf7839-722c-498f-ae0c-6a42b8353d15",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-02-25T12:00:00+01:00"
+ },
+ {
+  "id": "c39424c4-8133-49a8-a300-9372fc717d91",
+  "contract_id": "39cf7839-722c-498f-ae0c-6a42b8353d15",
+  "contact_id": "deebc5d6-8431-425d-a4de-906e5c8cd8d0",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-02-25T13:00:00+01:00"
+ },
+ {
+  "id": "44ceb907-51bf-4a40-aa19-52036ef7c7cc",
+  "contract_id": "b777b53e-e0ca-4c1e-a8a3-2925c01b335f",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-07-26T12:00:00+02:00"
+ },
+ {
+  "id": "0bc5c400-2482-402e-a73b-85e75c362a46",
+  "contract_id": "b777b53e-e0ca-4c1e-a8a3-2925c01b335f",
+  "contact_id": "deebc5d6-8431-425d-a4de-906e5c8cd8d0",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-07-26T13:00:00+02:00"
+ },
+ {
+  "id": "8540b7c8-67c3-4db7-ab42-1f681d2ea098",
+  "contract_id": "b777b53e-e0ca-4c1e-a8a3-2925c01b335f",
+  "contact_id": "b9e469b2-fbbb-4dac-af3c-b9f5cf90469f",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-07-26T14:00:00+02:00"
+ },
+ {
+  "id": "b0b5c089-43ea-46bf-a801-25da5e899960",
+  "contract_id": "1b28e91a-ea4f-4769-a432-23544535a561",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-13T12:00:00+02:00"
+ },
+ {
+  "id": "e7d14fe2-30d5-4cea-aeac-3d109f97a257",
+  "contract_id": "1b28e91a-ea4f-4769-a432-23544535a561",
+  "contact_id": "deebc5d6-8431-425d-a4de-906e5c8cd8d0",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-13T13:00:00+02:00"
+ },
+ {
+  "id": "8f9f2a4f-3952-4e6b-a815-ff1d2003de6c",
+  "contract_id": "1b28e91a-ea4f-4769-a432-23544535a561",
+  "contact_id": "b9e469b2-fbbb-4dac-af3c-b9f5cf90469f",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-09-13T14:00:00+02:00"
+ },
+ {
+  "id": "53644c4e-c2be-4025-abee-410b7ea226dd",
+  "contract_id": "49dc6172-b5c3-4ff6-aaab-63f563c9397e",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-10T12:00:00+02:00"
+ },
+ {
+  "id": "8b3d1d4d-0f38-4cd4-ad86-790d9e8b8a34",
+  "contract_id": "49dc6172-b5c3-4ff6-aaab-63f563c9397e",
+  "contact_id": "60a977ef-59e1-4229-a0ab-3adc6a264dcf",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-10T13:00:00+02:00"
+ },
+ {
+  "id": "0d84e535-5908-425a-a4ce-36251ffd3186",
+  "contract_id": "57fa858f-2579-4584-ac5b-fe11d45f9000",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-09T12:00:00+02:00"
+ },
+ {
+  "id": "d9a6cb13-39e8-4e65-a667-c8b79ce4fd97",
+  "contract_id": "57fa858f-2579-4584-ac5b-fe11d45f9000",
+  "contact_id": "cd0eb9ac-98d1-44f1-aaa8-7fde7048afcd",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-09T13:00:00+02:00"
+ },
+ {
+  "id": "652833ec-5530-4206-aa98-499750f620e9",
+  "contract_id": "2a02cea9-8a1c-409c-a225-bcb361436774",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-12-10T12:00:00+01:00"
+ },
+ {
+  "id": "a6fe9fde-9edd-42e7-af0b-290821ddc2c7",
+  "contract_id": "2a02cea9-8a1c-409c-a225-bcb361436774",
+  "contact_id": "bf91ea76-21fd-4abe-aae5-4d2a0e24b398",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-12-10T13:00:00+01:00"
+ },
+ {
+  "id": "40eff018-5ccb-460c-a0ac-013ddb3332b6",
+  "contract_id": "3a0f5938-8eb7-4bc6-a946-2af98b4c6e39",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-03-07T12:00:00+01:00"
+ },
+ {
+  "id": "fc59702d-ef4f-4f31-a682-0fc5204dc2a9",
+  "contract_id": "3a0f5938-8eb7-4bc6-a946-2af98b4c6e39",
+  "contact_id": "f978c305-9924-4c6a-ab22-5cb874a9be74",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-03-07T13:00:00+01:00"
+ },
+ {
+  "id": "55420325-78b6-488f-a059-526a2244558e",
+  "contract_id": "a9f36ae8-ad63-4bd6-aaf6-f712bad5d3e4",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-07-31T12:00:00+02:00"
+ },
+ {
+  "id": "d91a725e-ef8f-42e5-a54e-db0d6a745790",
+  "contract_id": "a9f36ae8-ad63-4bd6-aaf6-f712bad5d3e4",
+  "contact_id": "f978c305-9924-4c6a-ab22-5cb874a9be74",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-07-31T13:00:00+02:00"
+ },
+ {
+  "id": "b5b238bd-b706-4ab3-a584-67d7964f6460",
+  "contract_id": "a9f36ae8-ad63-4bd6-aaf6-f712bad5d3e4",
+  "contact_id": "9b124da2-0934-49fa-a650-afde786d0041",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-07-31T14:00:00+02:00"
+ },
+ {
+  "id": "c525eeef-e0f8-4c69-a80c-c30e511c7405",
+  "contract_id": "8b916718-f9db-4bd7-a97e-6224c0e463f1",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-17T12:00:00+02:00"
+ },
+ {
+  "id": "e8773a14-cfa7-4fe9-a921-74e39208ceab",
+  "contract_id": "8b916718-f9db-4bd7-a97e-6224c0e463f1",
+  "contact_id": "f978c305-9924-4c6a-ab22-5cb874a9be74",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-17T13:00:00+02:00"
+ },
+ {
+  "id": "80331643-2eff-4f5b-a918-33f3d53d8ab6",
+  "contract_id": "8b916718-f9db-4bd7-a97e-6224c0e463f1",
+  "contact_id": "9b124da2-0934-49fa-a650-afde786d0041",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-09-17T14:00:00+02:00"
+ },
+ {
+  "id": "2f3bcda4-d599-4280-a215-55a2b30e9340",
+  "contract_id": "cb5e0fc9-9406-44bb-ab11-89f8c32f7e5b",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-12T12:00:00+02:00"
+ },
+ {
+  "id": "d9274a94-0af7-4ac5-abea-436abfbd1dcc",
+  "contract_id": "cb5e0fc9-9406-44bb-ab11-89f8c32f7e5b",
+  "contact_id": "40954e10-2a5d-4bc4-a87b-c4412533d651",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-12T13:00:00+02:00"
+ },
+ {
+  "id": "2129c836-0f9b-4ffc-aa3c-3d44ba6c2d42",
+  "contract_id": "f33d49d9-a019-4d0a-a985-6fb92c44b35e",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-07-07T12:00:00+02:00"
+ },
+ {
+  "id": "395e515f-d05d-46ae-a44f-50aad5644b7b",
+  "contract_id": "f33d49d9-a019-4d0a-a985-6fb92c44b35e",
+  "contact_id": "f66aa2d6-f3ec-404b-a395-db1ecc0428c7",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-07-07T13:00:00+02:00"
+ },
+ {
+  "id": "34d8b9aa-97a7-45b6-a9e8-3deea7a3a485",
+  "contract_id": "aac50c52-decc-4113-ade5-8427396544a9",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-03-15T12:00:00+01:00"
+ },
+ {
+  "id": "54166613-870a-4ca3-a620-2f0669caacd6",
+  "contract_id": "aac50c52-decc-4113-ade5-8427396544a9",
+  "contact_id": "7db55f12-4cb7-4840-a762-e5b21d2c9459",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-03-15T13:00:00+01:00"
+ },
+ {
+  "id": "205ec96b-ff5e-4e15-ac0e-e8a1e68d4f34",
+  "contract_id": "e5fcd199-29d4-4ebd-a862-ea2bef0aa644",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-07T12:00:00+02:00"
+ },
+ {
+  "id": "2deb388b-6a79-4cae-ac45-d12f5001e501",
+  "contract_id": "e5fcd199-29d4-4ebd-a862-ea2bef0aa644",
+  "contact_id": "7db55f12-4cb7-4840-a762-e5b21d2c9459",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-07T13:00:00+02:00"
+ },
+ {
+  "id": "56b0c96c-d47b-4ef6-a4a0-cc3a1281206a",
+  "contract_id": "e5fcd199-29d4-4ebd-a862-ea2bef0aa644",
+  "contact_id": "b650dfa8-ac46-4ee7-aefe-33a82578002d",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-08-07T14:00:00+02:00"
+ },
+ {
+  "id": "68fd9638-d74e-41ec-ac8b-ef9938d440a9",
+  "contract_id": "0756114e-6eb2-4571-a780-574ba6072f92",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-21T12:00:00+02:00"
+ },
+ {
+  "id": "868985e4-7572-45b8-adbe-e69e10765d0f",
+  "contract_id": "0756114e-6eb2-4571-a780-574ba6072f92",
+  "contact_id": "7db55f12-4cb7-4840-a762-e5b21d2c9459",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-21T13:00:00+02:00"
+ },
+ {
+  "id": "45796b33-49a9-45cc-a120-1c1cac7d4601",
+  "contract_id": "0756114e-6eb2-4571-a780-574ba6072f92",
+  "contact_id": "b650dfa8-ac46-4ee7-aefe-33a82578002d",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-09-21T14:00:00+02:00"
+ },
+ {
+  "id": "c51a7cfc-4420-47ba-a4c8-f652e6a8de14",
+  "contract_id": "ea0c9379-e069-417e-a615-700df3807446",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-29T12:00:00+01:00"
+ },
+ {
+  "id": "80962435-8b32-4443-a686-6f572053e8af",
+  "contract_id": "ea0c9379-e069-417e-a615-700df3807446",
+  "contact_id": "dee412be-8c43-47a4-a269-8f0b69938881",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-29T13:00:00+01:00"
+ },
+ {
+  "id": "22194589-c2ea-41fb-a915-e62df332347d",
+  "contract_id": "19228a9d-eb6e-455a-a2fd-bd13c93f0f7c",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-22T12:00:00+01:00"
+ },
+ {
+  "id": "8a40b9ae-692d-44d8-aab4-d9d9acd98a9b",
+  "contract_id": "19228a9d-eb6e-455a-a2fd-bd13c93f0f7c",
+  "contact_id": "7c867bb7-f8f6-4658-ab01-0f30b9756723",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-22T13:00:00+01:00"
+ },
+ {
+  "id": "2389e06d-174f-4a21-ac4c-0dfd4368db47",
+  "contract_id": "24ea031f-ee6c-424c-a610-2c779795ab89",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-29T12:00:00+02:00"
+ },
+ {
+  "id": "d4214cf7-f97c-4554-a546-547f00c3e44b",
+  "contract_id": "24ea031f-ee6c-424c-a610-2c779795ab89",
+  "contact_id": "2f1fdd6c-469b-4716-abff-45b337154367",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-29T13:00:00+02:00"
+ },
+ {
+  "id": "6f8628bf-34f5-4a60-a907-12ddc4b6f1a0",
+  "contract_id": "124fa697-1347-4b42-ab64-7af5d935c95a",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "45bef558-2125-4f13-afa4-a2e64adaa2b6",
+  "contract_id": "124fa697-1347-4b42-ab64-7af5d935c95a",
+  "contact_id": "2f1fdd6c-469b-4716-abff-45b337154367",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "c880bfe6-ee0e-4f35-a275-944ade61bfb1",
+  "contract_id": "124fa697-1347-4b42-ab64-7af5d935c95a",
+  "contact_id": "79c901a7-4fad-4807-af38-a5f405298027",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "30c7049a-9f2e-45d4-ab63-b3d473617167",
+  "contract_id": "2f0ac1e3-ad66-43a2-a399-91c98f3cc51d",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-03-06T12:00:00+01:00"
+ },
+ {
+  "id": "f7839168-267b-4260-af4c-b69030194420",
+  "contract_id": "2f0ac1e3-ad66-43a2-a399-91c98f3cc51d",
+  "contact_id": "3ae995f9-40f1-4d17-aee1-7fd534b3c411",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-03-06T13:00:00+01:00"
+ },
+ {
+  "id": "54f231a7-e928-4f83-a6fb-0594305d862e",
+  "contract_id": "f7f1efed-49b1-49a5-a46a-596b66615135",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-04T12:00:00+02:00"
+ },
+ {
+  "id": "9a1dcd7c-63c9-40e3-ad6a-017c1f3871fb",
+  "contract_id": "f7f1efed-49b1-49a5-a46a-596b66615135",
+  "contact_id": "3ae995f9-40f1-4d17-aee1-7fd534b3c411",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-04T13:00:00+02:00"
+ },
+ {
+  "id": "864754ea-38a5-4e03-a5f3-62d580cfae04",
+  "contract_id": "f7f1efed-49b1-49a5-a46a-596b66615135",
+  "contact_id": "fc473842-0843-46d5-a4c3-7734bb9ea6dd",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-08-04T14:00:00+02:00"
+ },
+ {
+  "id": "557e5575-c9d0-41ba-ab3d-9d928fd8ff43",
+  "contract_id": "f9602f77-7dd6-42f9-a732-8262a66d9a6b",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-19T12:00:00+02:00"
+ },
+ {
+  "id": "2097dabb-8f46-4398-a65c-7d3e0752d7ad",
+  "contract_id": "f9602f77-7dd6-42f9-a732-8262a66d9a6b",
+  "contact_id": "3ae995f9-40f1-4d17-aee1-7fd534b3c411",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-19T13:00:00+02:00"
+ },
+ {
+  "id": "ddf43260-953b-46e9-a71f-005d2aaaf67d",
+  "contract_id": "f9602f77-7dd6-42f9-a732-8262a66d9a6b",
+  "contact_id": "fc473842-0843-46d5-a4c3-7734bb9ea6dd",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-09-19T14:00:00+02:00"
+ },
+ {
+  "id": "f256ef5a-d6eb-4c09-a960-32e7c4817330",
+  "contract_id": "80a407cc-11f5-45a7-aef1-836051ad7555",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-02-18T12:00:00+01:00"
+ },
+ {
+  "id": "ac987de7-f1c2-4dff-a8ae-2131c8e90e2b",
+  "contract_id": "80a407cc-11f5-45a7-aef1-836051ad7555",
+  "contact_id": "d61c4373-ad8b-4ae5-a7dc-4b7fbe8be480",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-02-18T13:00:00+01:00"
+ },
+ {
+  "id": "b63796da-b990-4f0b-aa71-81e72cadc124",
+  "contract_id": "c7d59292-001d-4833-a887-fc2b3c4f3172",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-07-28T12:00:00+02:00"
+ },
+ {
+  "id": "e867c516-f33c-4cbb-a6f4-5aab108e02c8",
+  "contract_id": "c7d59292-001d-4833-a887-fc2b3c4f3172",
+  "contact_id": "d61c4373-ad8b-4ae5-a7dc-4b7fbe8be480",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-07-28T13:00:00+02:00"
+ },
+ {
+  "id": "87ea276c-f1d7-4ab6-a8da-89398730ec33",
+  "contract_id": "c7d59292-001d-4833-a887-fc2b3c4f3172",
+  "contact_id": "f800af6a-f245-48a6-a253-f2480ca18622",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-07-28T14:00:00+02:00"
+ },
+ {
+  "id": "b8c74633-3bd6-45ce-a949-c0e026a72d75",
+  "contract_id": "62492bcd-f240-4c24-a78d-4dbd6f8e600e",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-14T12:00:00+02:00"
+ },
+ {
+  "id": "22289f7a-2d8c-4086-a217-c65c34c6fe26",
+  "contract_id": "62492bcd-f240-4c24-a78d-4dbd6f8e600e",
+  "contact_id": "d61c4373-ad8b-4ae5-a7dc-4b7fbe8be480",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-14T13:00:00+02:00"
+ },
+ {
+  "id": "2c4b1465-4fad-464b-ac28-11e5d43c1da2",
+  "contract_id": "62492bcd-f240-4c24-a78d-4dbd6f8e600e",
+  "contact_id": "f800af6a-f245-48a6-a253-f2480ca18622",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-09-14T14:00:00+02:00"
+ },
+ {
+  "id": "48528914-692e-4b37-a31c-e0c001b1c6a4",
+  "contract_id": "5d72cc30-d96c-4780-a1ed-f9ebc4f31834",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-03-02T12:00:00+01:00"
+ },
+ {
+  "id": "0f11d32c-0733-4e98-a0fe-d3e432140aee",
+  "contract_id": "5d72cc30-d96c-4780-a1ed-f9ebc4f31834",
+  "contact_id": "61460474-10ff-44e1-afff-ee10a257e482",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-03-02T13:00:00+01:00"
+ },
+ {
+  "id": "039ef8fb-a9f8-4325-a589-0a4250dab354",
+  "contract_id": "375af766-8ade-47c2-adce-3e426b88e7e2",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-07-31T12:00:00+02:00"
+ },
+ {
+  "id": "2740dbff-92cf-4295-a878-c0014fffe82d",
+  "contract_id": "375af766-8ade-47c2-adce-3e426b88e7e2",
+  "contact_id": "61460474-10ff-44e1-afff-ee10a257e482",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-07-31T13:00:00+02:00"
+ },
+ {
+  "id": "91d31848-f93e-4d8a-a289-6532cf31fd12",
+  "contract_id": "375af766-8ade-47c2-adce-3e426b88e7e2",
+  "contact_id": "e787b4b1-6772-4c76-a560-719eeb4cac21",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-07-31T14:00:00+02:00"
+ },
+ {
+  "id": "45a17025-6cbf-47ca-afce-4d69bcc23eb1",
+  "contract_id": "c02e2bce-ce2e-4bfe-a3c7-b7e287315557",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-16T12:00:00+02:00"
+ },
+ {
+  "id": "1717b1f1-3180-4842-a81b-b3f4f3440dd4",
+  "contract_id": "c02e2bce-ce2e-4bfe-a3c7-b7e287315557",
+  "contact_id": "61460474-10ff-44e1-afff-ee10a257e482",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-16T13:00:00+02:00"
+ },
+ {
+  "id": "d03c877c-ddc5-4c94-af24-b34f129df14a",
+  "contract_id": "c02e2bce-ce2e-4bfe-a3c7-b7e287315557",
+  "contact_id": "e787b4b1-6772-4c76-a560-719eeb4cac21",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-09-16T14:00:00+02:00"
+ },
+ {
+  "id": "eacf4f02-ec44-4e2e-a83b-b18412651ec0",
+  "contract_id": "bbf5af58-650e-40fa-a436-1d1d4c63dbcb",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-07-26T12:00:00+02:00"
+ },
+ {
+  "id": "cec66c1b-c2f7-477d-a5f2-d79c08c94603",
+  "contract_id": "bbf5af58-650e-40fa-a436-1d1d4c63dbcb",
+  "contact_id": "c376a00a-a6f2-463d-a96b-0fd0fe43dcbf",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-07-26T13:00:00+02:00"
+ },
+ {
+  "id": "b12c40f0-6d29-4908-aecf-b67364567189",
+  "contract_id": "ba029c98-51ce-4cac-ae5f-c10bec882345",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-15T12:00:00+02:00"
+ },
+ {
+  "id": "778315f5-bf96-4631-a0ef-d024cf8d44d1",
+  "contract_id": "ba029c98-51ce-4cac-ae5f-c10bec882345",
+  "contact_id": "c376a00a-a6f2-463d-a96b-0fd0fe43dcbf",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-15T13:00:00+02:00"
+ },
+ {
+  "id": "cd235c25-3791-428d-a169-ab1c349337ba",
+  "contract_id": "ba029c98-51ce-4cac-ae5f-c10bec882345",
+  "contact_id": "9b124da2-0934-49fa-a650-afde786d0041",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-10-15T14:00:00+02:00"
+ },
+ {
+  "id": "b8e78a6e-c225-4067-a6dd-7540af2c8e9d",
+  "contract_id": "789f4cdb-89c9-4876-ad29-f98de2cc645f",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-08T12:00:00+02:00"
+ },
+ {
+  "id": "81ad4671-3bd6-43f6-a03a-23a3aa7b94cc",
+  "contract_id": "789f4cdb-89c9-4876-ad29-f98de2cc645f",
+  "contact_id": "79e92a84-c8c3-49a7-a92a-759011c30a88",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-08T13:00:00+02:00"
+ },
+ {
+  "id": "d9b48d0a-ac69-448c-a602-e44be6732054",
+  "contract_id": "8f098ade-69f7-4022-a9dd-b7c0015a535b",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-20T12:00:00+02:00"
+ },
+ {
+  "id": "29a4f847-9b7c-4588-aae5-e36ea3f7732b",
+  "contract_id": "8f098ade-69f7-4022-a9dd-b7c0015a535b",
+  "contact_id": "79e92a84-c8c3-49a7-a92a-759011c30a88",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "a83c738a-1bdf-4d1a-aeaa-57a5f8a2fe61",
+  "contract_id": "8f098ade-69f7-4022-a9dd-b7c0015a535b",
+  "contact_id": "f800af6a-f245-48a6-a253-f2480ca18622",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "967676f0-0147-43b5-acf9-951c7d02f375",
+  "contract_id": "39abe2e0-a358-429b-acde-60e664037a76",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-02T12:00:00+02:00"
+ },
+ {
+  "id": "95df7ebe-eca4-434e-ac77-aecd7ffa3a84",
+  "contract_id": "39abe2e0-a358-429b-acde-60e664037a76",
+  "contact_id": "cd1c9374-9569-45cc-ab2e-abe85cc697a7",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-02T13:00:00+02:00"
+ },
+ {
+  "id": "524fbf01-2b29-4f33-ad9e-de72075abee3",
+  "contract_id": "71b2ab88-a70b-4239-a27e-0266e57efb7b",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-11T12:00:00+01:00"
+ },
+ {
+  "id": "df9c3fdc-1b64-46dd-a538-ec9ab61c5838",
+  "contract_id": "71b2ab88-a70b-4239-a27e-0266e57efb7b",
+  "contact_id": "afcdfa98-8c9a-415d-a46a-eec1bfe154b3",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-11T13:00:00+01:00"
+ },
+ {
+  "id": "c372918b-7e16-42d9-a0f8-3123c0a3aecd",
+  "contract_id": "a4c3dcbe-202e-4eac-afa9-d0e0274fd540",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-04T12:00:00+02:00"
+ },
+ {
+  "id": "e4a55fb8-4257-45b6-a7f3-824adc3a74be",
+  "contract_id": "a4c3dcbe-202e-4eac-afa9-d0e0274fd540",
+  "contact_id": "3adb9746-73a7-4c6e-a9e4-b0199fceed44",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-04T13:00:00+02:00"
+ },
+ {
+  "id": "9ae5dc0f-87a6-47c5-a4dc-44c006c155e3",
+  "contract_id": "e69a12ff-baa6-4d48-a8e5-694897e7a9f7",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-31T12:00:00+01:00"
+ },
+ {
+  "id": "d2931c90-29f4-498e-a4ae-1a13eb08c131",
+  "contract_id": "e69a12ff-baa6-4d48-a8e5-694897e7a9f7",
+  "contact_id": "aba7256b-80f8-402a-ad1b-dce27a2cb9af",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-31T13:00:00+01:00"
+ },
+ {
+  "id": "7dbab119-b514-47d8-a661-9dd540f84b13",
+  "contract_id": "643be922-d605-4396-a2d0-2c3feea3bc42",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2025-12-11T12:00:00+01:00"
+ },
+ {
+  "id": "4721cb71-669e-474b-a3b7-9a4bacd9c9eb",
+  "contract_id": "643be922-d605-4396-a2d0-2c3feea3bc42",
+  "contact_id": "9900b967-9304-4390-ad1e-762fc5d68d27",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2025-12-11T13:00:00+01:00"
+ },
+ {
+  "id": "ae42e479-09e7-4f9d-aec7-2b84f867b572",
+  "contract_id": "6cd1f913-cd21-4be1-ad70-85804a283fa5",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-07-16T12:00:00+02:00"
+ },
+ {
+  "id": "3d11a898-a858-456e-a143-c76ddcc5b8ed",
+  "contract_id": "6cd1f913-cd21-4be1-ad70-85804a283fa5",
+  "contact_id": "98980e3b-9403-4901-a192-a6367b32bf21",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-07-16T13:00:00+02:00"
+ },
+ {
+  "id": "830dd3e5-15bf-48f9-af7b-5715ec7992b1",
+  "contract_id": "4867f2c9-7ee5-4bcd-a8cc-c53d0a6cd8e9",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-05T12:00:00+02:00"
+ },
+ {
+  "id": "51338cd6-b489-468b-a13a-4ae7e6d1503d",
+  "contract_id": "4867f2c9-7ee5-4bcd-a8cc-c53d0a6cd8e9",
+  "contact_id": "98980e3b-9403-4901-a192-a6367b32bf21",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-05T13:00:00+02:00"
+ },
+ {
+  "id": "5300a79e-b54f-4426-a124-f0fe0ed8ea6d",
+  "contract_id": "4867f2c9-7ee5-4bcd-a8cc-c53d0a6cd8e9",
+  "contact_id": "c610133e-6e70-4669-a283-ba5c3a3cfeaa",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-10-05T14:00:00+02:00"
+ },
+ {
+  "id": "4376077e-06f8-4da2-a13f-0d32d8c467c6",
+  "contract_id": "f485ece7-5af2-4625-ab19-e5f0094c1193",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-31T12:00:00+01:00"
+ },
+ {
+  "id": "666f6592-054c-4f96-ae5b-5d704bed73bd",
+  "contract_id": "f485ece7-5af2-4625-ab19-e5f0094c1193",
+  "contact_id": "98980e3b-9403-4901-a192-a6367b32bf21",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-31T13:00:00+01:00"
+ },
+ {
+  "id": "260bbc0e-a058-48f8-a23c-f6fd24f6ef37",
+  "contract_id": "f485ece7-5af2-4625-ab19-e5f0094c1193",
+  "contact_id": "c610133e-6e70-4669-a283-ba5c3a3cfeaa",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-10-31T14:00:00+01:00"
+ },
+ {
+  "id": "72a9c430-f2da-47ff-a3b5-08e6d6a538c5",
+  "contract_id": "a389fd7d-8ccd-4447-ab20-5a26c7390949",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-22T12:00:00+01:00"
+ },
+ {
+  "id": "38e43bbe-fb13-46a3-a924-3d1a046be5c1",
+  "contract_id": "a389fd7d-8ccd-4447-ab20-5a26c7390949",
+  "contact_id": "aba7256b-80f8-402a-ad1b-dce27a2cb9af",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-22T13:00:00+01:00"
+ },
+ {
+  "id": "c2d73447-431b-4d3c-ad20-481f5fc197f6",
+  "contract_id": "20dfd396-fac1-4a62-ae9e-9c50c3835aff",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-12-12T12:00:00+01:00"
+ },
+ {
+  "id": "86b73998-84cd-4cae-a658-087aed79b532",
+  "contract_id": "20dfd396-fac1-4a62-ae9e-9c50c3835aff",
+  "contact_id": "e4a844e9-7650-4565-ab02-c4db1a6fc226",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-12-12T13:00:00+01:00"
+ },
+ {
+  "id": "27020c15-3aad-4995-a2e8-e3eb94918375",
+  "contract_id": "b133d928-ec86-46be-a8f7-5fd60ba31795",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-01T12:00:00+02:00"
+ },
+ {
+  "id": "93e61345-3568-4dd5-a97e-c26cc4b821b9",
+  "contract_id": "b133d928-ec86-46be-a8f7-5fd60ba31795",
+  "contact_id": "62e7e212-cb73-45b8-a46c-9544373a19e2",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-01T13:00:00+02:00"
+ },
+ {
+  "id": "09966f70-6038-4300-aff1-c1fe9ac1fef8",
+  "contract_id": "0b43502e-7f44-4e13-a9bb-e534924dcd8f",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-04-21T12:00:00+02:00"
+ },
+ {
+  "id": "6c6c4fff-5b2a-4c0f-aab6-c36851667f10",
+  "contract_id": "0b43502e-7f44-4e13-a9bb-e534924dcd8f",
+  "contact_id": "806196e6-c7a3-457b-a9fc-e4162856dd6e",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-04-21T13:00:00+02:00"
+ },
+ {
+  "id": "5d1eab0d-ac62-4729-a27e-cfd1ea50bf97",
+  "contract_id": "c4d2c120-f60f-42af-aab8-ab5127ef1ea0",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-28T12:00:00+02:00"
+ },
+ {
+  "id": "392636d3-d1a7-464a-a1ef-921d9c9d9578",
+  "contract_id": "c4d2c120-f60f-42af-aab8-ab5127ef1ea0",
+  "contact_id": "806196e6-c7a3-457b-a9fc-e4162856dd6e",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-28T13:00:00+02:00"
+ },
+ {
+  "id": "b52ced54-22d3-4780-ae2a-a9d664147bce",
+  "contract_id": "c4d2c120-f60f-42af-aab8-ab5127ef1ea0",
+  "contact_id": "5c3fbbc0-b59a-443b-a487-661917924355",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-08-28T14:00:00+02:00"
+ },
+ {
+  "id": "028492c9-0faa-498b-a37e-36ea1e39030d",
+  "contract_id": "92fe5b6d-7322-4eaf-a82d-213423bcff1f",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-06T12:00:00+02:00"
+ },
+ {
+  "id": "bc0572e1-d5b6-4fef-a4d4-f0e322f5227e",
+  "contract_id": "92fe5b6d-7322-4eaf-a82d-213423bcff1f",
+  "contact_id": "aba7256b-80f8-402a-ad1b-dce27a2cb9af",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-06T13:00:00+02:00"
+ },
+ {
+  "id": "d490d17e-bdea-4d2d-a76d-562b022f14a6",
+  "contract_id": "387a7d1e-b344-4444-a14b-c4ed7b64e0b3",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-03-18T12:00:00+01:00"
+ },
+ {
+  "id": "9bab4eb9-e3b7-4d92-a265-5b08195b1620",
+  "contract_id": "387a7d1e-b344-4444-a14b-c4ed7b64e0b3",
+  "contact_id": "d6d183e6-32d4-4421-adcb-e0519c1f2edf",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-03-18T13:00:00+01:00"
+ },
+ {
+  "id": "ff340031-9baf-4ad4-a9f7-065f43765df9",
+  "contract_id": "fca5a8ad-bf28-4253-acf3-7eb7240f0774",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-08T12:00:00+02:00"
+ },
+ {
+  "id": "67b0650f-a70f-419a-aafc-10929adc625b",
+  "contract_id": "fca5a8ad-bf28-4253-acf3-7eb7240f0774",
+  "contact_id": "d6d183e6-32d4-4421-adcb-e0519c1f2edf",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-08T13:00:00+02:00"
+ },
+ {
+  "id": "dfb40407-11d1-4289-aa5c-2b9d0cd19199",
+  "contract_id": "fca5a8ad-bf28-4253-acf3-7eb7240f0774",
+  "contact_id": "6e6f30c0-f708-4068-acda-b06fbfca85b6",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-08-08T14:00:00+02:00"
+ },
+ {
+  "id": "04ed8e9b-db07-45f0-a2b1-512801bc0fbb",
+  "contract_id": "5233a716-8001-4ff7-a1b8-731e28d53c23",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-22T12:00:00+02:00"
+ },
+ {
+  "id": "36263103-f1cb-4daa-af28-a4eba7663f50",
+  "contract_id": "5233a716-8001-4ff7-a1b8-731e28d53c23",
+  "contact_id": "d6d183e6-32d4-4421-adcb-e0519c1f2edf",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-22T13:00:00+02:00"
+ },
+ {
+  "id": "fa574500-39e1-4cc5-a26d-dcb6d3fe23f4",
+  "contract_id": "5233a716-8001-4ff7-a1b8-731e28d53c23",
+  "contact_id": "6e6f30c0-f708-4068-acda-b06fbfca85b6",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-09-22T14:00:00+02:00"
+ },
+ {
+  "id": "61b205b0-3453-4ee3-a46c-3ef55ac8a63d",
+  "contract_id": "f71ba42c-a0c2-417e-a030-09ff1bb512a9",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "8e58ef3b-e4f4-424b-afab-bed5cb5401a3",
+  "contract_id": "f71ba42c-a0c2-417e-a030-09ff1bb512a9",
+  "contact_id": "07ac1eb2-08fd-40c7-aad3-0a69bd3c2596",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "840a4105-151b-40d0-a7cb-9aad5411b711",
+  "contract_id": "54e843a7-4690-4954-a330-19c88c3af52c",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "a78c9ba8-8244-4b43-a5bc-2864e2d9a5d3",
+  "contract_id": "54e843a7-4690-4954-a330-19c88c3af52c",
+  "contact_id": "324cf78d-37f5-4b28-ae80-ceebea0456ce",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "551d08b5-e7fe-4616-a8ce-4055681b7d9e",
+  "contract_id": "b0a59b91-c0dd-4090-abbf-fc213df86e1b",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-07-13T12:00:00+02:00"
+ },
+ {
+  "id": "0d2e1bf7-7dc6-479d-aee4-879a85b65b58",
+  "contract_id": "b0a59b91-c0dd-4090-abbf-fc213df86e1b",
+  "contact_id": "9933806c-b9af-4004-a860-2f47dc6c2d63",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-07-13T13:00:00+02:00"
+ },
+ {
+  "id": "d6e03b93-708c-4324-a35c-04af36727342",
+  "contract_id": "e6b9a994-c516-46ef-a498-1c6830568d55",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-07T12:00:00+02:00"
+ },
+ {
+  "id": "b193b16a-4b15-4f2f-ade6-e7c4287363b1",
+  "contract_id": "e6b9a994-c516-46ef-a498-1c6830568d55",
+  "contact_id": "9933806c-b9af-4004-a860-2f47dc6c2d63",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-07T13:00:00+02:00"
+ },
+ {
+  "id": "314858db-5cd5-4b24-acd5-a6e48c9b8609",
+  "contract_id": "e6b9a994-c516-46ef-a498-1c6830568d55",
+  "contact_id": "6d7d4505-6323-4621-a39f-f1eb2c751990",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-10-07T14:00:00+02:00"
+ },
+ {
+  "id": "3bbb33b5-a463-408c-a8ab-595d47bf6b9e",
+  "contract_id": "29fd6e98-f105-4289-acaf-351664a4b50d",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-01T12:00:00+01:00"
+ },
+ {
+  "id": "710b3524-0fda-40c4-a677-18905c6115b4",
+  "contract_id": "29fd6e98-f105-4289-acaf-351664a4b50d",
+  "contact_id": "9933806c-b9af-4004-a860-2f47dc6c2d63",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-01T13:00:00+01:00"
+ },
+ {
+  "id": "c7448f37-713a-4a28-a578-d302f547dd8d",
+  "contract_id": "29fd6e98-f105-4289-acaf-351664a4b50d",
+  "contact_id": "6d7d4505-6323-4621-a39f-f1eb2c751990",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-11-01T14:00:00+01:00"
+ },
+ {
+  "id": "df0b22fb-1922-41e2-a49e-98380b9365f7",
+  "contract_id": "e0d57a24-aacf-438a-a8f2-151d983c65d4",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-04T12:00:00+02:00"
+ },
+ {
+  "id": "8830b362-59a0-4b45-ad18-bacd6cfa2edd",
+  "contract_id": "e0d57a24-aacf-438a-a8f2-151d983c65d4",
+  "contact_id": "0eee2154-d85b-4cea-a3ec-0d31678cb10b",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-04T13:00:00+02:00"
+ },
+ {
+  "id": "6e396c76-39df-4605-a975-350b72910baa",
+  "contract_id": "453cefd1-6c47-42e5-abef-ca1b3e4d52b7",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-22T12:00:00+02:00"
+ },
+ {
+  "id": "21e2a506-3016-4bb0-ab2a-2ef641876eb4",
+  "contract_id": "453cefd1-6c47-42e5-abef-ca1b3e4d52b7",
+  "contact_id": "04f77702-6432-4fcd-a4ca-d1ebce7c55ca",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-22T13:00:00+02:00"
+ },
+ {
+  "id": "c01ce03d-7ed3-416d-ad2b-658a986b6afb",
+  "contract_id": "e165ac03-e81e-4fdb-afe7-b6b48e8692f2",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-31T12:00:00+02:00"
+ },
+ {
+  "id": "9f2dcc9d-a77a-4f20-ad80-f0882382e712",
+  "contract_id": "e165ac03-e81e-4fdb-afe7-b6b48e8692f2",
+  "contact_id": "4adc9ee5-1a81-49c5-a162-14684fe2c93e",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-31T13:00:00+02:00"
+ },
+ {
+  "id": "7af4d57a-ab65-4315-a9ac-3bdb8e1fb1f3",
+  "contract_id": "5151dd83-af47-4487-abe0-3bb6c51ac443",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-30T12:00:00+01:00"
+ },
+ {
+  "id": "eeaf3d47-50c9-4fe8-ad8c-0c0111c2f698",
+  "contract_id": "5151dd83-af47-4487-abe0-3bb6c51ac443",
+  "contact_id": "4adc9ee5-1a81-49c5-a162-14684fe2c93e",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-30T13:00:00+01:00"
+ },
+ {
+  "id": "36a2f8da-5941-4573-a252-f9fd3b69c816",
+  "contract_id": "5151dd83-af47-4487-abe0-3bb6c51ac443",
+  "contact_id": "cd50da6b-d657-448c-a65b-0c97341343c2",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-10-30T14:00:00+01:00"
+ },
+ {
+  "id": "3ad5502f-07df-49b5-a3b8-3f147b6a7e12",
+  "contract_id": "26851a58-b01b-4f8e-a003-47606bb85783",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-05T12:00:00+02:00"
+ },
+ {
+  "id": "a40a803c-7f24-4255-a829-fab20f101e25",
+  "contract_id": "26851a58-b01b-4f8e-a003-47606bb85783",
+  "contact_id": "ffd16f39-40ce-4fe0-addf-50c4bc6abac5",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-05T13:00:00+02:00"
+ },
+ {
+  "id": "349c7ff3-cea2-43e0-a2a2-b9fccd5e27da",
+  "contract_id": "3078bcf1-7447-4e1a-a5ac-22a53f701628",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-31T12:00:00+01:00"
+ },
+ {
+  "id": "0bc0fe78-49dd-4858-abef-a82c60b1c492",
+  "contract_id": "3078bcf1-7447-4e1a-a5ac-22a53f701628",
+  "contact_id": "6edf3815-bca6-4e65-ab20-d6c4a7820837",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-31T13:00:00+01:00"
+ },
+ {
+  "id": "83996537-a0c5-4310-ac6f-fd8c7c2bf13d",
+  "contract_id": "ddeabf6f-bd8c-4d2c-ab53-3972954b7414",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-25T12:00:00+01:00"
+ },
+ {
+  "id": "fe2bed4e-b407-45d9-a985-8d6b025732a7",
+  "contract_id": "ddeabf6f-bd8c-4d2c-ab53-3972954b7414",
+  "contact_id": "ba136483-7cdc-4dc2-a6d3-855c2cab8517",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-25T13:00:00+01:00"
+ },
+ {
+  "id": "7d137dc5-a4b1-4c5a-a84d-c5d44bb8d95b",
+  "contract_id": "a77b5fd7-f343-4190-a2d9-5a9bc5fdeed0",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "7b740ee7-d435-47cd-ab4c-37d7fdeaf59a",
+  "contract_id": "a77b5fd7-f343-4190-a2d9-5a9bc5fdeed0",
+  "contact_id": "cd27a561-ab25-4310-a835-7bba3e892d44",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "55a2db17-1593-432a-a333-a6f5375d1c77",
+  "contract_id": "14a74ec4-3d6e-488d-a5ad-3e34af3930e3",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-08T12:00:00+02:00"
+ },
+ {
+  "id": "be8dab9d-d6f7-4931-ad44-b96b7cb17177",
+  "contract_id": "14a74ec4-3d6e-488d-a5ad-3e34af3930e3",
+  "contact_id": "8b095ec9-f4f8-4e1a-acf2-25bce7a1003a",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-08T13:00:00+02:00"
+ },
+ {
+  "id": "eaf551df-ed7d-46ff-a27a-ad34ee8f680f",
+  "contract_id": "a7fe2de8-c46a-4a51-a0ec-49caf94801a1",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-31T12:00:00+02:00"
+ },
+ {
+  "id": "6953a8af-d48b-47b7-ad8a-99b54b7cf83c",
+  "contract_id": "a7fe2de8-c46a-4a51-a0ec-49caf94801a1",
+  "contact_id": "b10ebaff-7544-479a-a5f7-09359b1ed96b",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-31T13:00:00+02:00"
+ },
+ {
+  "id": "15ae812a-e44b-40b4-aee9-af5814866b76",
+  "contract_id": "b592bca4-a0c6-418d-ad62-6ef2661b46b2",
+  "contact_id": null,
+  "user_id": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-04T12:00:00+02:00"
+ },
+ {
+  "id": "6b1d20fa-9278-40ed-ad59-4743eb628a3d",
+  "contract_id": "b592bca4-a0c6-418d-ad62-6ef2661b46b2",
+  "contact_id": "c13170e4-f94f-4990-a559-2903e6486aab",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-04T13:00:00+02:00"
+ },
+ {
+  "id": "79e8b945-869f-4a38-a918-313012bebf78",
+  "contract_id": "f6d87060-1dad-4e24-a327-780691032004",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-03-28T12:00:00+01:00"
+ },
+ {
+  "id": "ad029691-ba91-4779-a5fc-1800ee13c428",
+  "contract_id": "f6d87060-1dad-4e24-a327-780691032004",
+  "contact_id": "8cd94fc4-1184-49e6-a31e-519129fc5815",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-03-28T13:00:00+01:00"
+ },
+ {
+  "id": "c7edeaf9-d4f2-4e14-a00f-253c838d28a0",
+  "contract_id": "f99a0c9f-acc0-4c83-a648-3d9eee6a8909",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-13T12:00:00+02:00"
+ },
+ {
+  "id": "d1acfca2-5543-4568-a86e-cbd6ed3ed307",
+  "contract_id": "f99a0c9f-acc0-4c83-a648-3d9eee6a8909",
+  "contact_id": "8cd94fc4-1184-49e6-a31e-519129fc5815",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-13T13:00:00+02:00"
+ },
+ {
+  "id": "51a16ebb-e7c3-44e9-acbe-84cfb9f00fe5",
+  "contract_id": "f99a0c9f-acc0-4c83-a648-3d9eee6a8909",
+  "contact_id": "3303ae3c-4efc-4914-a382-0b58df549886",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-08-13T14:00:00+02:00"
+ },
+ {
+  "id": "368d34f6-4dc2-478c-a7ee-37d4ff66cf82",
+  "contract_id": "dcc93419-b089-418f-adca-7b6b7862e39b",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-05T12:00:00+02:00"
+ },
+ {
+  "id": "b288427a-4a9a-4c25-a7e1-7f14681aa67f",
+  "contract_id": "dcc93419-b089-418f-adca-7b6b7862e39b",
+  "contact_id": "27cd97f9-2db0-4d7d-a187-c380610d3fd1",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-05T13:00:00+02:00"
+ },
+ {
+  "id": "8de91222-dd26-4c66-a5af-6224b6fec7e6",
+  "contract_id": "c5875070-87ce-471e-ade3-76291f90c0d1",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-23T12:00:00+02:00"
+ },
+ {
+  "id": "7a500332-c9d7-4c64-a402-d95dc4bf96b7",
+  "contract_id": "c5875070-87ce-471e-ade3-76291f90c0d1",
+  "contact_id": "77ac6773-1ff1-4cde-a924-4ab2902bab2d",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-23T13:00:00+02:00"
+ },
+ {
+  "id": "e8ea174c-6eb7-4d50-a9c8-6ab84a680d89",
+  "contract_id": "5e536e94-979d-4c29-a8c4-7b282b93bfd0",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-24T12:00:00+01:00"
+ },
+ {
+  "id": "627ddb57-1ad4-454e-a974-c00f28d8a10c",
+  "contract_id": "5e536e94-979d-4c29-a8c4-7b282b93bfd0",
+  "contact_id": "b96dd8da-3c7f-4e76-afd6-1746ccd14c29",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-24T13:00:00+01:00"
+ },
+ {
+  "id": "813242ec-e284-4b78-a357-84d3350db486",
+  "contract_id": "ead48dcd-bea1-4765-a9d0-27af3714795d",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-03-31T12:00:00+02:00"
+ },
+ {
+  "id": "2cbdec00-1c23-4ebe-a1a9-e5e5c66fca2c",
+  "contract_id": "ead48dcd-bea1-4765-a9d0-27af3714795d",
+  "contact_id": "6a0035f9-10df-4edb-afa6-7632838789a5",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-03-31T13:00:00+02:00"
+ },
+ {
+  "id": "8e089505-25af-487b-a898-0041884f0f4c",
+  "contract_id": "cd91eb77-4f67-40ad-aef7-efcdc2fc8d89",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-08-13T12:00:00+02:00"
+ },
+ {
+  "id": "085bae56-27a2-4863-a492-f8254fc0e3f9",
+  "contract_id": "cd91eb77-4f67-40ad-aef7-efcdc2fc8d89",
+  "contact_id": "6a0035f9-10df-4edb-afa6-7632838789a5",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-08-13T13:00:00+02:00"
+ },
+ {
+  "id": "cf78ac73-9142-47c6-a4e6-3b773b97c6fc",
+  "contract_id": "cd91eb77-4f67-40ad-aef7-efcdc2fc8d89",
+  "contact_id": "e69aa2a5-67bf-4293-afe7-c92a3d7c071a",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-08-13T14:00:00+02:00"
+ },
+ {
+  "id": "ca777c53-8407-4457-ab3a-8a1c4c4b3100",
+  "contract_id": "a2d7603e-ce0e-4497-a025-1c60f9a6bcc3",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-12-02T12:00:00+01:00"
+ },
+ {
+  "id": "17719040-0ae7-4fa7-a919-22d1def69f17",
+  "contract_id": "a2d7603e-ce0e-4497-a025-1c60f9a6bcc3",
+  "contact_id": "254d8b75-6872-43ff-aa77-8e07fa4508af",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-12-02T13:00:00+01:00"
+ },
+ {
+  "id": "5f68e275-7ae4-4ed2-ac55-1c6101d90075",
+  "contract_id": "968b87fc-b76d-41d4-a9e4-b69edb9959c7",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-12-11T12:00:00+01:00"
+ },
+ {
+  "id": "1e613a14-6946-497a-adc8-1b7a19fa1563",
+  "contract_id": "968b87fc-b76d-41d4-a9e4-b69edb9959c7",
+  "contact_id": "b9257d42-dcc6-4aa1-af1f-233aa86606c7",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-12-11T13:00:00+01:00"
+ },
+ {
+  "id": "1e08ab87-6e44-4ea4-a08b-6ea68f41b978",
+  "contract_id": "04a18c6e-78d2-42fb-a466-6694a77922d6",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-12T12:00:00+02:00"
+ },
+ {
+  "id": "1e472472-a8b3-4a58-a69a-f7c1a8d04f4a",
+  "contract_id": "04a18c6e-78d2-42fb-a466-6694a77922d6",
+  "contact_id": "6c60825d-fe5e-4de6-af32-eee8380484fa",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-12T13:00:00+02:00"
+ },
+ {
+  "id": "049e8c76-3b79-44ae-a03f-6d643f65e2c0",
+  "contract_id": "c5b6c165-bd34-4aa2-acab-d69bc1be1de8",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-05T12:00:00+02:00"
+ },
+ {
+  "id": "e6114257-bd42-4e8c-ad5a-563e65fc62c5",
+  "contract_id": "c5b6c165-bd34-4aa2-acab-d69bc1be1de8",
+  "contact_id": "17db5199-e6cc-4f42-a89e-ddb9c91be0e9",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-05T13:00:00+02:00"
+ },
+ {
+  "id": "1101d514-6a9f-4674-ab4b-0ff35d893572",
+  "contract_id": "239a17ad-50c9-438d-ae8d-db2bcee04691",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-11-28T12:00:00+01:00"
+ },
+ {
+  "id": "30eda5c0-945f-4b27-a56e-32e0d34f4ae1",
+  "contract_id": "239a17ad-50c9-438d-ae8d-db2bcee04691",
+  "contact_id": "a674165d-db3b-40f2-af99-defb08bc1cc8",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-11-28T13:00:00+01:00"
+ },
+ {
+  "id": "42fc7d8b-cd20-4478-a807-146d730f857f",
+  "contract_id": "c93087de-856b-409a-a24e-66cc2ce8ffb6",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-07T12:00:00+02:00"
+ },
+ {
+  "id": "6d277633-64c0-47c3-a8ef-05993b87f3a9",
+  "contract_id": "c93087de-856b-409a-a24e-66cc2ce8ffb6",
+  "contact_id": "03a450af-c120-4f10-a0f3-0a8fe93a7899",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-07T13:00:00+02:00"
+ },
+ {
+  "id": "36885ff9-f883-4dd4-a057-a1eba28cb178",
+  "contract_id": "632785ca-950a-4d04-a174-bee59ebebf3f",
+  "contact_id": null,
+  "user_id": "8764060a-2cc5-45bb-a551-a587fb878852",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "2fc324a1-70d1-4a51-a99c-56062e1bc158",
+  "contract_id": "632785ca-950a-4d04-a174-bee59ebebf3f",
+  "contact_id": "93af557d-4304-4270-a33c-d352a844fbb2",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "00c896fb-4b24-45f6-a044-c5b0a18afd22",
+  "contract_id": "a0d0c4ee-3848-4385-a218-a1c6833786b4",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-16T12:00:00+02:00"
+ },
+ {
+  "id": "2621ef0b-c020-4cea-a7c6-af08f4709d27",
+  "contract_id": "a0d0c4ee-3848-4385-a218-a1c6833786b4",
+  "contact_id": "e9e6405e-62a0-4f29-acb2-f80bb38216df",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-16T13:00:00+02:00"
+ },
+ {
+  "id": "70497e4f-055d-4118-a74e-fbd6e4dd320f",
+  "contract_id": "ae975f8a-e2f7-4c18-a3f2-67f111ac9e04",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-22T12:00:00+02:00"
+ },
+ {
+  "id": "00e2eaf1-dc38-4816-ab33-f0b26eab737d",
+  "contract_id": "ae975f8a-e2f7-4c18-a3f2-67f111ac9e04",
+  "contact_id": "fa77e8c5-5484-4b62-ad8d-c2b7d1a03327",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-22T13:00:00+02:00"
+ },
+ {
+  "id": "9d6fa171-82db-49f1-a17a-19a477daea82",
+  "contract_id": "0ed22d95-c990-4405-ad91-2b9b3de09e90",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-05-24T12:00:00+02:00"
+ },
+ {
+  "id": "4e1f091a-ba48-4844-a46d-94bcdadc1cb0",
+  "contract_id": "0ed22d95-c990-4405-ad91-2b9b3de09e90",
+  "contact_id": "95b7d649-8661-4d0b-a3ca-7fec1027d5b9",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-05-24T13:00:00+02:00"
+ },
+ {
+  "id": "4b1ae630-a891-4130-aa59-2eb65565e9b1",
+  "contract_id": "67c70ed9-1777-4399-abfd-757ee8db8eec",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-09-09T12:00:00+02:00"
+ },
+ {
+  "id": "ca2dcd59-b91a-4377-af58-8ef5b558cb5f",
+  "contract_id": "67c70ed9-1777-4399-abfd-757ee8db8eec",
+  "contact_id": "95b7d649-8661-4d0b-a3ca-7fec1027d5b9",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-09-09T13:00:00+02:00"
+ },
+ {
+  "id": "616f6190-9417-46de-a1e9-1d3ccc2bed9b",
+  "contract_id": "67c70ed9-1777-4399-abfd-757ee8db8eec",
+  "contact_id": "430823b8-c97c-4f87-ae55-82ee0b3e72e4",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-09-09T14:00:00+02:00"
+ },
+ {
+  "id": "28ad5fd5-e783-4281-a611-0a423c5e8092",
+  "contract_id": "013303ad-fe4d-46be-a4c7-d1866a71944e",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-10-13T12:00:00+02:00"
+ },
+ {
+  "id": "08ca27f1-de7a-47cc-a15a-65beecb60a3e",
+  "contract_id": "013303ad-fe4d-46be-a4c7-d1866a71944e",
+  "contact_id": "95b7d649-8661-4d0b-a3ca-7fec1027d5b9",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": "2026-10-13T13:00:00+02:00"
+ },
+ {
+  "id": "acf61ebe-bd96-4576-ade8-6cd11bfa1e5d",
+  "contract_id": "013303ad-fe4d-46be-a4c7-d1866a71944e",
+  "contact_id": "430823b8-c97c-4f87-ae55-82ee0b3e72e4",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": "2026-10-13T14:00:00+02:00"
+ },
+ {
+  "id": "f24921ec-860e-403a-aead-7e254d09c84d",
+  "contract_id": "8d970bab-4526-48c1-a928-380963870ef0",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "d24ff133-d773-4ab1-a495-b5d06133e821",
+  "contract_id": "8d970bab-4526-48c1-a928-380963870ef0",
+  "contact_id": "2be898be-e0c1-48ec-a89d-99436028fe37",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "688c1322-34d0-48c4-a18b-b3fd856f19bc",
+  "contract_id": "8d970bab-4526-48c1-a928-380963870ef0",
+  "contact_id": "21f01df8-1f27-471a-a6c5-757a39e15fe7",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "e8ea5ce5-68ec-4dac-a280-0189f861a02b",
+  "contract_id": "a63f1d3e-67c3-4509-a8c8-f3dff99b79e9",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "de917ac2-ebd8-49db-a84b-b6886e054020",
+  "contract_id": "a63f1d3e-67c3-4509-a8c8-f3dff99b79e9",
+  "contact_id": "eaca86ae-e7af-4ae4-a051-e04bee9fb9ed",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "689b9036-3673-406a-a746-b61bd053e670",
+  "contract_id": "a63f1d3e-67c3-4509-a8c8-f3dff99b79e9",
+  "contact_id": "502665e7-3d0c-4941-ab49-8cf25a7482d0",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "0da791b0-264e-47aa-a7b2-8afaaa28922c",
+  "contract_id": "2ae46ce1-86f6-4f77-ac5f-a3d7dc2f8b50",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "c414bda6-b30d-42a7-a9b3-ebe8e3c8f619",
+  "contract_id": "2ae46ce1-86f6-4f77-ac5f-a3d7dc2f8b50",
+  "contact_id": "4d1a489e-355d-48e7-ad12-9eebeaf985b5",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "e63e3d47-842a-4d13-a506-1cdf550c89df",
+  "contract_id": "2ae46ce1-86f6-4f77-ac5f-a3d7dc2f8b50",
+  "contact_id": "b6559c00-a9a8-41ba-a7cf-c1326705ca33",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "cb22cfae-534e-4327-ad6d-14be0d96f605",
+  "contract_id": "efc6846c-f5be-4820-a231-8430bee40b0b",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-12-16T12:00:00+01:00"
+ },
+ {
+  "id": "84697895-3ce0-4ef3-a8fe-228c15638bd3",
+  "contract_id": "efc6846c-f5be-4820-a231-8430bee40b0b",
+  "contact_id": "ae43ebe4-ca75-4fd2-a4d3-74e6f03c6a3f",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "cae16458-c9dd-4c24-afae-75831f464a51",
+  "contract_id": "efc6846c-f5be-4820-a231-8430bee40b0b",
+  "contact_id": "c85a864e-6876-44f7-ab70-8f9887c7c362",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "52854f1b-95ed-4c2b-ae4a-dc9098768b3e",
+  "contract_id": "79a2e4e7-c703-44e4-af65-f47f79c8f88a",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "11dad404-9152-4383-ac4b-39842ba5e922",
+  "contract_id": "79a2e4e7-c703-44e4-af65-f47f79c8f88a",
+  "contact_id": "93f38c75-5e2a-4e48-ae2c-766e2ebeebec",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "87344442-8989-4654-acf4-ab9254c2a9c5",
+  "contract_id": "79a2e4e7-c703-44e4-af65-f47f79c8f88a",
+  "contact_id": "ba15d9f9-cfec-4716-a040-d224e65ffa36",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "2822eee9-b34a-456b-a141-e380b4e89eab",
+  "contract_id": "03043cac-ae75-409d-a535-5ac361fa0b65",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "6f075984-0b1f-4b35-af42-3d0fdd3ed14b",
+  "contract_id": "03043cac-ae75-409d-a535-5ac361fa0b65",
+  "contact_id": "0516a91e-0715-484e-a932-92a23085e5c8",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "e1784238-c0d2-498f-a177-04f3c8b00265",
+  "contract_id": "03043cac-ae75-409d-a535-5ac361fa0b65",
+  "contact_id": "d6723c89-17cd-4da3-acfe-ffb1a1e084b1",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "2a53ecf6-6348-4a72-a19e-40555a493d80",
+  "contract_id": "bdee9e1b-3770-48ef-a5b9-f1a34d84b846",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "e9b80c95-7b02-4ece-a455-18d836cb3438",
+  "contract_id": "bdee9e1b-3770-48ef-a5b9-f1a34d84b846",
+  "contact_id": "ca436005-692e-4962-adfb-6613e1843aea",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "58837f3e-c882-4344-a90b-846b80467dba",
+  "contract_id": "bdee9e1b-3770-48ef-a5b9-f1a34d84b846",
+  "contact_id": "a3b22e41-71e6-4fa3-af54-647a9f97ccd5",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "d1e0b053-5a3a-45b8-ad6c-191e37ebf965",
+  "contract_id": "5a212261-7d4a-48ab-a1b9-19e312debbbf",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "43c67fd4-538c-40a6-a1a6-218baaac8b79",
+  "contract_id": "5a212261-7d4a-48ab-a1b9-19e312debbbf",
+  "contact_id": "aba7256b-80f8-402a-ad1b-dce27a2cb9af",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "a6ae0a14-322d-426f-abd3-3f5addd91ae4",
+  "contract_id": "5a212261-7d4a-48ab-a1b9-19e312debbbf",
+  "contact_id": "78cd64a5-6e76-4c68-a81a-756a1ef55658",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "60ee94ed-d088-4774-abfe-b1d4be653492",
+  "contract_id": "03012815-fc63-40af-a5a8-4db90f8ded47",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "9638710d-946c-4b0b-a5fc-7ee5124eee02",
+  "contract_id": "03012815-fc63-40af-a5a8-4db90f8ded47",
+  "contact_id": "0a93a5a9-f3b9-41b6-a793-016829efab7b",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "d10bf8d9-332d-407e-a7e7-d280b68a3d58",
+  "contract_id": "03012815-fc63-40af-a5a8-4db90f8ded47",
+  "contact_id": "edd25936-84f7-4142-a75f-55af5d7724e9",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "a43048b9-eee3-4594-a28d-0f2583b0606a",
+  "contract_id": "18338a79-4ce5-4596-a82a-5d9624efe4c9",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-12-16T12:00:00+01:00"
+ },
+ {
+  "id": "b97ea8f7-64b6-46a6-a55a-c06fc37bd389",
+  "contract_id": "18338a79-4ce5-4596-a82a-5d9624efe4c9",
+  "contact_id": "6a0035f9-10df-4edb-afa6-7632838789a5",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "c0408e7f-8d2a-43a5-a469-b5f2dc1f25ef",
+  "contract_id": "18338a79-4ce5-4596-a82a-5d9624efe4c9",
+  "contact_id": "4118fc86-b271-4f3b-ae41-481dd57eb57c",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "35203f97-7c28-4ce1-ae66-bd142f2acfa7",
+  "contract_id": "98ca9185-e6ad-43de-a9bd-eb70aede0772",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "a1842519-f9ce-49d2-ad11-1f5c8acfd719",
+  "contract_id": "98ca9185-e6ad-43de-a9bd-eb70aede0772",
+  "contact_id": "5390d73b-aacd-4402-aabc-c47a955f30b3",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "c9ba753f-e527-48d9-afbe-6827781bcc9a",
+  "contract_id": "98ca9185-e6ad-43de-a9bd-eb70aede0772",
+  "contact_id": "5c3fbbc0-b59a-443b-a487-661917924355",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "47075faf-6bfe-42e9-ae79-8944a93bb4eb",
+  "contract_id": "a3d936eb-7fc7-4cbf-adf2-7207a9ba3eda",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "54ef085d-8bfa-46cb-a68b-8dc91210f4b5",
+  "contract_id": "a3d936eb-7fc7-4cbf-adf2-7207a9ba3eda",
+  "contact_id": "b41973e1-2ad4-4faf-a4a5-67c5bf5565f3",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "c97b0099-d32f-4e8f-a61e-cb9971029baf",
+  "contract_id": "a3d936eb-7fc7-4cbf-adf2-7207a9ba3eda",
+  "contact_id": "a1285c06-1fa3-4212-ae38-099f1ec11c94",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "781b2905-b047-408d-ad4c-a70b495dd3f2",
+  "contract_id": "b80306f4-fe30-450c-a32e-bcaf936cbf79",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "a964b32b-a948-4b8d-ab30-67ca67aa81e3",
+  "contract_id": "b80306f4-fe30-450c-a32e-bcaf936cbf79",
+  "contact_id": "8976e153-acc4-471e-a2c2-b2210183d529",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "af8128a9-fa22-4f0b-aa72-377c89c4d88f",
+  "contract_id": "b80306f4-fe30-450c-a32e-bcaf936cbf79",
+  "contact_id": "430823b8-c97c-4f87-ae55-82ee0b3e72e4",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "0363b2ac-09a9-4f36-a26f-3e8b6792e339",
+  "contract_id": "396c298f-5380-4340-a642-6fddd89da41b",
+  "contact_id": null,
+  "user_id": "198a5ff6-f228-44ea-a7c0-a73334b1aee0",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "3ac2c297-4cea-49c7-aed0-85e755606362",
+  "contract_id": "396c298f-5380-4340-a642-6fddd89da41b",
+  "contact_id": "6a0035f9-10df-4edb-afa6-7632838789a5",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "7e24a5ef-ec9d-4c9d-a3d9-8982044b79ec",
+  "contract_id": "396c298f-5380-4340-a642-6fddd89da41b",
+  "contact_id": "d0f5f56b-a765-4a65-afde-9c22a7a6180a",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "f148bf94-93fa-4a0a-a39f-7ac35bf18486",
+  "contract_id": "9f2b7644-2e93-44db-a6b7-e91c3c593cbb",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "27442b3b-8977-4826-a459-2fe69206e072",
+  "contract_id": "9f2b7644-2e93-44db-a6b7-e91c3c593cbb",
+  "contact_id": "39757773-17ce-4d2d-a2aa-23e612d1d67c",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "1b79f579-5a8c-4573-abd8-a72804d612a4",
+  "contract_id": "9f2b7644-2e93-44db-a6b7-e91c3c593cbb",
+  "contact_id": "0b8fde98-bda0-4e33-a407-934877cca7fb",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "0bcf34ea-1013-4f38-a5e5-471d93a3a748",
+  "contract_id": "806dca73-cc06-4bb6-af4b-4a6d25c52e41",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": "2026-12-16T12:00:00+01:00"
+ },
+ {
+  "id": "b136e6e4-d51c-40ae-a0cf-5e0089b9f940",
+  "contract_id": "806dca73-cc06-4bb6-af4b-4a6d25c52e41",
+  "contact_id": "9a23581f-83d9-43fb-a043-b6d35001256a",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "60ad1b6b-25be-4887-a749-78fa71b6e5af",
+  "contract_id": "806dca73-cc06-4bb6-af4b-4a6d25c52e41",
+  "contact_id": "cf72473e-8f4e-4896-a310-ec2dd17d7bda",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "7b1a0b51-f389-475c-a386-43c7bf675cad",
+  "contract_id": "99ab75e8-6280-4539-aa84-23d5d5a85c5c",
+  "contact_id": null,
+  "user_id": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "72d6e393-6bf0-4f21-a710-65a011fb7ec4",
+  "contract_id": "99ab75e8-6280-4539-aa84-23d5d5a85c5c",
+  "contact_id": "e1c13eaf-4666-42bd-afd1-8c339be402e9",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "05b77f36-1edd-423a-a470-2e296cd61d35",
+  "contract_id": "99ab75e8-6280-4539-aa84-23d5d5a85c5c",
+  "contact_id": "54c1b850-d79c-46bf-aa80-c2fa544348f7",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ },
+ {
+  "id": "48aad7c8-0a34-4eb6-a38c-178478a6fe32",
+  "contract_id": "7818cd43-4d35-432b-a876-5be074b119c0",
+  "contact_id": null,
+  "user_id": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2",
+  "role": "broker",
+  "sign_order": 1,
+  "signed_at": null
+ },
+ {
+  "id": "58f77f93-0b80-45d2-a161-806cd159f373",
+  "contract_id": "7818cd43-4d35-432b-a876-5be074b119c0",
+  "contact_id": "4ead2e46-cb2a-4d60-a2d3-ebcf7d21c7d0",
+  "user_id": null,
+  "role": "client",
+  "sign_order": 2,
+  "signed_at": null
+ },
+ {
+  "id": "5968d320-eb68-4056-a63c-4f543db2c424",
+  "contract_id": "7818cd43-4d35-432b-a876-5be074b119c0",
+  "contact_id": "876481bf-2c22-4a47-a5f8-82683491ef8d",
+  "user_id": null,
+  "role": "counterparty",
+  "sign_order": 3,
+  "signed_at": null
+ }
+]

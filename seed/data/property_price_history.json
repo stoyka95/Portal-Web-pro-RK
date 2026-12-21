@@ -1,0 +1,240 @@
+[
+ {
+  "id": "4023ba7b-7065-4210-a3bd-39809dbd055c",
+  "property_id": "46ced232-862f-40a5-a7db-5603d59e113b",
+  "price_czk": 11960000,
+  "changed_at": "2026-12-06T09:30:00+01:00",
+  "changed_by": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2"
+ },
+ {
+  "id": "5ac22e5b-e69e-4f16-a60c-89e96096409b",
+  "property_id": "46ced232-862f-40a5-a7db-5603d59e113b",
+  "price_czk": 11280000,
+  "changed_at": "2026-12-14T12:45:00+01:00",
+  "changed_by": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2"
+ },
+ {
+  "id": "fbf13c66-c156-4d72-af7d-19b30be122a1",
+  "property_id": "f311ef30-ee57-47d7-abfd-76b18a469e82",
+  "price_czk": 8940000,
+  "changed_at": "2026-12-14T09:45:00+01:00",
+  "changed_by": "198a5ff6-f228-44ea-a7c0-a73334b1aee0"
+ },
+ {
+  "id": "d8e4d330-0734-4561-adc2-3113050e8d33",
+  "property_id": "f311ef30-ee57-47d7-abfd-76b18a469e82",
+  "price_czk": 8430000,
+  "changed_at": "2026-12-18T12:45:00+01:00",
+  "changed_by": "198a5ff6-f228-44ea-a7c0-a73334b1aee0"
+ },
+ {
+  "id": "f310c434-abf5-4ff1-a2da-f00a4962712e",
+  "property_id": "755a0de4-6b4a-4ac0-ad32-e3bee718200c",
+  "price_czk": 3260000,
+  "changed_at": "2026-09-03T09:30:00+02:00",
+  "changed_by": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb"
+ },
+ {
+  "id": "7c0b3536-acfe-4e9b-a577-cdac7529fb90",
+  "property_id": "755a0de4-6b4a-4ac0-ad32-e3bee718200c",
+  "price_czk": 3080000,
+  "changed_at": "2026-10-28T12:45:00+01:00",
+  "changed_by": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb"
+ },
+ {
+  "id": "79a36847-dda0-4223-adc5-8a5f88f3de9e",
+  "property_id": "ff9f2b87-e8dd-4f04-a6dd-c308f654a846",
+  "price_czk": 11190000,
+  "changed_at": "2026-11-24T09:00:00+01:00",
+  "changed_by": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb"
+ },
+ {
+  "id": "25b81dd6-1262-41cf-ae6d-80c97f114c38",
+  "property_id": "ff9f2b87-e8dd-4f04-a6dd-c308f654a846",
+  "price_czk": 10560000,
+  "changed_at": "2026-12-08T12:00:00+01:00",
+  "changed_by": "9641a33c-1e57-4b54-ae4f-3d8b6dbd2dfb"
+ },
+ {
+  "id": "74e4bce5-ca94-41c8-a354-cf661367c5a1",
+  "property_id": "2154d363-caae-443c-ae46-cd96ff237fc0",
+  "price_czk": 10230000,
+  "changed_at": "2026-12-17T09:00:00+01:00",
+  "changed_by": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2"
+ },
+ {
+  "id": "aa25ade9-253d-4644-a97a-cb45966f9b76",
+  "property_id": "2154d363-caae-443c-ae46-cd96ff237fc0",
+  "price_czk": 9650000,
+  "changed_at": "2026-12-19T12:00:00+01:00",
+  "changed_by": "29debf40-80c4-4f0c-a1e3-95aceae6e0c2"
+ },
+ {
+  "id": "a27f78ba-b727-45bf-a190-993493b9ea0a",
+  "property_id": "cf1e7440-8555-46bf-a55c-62873c6cbdb0",
+  "price_czk": 29500,
+  "changed_at": "2026-10-01T09:30:00+02:00",
+  "changed_by": "8764060a-2cc5-45bb-a551-a587fb878852"
+ },
+ {
+  "id": "de4ef5a1-6370-4951-a1e2-c9eff319e2df",
+  "property_id": "cf1e7440-8555-46bf-a55c-62873c6cbdb0",
+  "price_czk": 28000,
+  "changed_at": "2026-11-11T12:45:00+01:00",
+  "changed_by": "8764060a-2cc5-45bb-a551-a587fb878852"
+ },
+ {
+  "id": "3ae2f859-fca0-4913-a6e5-05e5beb5739a",
+  "property_id": "982fcba3-f027-49dc-a869-c1c723954977",
+  "price_czk": 21000,
+  "changed_at": "2026-09-03T09:30:00+02:00",
+  "changed_by": "8764060a-2cc5-45bb-a551-a587fb878852"
+ },
+ {
+  "id": "d27b810a-327d-42b1-a7f7-c08fd9c55839",
+  "property_id": "982fcba3-f027-49dc-a869-c1c723954977",
+  "price_czk": 20000,
+  "changed_at": "2026-10-28T12:45:00+01:00",
+  "changed_by": "8764060a-2cc5-45bb-a551-a587fb878852"
+ },
+ {
+  "id": "09759a28-65ac-4369-a06c-c31f27015262",
+  "property_id": "546f570e-7a0a-412e-aede-d2a7bf58491c",
+  "price_czk": 30000,
+  "changed_at": "2026-09-28T09:15:00+02:00",
+  "changed_by": "8764060a-2cc5-45bb-a551-a587fb878852"
+ },
+ {
+  "id": "218c6bb4-f7a4-40f6-ad37-b6ce5535e64f",
+  "property_id": "546f570e-7a0a-412e-aede-d2a7bf58491c",
+  "price_czk": 28500,
+  "changed_at": "2026-11-09T12:45:00+01:00",
+  "changed_by": "8764060a-2cc5-45bb-a551-a587fb878852"
+ },
+ {
+  "id": "fc1efe28-f5c0-42f8-ae2d-f7e16abd504e",
+  "property_id": "ce14d24b-9b00-4425-a14a-6b52d07e5349",
+  "price_czk": 41790000,
+  "changed_at": "2026-09-22T09:15:00+02:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "203f18f6-416c-481f-a766-38f2c479719e",
+  "property_id": "ce14d24b-9b00-4425-a14a-6b52d07e5349",
+  "price_czk": 39420000,
+  "changed_at": "2026-11-06T12:00:00+01:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "42976f6c-354c-4695-a365-e7bac95ce8a5",
+  "property_id": "f86f97e7-bbcb-4c93-a3d3-639d370df7e7",
+  "price_czk": 40160000,
+  "changed_at": "2026-07-19T09:15:00+02:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "ffb240a6-7dc3-4576-a693-c8d8043c4e34",
+  "property_id": "f86f97e7-bbcb-4c93-a3d3-639d370df7e7",
+  "price_czk": 37890000,
+  "changed_at": "2026-10-05T12:45:00+02:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "f9ed0211-47ee-4383-ae6f-f1509344171e",
+  "property_id": "bb6f946e-60c7-4356-afb8-4d80ea77bf64",
+  "price_czk": 8690000,
+  "changed_at": "2026-03-09T09:00:00+01:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "c4b5c6dc-f0af-4dd7-abac-ebceba0038a1",
+  "property_id": "bb6f946e-60c7-4356-afb8-4d80ea77bf64",
+  "price_czk": 8200000,
+  "changed_at": "2026-07-31T12:30:00+02:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "71fec987-dc0c-4b94-aaa4-059eed06b02a",
+  "property_id": "a1be45ba-41c6-433a-a547-ee6b48f0a31f",
+  "price_czk": 17390000,
+  "changed_at": "2026-08-18T09:30:00+02:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "59db81b1-2310-45c8-abec-35178e37b8ed",
+  "property_id": "a1be45ba-41c6-433a-a547-ee6b48f0a31f",
+  "price_czk": 16410000,
+  "changed_at": "2026-10-20T12:15:00+02:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "7628e184-adf8-47bb-a61e-48bb0b630dc8",
+  "property_id": "5585649d-32c2-4405-a832-8b167f250abe",
+  "price_czk": 16880000,
+  "changed_at": "2026-11-22T09:45:00+01:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "d7560dd4-3a10-4896-aebd-cf531210c259",
+  "property_id": "5585649d-32c2-4405-a832-8b167f250abe",
+  "price_czk": 15920000,
+  "changed_at": "2026-12-07T12:30:00+01:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "c7229c2b-4e6d-4217-af00-e0df9a1729ab",
+  "property_id": "4d775540-fefa-4fc1-a1b9-bbcc017e98ef",
+  "price_czk": 27130000,
+  "changed_at": "2026-11-06T09:45:00+01:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "aa13f4b4-5b63-4be3-ac70-62b51ae80fea",
+  "property_id": "4d775540-fefa-4fc1-a1b9-bbcc017e98ef",
+  "price_czk": 25590000,
+  "changed_at": "2026-11-29T12:15:00+01:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "83e4e680-8396-434e-adcd-0ac2ea7f84ac",
+  "property_id": "8f22160e-6419-45a2-af20-633cf77cb2f7",
+  "price_czk": 7670000,
+  "changed_at": "2026-03-26T09:00:00+01:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "75b615a1-8525-4922-a83b-7747ffc73e0c",
+  "property_id": "8f22160e-6419-45a2-af20-633cf77cb2f7",
+  "price_czk": 7240000,
+  "changed_at": "2026-08-08T12:00:00+02:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "081a6111-3fe5-454d-aa67-12a33ad53838",
+  "property_id": "978c55e3-aa11-4110-a56f-c45e652c3f94",
+  "price_czk": 14530000,
+  "changed_at": "2026-10-11T09:45:00+02:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "c5a44871-aedf-47e8-a4c4-51e5bea393cb",
+  "property_id": "978c55e3-aa11-4110-a56f-c45e652c3f94",
+  "price_czk": 13710000,
+  "changed_at": "2026-11-16T12:00:00+01:00",
+  "changed_by": "e50a0d56-a927-4ea4-a027-e9431dd0b6ae"
+ },
+ {
+  "id": "a12a6b33-0dc2-4690-a9be-a31d74063eb2",
+  "property_id": "1c13b1aa-cc6a-4282-adbf-0a7fd2967d52",
+  "price_czk": 12300000,
+  "changed_at": "2026-10-04T09:30:00+02:00",
+  "changed_by": "198a5ff6-f228-44ea-a7c0-a73334b1aee0"
+ },
+ {
+  "id": "f8bc23c9-1b57-406c-ae0d-3b6ba721f9bb",
+  "property_id": "1c13b1aa-cc6a-4282-adbf-0a7fd2967d52",
+  "price_czk": 11600000,
+  "changed_at": "2026-11-12T12:45:00+01:00",
+  "changed_by": "198a5ff6-f228-44ea-a7c0-a73334b1aee0"
+ }
+]

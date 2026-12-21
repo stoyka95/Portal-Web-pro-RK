@@ -1,0 +1,18 @@
+[
+ {
+  "id": "ab236790-329f-4186-a269-4760ccc7ad6f",
+  "name": "Praha – Karlín",
+  "city": "Praha",
+  "address": "Vzorová 12, 186 00 Praha 8",
+  "phone": "+420 000 100 137",
+  "email": "praha@example.com"
+ },
+ {
+  "id": "2495168b-2f27-4f2a-a878-4a8c9971a5b6",
+  "name": "Brno – Veveří",
+  "city": "Brno",
+  "address": "Ukázková 4, 602 00 Brno",
+  "phone": "+420 000 100 274",
+  "email": "brno@example.com"
+ }
+]

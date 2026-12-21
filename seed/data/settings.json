@@ -1,0 +1,33 @@
+[
+ {
+  "key": "agency",
+  "value": {
+   "name": "Dvorek & Klíč Reality (ukázka)",
+   "ico": "00000000",
+   "email": "info@example.com",
+   "demo": true
+  }
+ },
+ {
+  "key": "aml",
+  "value": {
+   "retentionYears": 10
+  }
+ },
+ {
+  "key": "booking",
+  "value": {
+   "slotMinutes": 45,
+   "bufferMinutes": 15,
+   "fromHour": 9,
+   "toHour": 18,
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ }
+]

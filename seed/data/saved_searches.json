@@ -1,0 +1,492 @@
+[
+ {
+  "id": "836e6fad-40c7-480d-a7af-f6ee0607b80d",
+  "email": "daniel.cerny168@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Brno",
+   "priceMax": 9000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-09-26T08:15:00+02:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-07-02T15:00:00+02:00"
+ },
+ {
+  "id": "829295da-6654-48a2-ac66-4111307886c6",
+  "email": "klara.hajkova169@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 9000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-09-23T09:30:00+02:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-06-24T14:45:00+02:00"
+ },
+ {
+  "id": "29c446c2-c0fc-4190-aedc-3f213abd3db9",
+  "email": "ales.kral170@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Praha",
+   "priceMax": 25000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-10-28T12:45:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-07-31T15:15:00+02:00"
+ },
+ {
+  "id": "affd31b6-c410-4a5e-ab6a-60bd489c8b88",
+  "email": "lucie.nemcova171@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 9000000
+  },
+  "frequency": "daily",
+  "confirmed_at": null,
+  "unsubscribed_at": null,
+  "created_at": "2026-08-14T09:00:00+02:00"
+ },
+ {
+  "id": "076a8548-e334-4ec7-a6a9-e5a89d62e653",
+  "email": "alena.horakova172@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Brno",
+   "priceMax": 6000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-12-08T18:15:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-08-23T15:00:00+02:00"
+ },
+ {
+  "id": "d7d0901b-19a9-494b-ab22-2b52facfc2ef",
+  "email": "radek.kucera173@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Praha",
+   "priceMax": 6000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-10-25T15:15:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-07-10T11:15:00+02:00"
+ },
+ {
+  "id": "488dc8ad-8a97-4494-ab11-f7cdaff91bad",
+  "email": "katerina.kralova174@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 6000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-10-18T10:15:00+02:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-08-27T15:30:00+02:00"
+ },
+ {
+  "id": "95ee2cf0-bb3f-4045-a725-74704f9e015f",
+  "email": "zuzana.prochazkova175@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Brno",
+   "priceMax": 25000
+  },
+  "frequency": "instant",
+  "confirmed_at": null,
+  "unsubscribed_at": null,
+  "created_at": "2026-08-03T11:15:00+02:00"
+ },
+ {
+  "id": "56e0158a-a824-4793-a65e-39ded1ff26b7",
+  "email": "vojtech.fiala176@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Brno",
+   "priceMax": 6000000
+  },
+  "frequency": "daily",
+  "confirmed_at": null,
+  "unsubscribed_at": null,
+  "created_at": "2026-06-14T11:00:00+02:00"
+ },
+ {
+  "id": "4682bbb1-6b96-4213-afae-1b52d0c104d5",
+  "email": "michal.novak177@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Brno",
+   "priceMax": 6000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-09-14T17:00:00+02:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-08-10T18:15:00+02:00"
+ },
+ {
+  "id": "d280b224-7dbd-4808-a340-64093ecfb596",
+  "email": "jakub.kucera178@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Praha",
+   "priceMax": 25000
+  },
+  "frequency": "weekly",
+  "confirmed_at": null,
+  "unsubscribed_at": null,
+  "created_at": "2026-06-09T12:15:00+02:00"
+ },
+ {
+  "id": "7e35c164-ec2a-46a4-aa96-905f597740f0",
+  "email": "martina.cerna179@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Praha",
+   "priceMax": 9000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-11-03T14:15:00+01:00",
+  "unsubscribed_at": "2026-12-06T17:00:00+01:00",
+  "created_at": "2026-08-29T15:00:00+02:00"
+ },
+ {
+  "id": "500c72ef-d36e-40eb-a71a-00a8aa542f40",
+  "email": "martin.dvorak180@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 25000
+  },
+  "frequency": "daily",
+  "confirmed_at": "2026-11-06T11:15:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-06-04T13:00:00+02:00"
+ },
+ {
+  "id": "df4a094b-a62b-4b07-a706-d3e167d1bc08",
+  "email": "marketa.nemcova181@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 9000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-09-29T09:45:00+02:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-08-11T08:15:00+02:00"
+ },
+ {
+  "id": "9300eb0c-5cc0-4120-a639-45b04f60e8bd",
+  "email": "marek.horak182@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Brno",
+   "priceMax": 6000000
+  },
+  "frequency": "daily",
+  "confirmed_at": null,
+  "unsubscribed_at": null,
+  "created_at": "2026-07-19T17:30:00+02:00"
+ },
+ {
+  "id": "fecf5e8e-6144-4239-a586-05cf56852f4b",
+  "email": "michal.ruzicka183@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 6000000
+  },
+  "frequency": "daily",
+  "confirmed_at": "2026-12-12T15:30:00+01:00",
+  "unsubscribed_at": "2026-12-08T10:00:00+01:00",
+  "created_at": "2026-08-16T13:15:00+02:00"
+ },
+ {
+  "id": "7eca0cb8-9615-4b3d-a3c9-520e54043ce2",
+  "email": "ales.pokorny184@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 25000
+  },
+  "frequency": "daily",
+  "confirmed_at": "2026-12-03T18:30:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-07-15T12:30:00+02:00"
+ },
+ {
+  "id": "7e68dfde-47fb-4b41-ab25-7c2656dec1ab",
+  "email": "hana.fialova185@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Praha",
+   "priceMax": 6000000
+  },
+  "frequency": "instant",
+  "confirmed_at": "2026-09-14T11:00:00+02:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-06-26T14:30:00+02:00"
+ },
+ {
+  "id": "11479d3b-9f01-48ff-a680-274a556930bc",
+  "email": "petr.novotny186@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Brno",
+   "priceMax": 25000
+  },
+  "frequency": "daily",
+  "confirmed_at": null,
+  "unsubscribed_at": "2026-12-02T16:45:00+01:00",
+  "created_at": "2026-07-14T17:45:00+02:00"
+ },
+ {
+  "id": "3885a6c0-62d1-4682-a302-4c8d801a6c3d",
+  "email": "zuzana.benesova187@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Praha",
+   "priceMax": 25000
+  },
+  "frequency": "daily",
+  "confirmed_at": "2026-10-29T16:30:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-08-26T09:00:00+02:00"
+ },
+ {
+  "id": "5221ef16-adc5-4248-a1b9-6b4c2553ff33",
+  "email": "eva.ruzickova188@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 9000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-11-25T12:45:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-06-18T14:45:00+02:00"
+ },
+ {
+  "id": "dfc0303e-97b6-4482-a2b7-727d36b044da",
+  "email": "martina.fialova189@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Brno",
+   "priceMax": 6000000
+  },
+  "frequency": "daily",
+  "confirmed_at": "2026-12-19T10:15:00+01:00",
+  "unsubscribed_at": "2026-12-05T12:45:00+01:00",
+  "created_at": "2026-06-11T14:00:00+02:00"
+ },
+ {
+  "id": "3fe8c71e-c45a-448d-a207-f7e52c97c4e8",
+  "email": "jana.cerna190@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 9000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-09-13T18:45:00+02:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-07-05T13:45:00+02:00"
+ },
+ {
+  "id": "2e4a6a3b-2cd3-4b87-a2c2-7284ce334294",
+  "email": "barbora.pospisilova191@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Brno",
+   "priceMax": 9000000
+  },
+  "frequency": "daily",
+  "confirmed_at": "2026-11-07T09:00:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-07-19T15:15:00+02:00"
+ },
+ {
+  "id": "8068c3b2-6ed9-4237-a29b-2b19f5619e7e",
+  "email": "marketa.kralova192@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Brno",
+   "priceMax": 9000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-12-14T12:45:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-08-20T11:30:00+02:00"
+ },
+ {
+  "id": "8a20fb13-f5ec-4995-a955-f86c445dfe1c",
+  "email": "vojtech.dvorak193@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Praha",
+   "priceMax": 25000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-10-07T08:30:00+02:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-07-19T17:45:00+02:00"
+ },
+ {
+  "id": "8bd11f17-46f6-4905-a897-25b2a350b50c",
+  "email": "petra.jelinkova194@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Praha",
+   "priceMax": 6000000
+  },
+  "frequency": "daily",
+  "confirmed_at": "2026-12-19T18:30:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-08-31T17:30:00+02:00"
+ },
+ {
+  "id": "f4d45b1b-7433-4972-a1b9-8d99b0952597",
+  "email": "petra.novakova195@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 9000000
+  },
+  "frequency": "daily",
+  "confirmed_at": "2026-11-29T12:15:00+01:00",
+  "unsubscribed_at": "2026-11-24T17:45:00+01:00",
+  "created_at": "2026-06-05T10:45:00+02:00"
+ },
+ {
+  "id": "9337f66d-80cf-40fe-aa96-123ea5459d3e",
+  "email": "monika.prochazkova196@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Praha",
+   "priceMax": 6000000
+  },
+  "frequency": "daily",
+  "confirmed_at": "2026-11-04T13:15:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-07-03T12:45:00+02:00"
+ },
+ {
+  "id": "f059d59d-1bd2-4a8c-a12c-7e03ea89c7fa",
+  "email": "ondrej.pokorny197@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Brno",
+   "priceMax": 6000000
+  },
+  "frequency": "instant",
+  "confirmed_at": "2026-12-19T10:00:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-06-23T11:15:00+02:00"
+ },
+ {
+  "id": "45e1ffe3-2325-4e19-ad9c-2c5097e63349",
+  "email": "marketa.novakova198@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 25000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-09-29T11:30:00+02:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-09-05T11:00:00+02:00"
+ },
+ {
+  "id": "f5185700-7e65-4c5c-afa3-362ccd2debf0",
+  "email": "radek.cerny199@example.com",
+  "filters": {
+   "offer": "sale",
+   "category": "flat",
+   "city": "Brno",
+   "priceMax": 6000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-12-08T17:00:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-07-16T14:30:00+02:00"
+ },
+ {
+  "id": "aa201e89-23ce-4dca-acc0-c416bdc0acd7",
+  "email": "jana.pokorna200@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 6000000
+  },
+  "frequency": "instant",
+  "confirmed_at": "2026-12-11T12:45:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-08-28T11:30:00+02:00"
+ },
+ {
+  "id": "29080a6e-8457-4c48-a07a-1b276dd031b3",
+  "email": "radek.sedlacek201@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Plzeň",
+   "priceMax": 6000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-11-08T09:45:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-07-11T10:00:00+02:00"
+ },
+ {
+  "id": "a9b0949c-7cfb-4c7c-a156-89fd5712c1c0",
+  "email": "david.kucera202@example.com",
+  "filters": {
+   "offer": "rent",
+   "category": "flat",
+   "city": "Praha",
+   "priceMax": 9000000
+  },
+  "frequency": "weekly",
+  "confirmed_at": "2026-12-09T16:00:00+01:00",
+  "unsubscribed_at": null,
+  "created_at": "2026-08-03T14:00:00+02:00"
+ }
+]

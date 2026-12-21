@@ -1,0 +1,50 @@
+[
+ {
+  "id": "d895c80f-da9b-4c64-ac7d-03b660a0dbd6",
+  "question": "Kolik stojí vaše služby?",
+  "answer": "Provizi domlouváme předem a je uvedená ve smlouvě o zprostředkování.",
+  "position": 0
+ },
+ {
+  "id": "bfcdcc29-342d-472a-a58c-8cf2d35120d2",
+  "question": "Jak dlouho trvá prodej?",
+  "answer": "Liší se podle ceny, lokality a stavu. Po ocenění dostanete realistický odhad.",
+  "position": 1
+ },
+ {
+  "id": "25fe2bbd-25a4-455a-a2e9-b99902791eb2",
+  "question": "Potřebuju energetický štítek?",
+  "answer": "U budov se energetická třída uvádí už v inzerci; bez průkazu se uvádí G. Výjimky s vámi projde makléř.",
+  "position": 2
+ },
+ {
+  "id": "571cd06f-3059-4747-a6de-f8a74b883646",
+  "question": "Zajistíte úschovu kupní ceny?",
+  "answer": "Pomůžeme domluvit úschovu u banky, notáře nebo advokáta.",
+  "position": 3
+ },
+ {
+  "id": "7036e57c-c750-4bf6-aecb-c803d0f56871",
+  "question": "Můžu si objednat prohlídku online?",
+  "answer": "Ano, na detailu nabídky vyberete volný termín a makléř ho potvrdí.",
+  "position": 4
+ },
+ {
+  "id": "2adffb8b-0cd7-4023-a141-77b938420089",
+  "question": "Co je hlídací pes?",
+  "answer": "Uložíte si filtr a my vám pošleme nové odpovídající nabídky. Odhlásit se můžete kdykoli.",
+  "position": 5
+ },
+ {
+  "id": "9a1b96a3-d9da-4b18-ab7e-3daafc089a64",
+  "question": "Nabízíte i správu pronájmu?",
+  "answer": "Po domluvě ano.",
+  "position": 6
+ },
+ {
+  "id": "b464bdd6-8008-49a7-abcd-caa2d54b2224",
+  "question": "Jak naložíte s mými údaji?",
+  "answer": "Jen pro vyřízení vaší poptávky a zákonné povinnosti. Podrobnosti jsou v zásadách zpracování.",
+  "position": 7
+ }
+]

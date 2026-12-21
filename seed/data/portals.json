@@ -1,0 +1,26 @@
+[
+ {
+  "id": "b96e0063-64ad-4bb6-a2ac-70ceffdd554e",
+  "code": "own_web",
+  "name": "Náš web",
+  "active": true
+ },
+ {
+  "id": "e3c49894-fb46-4189-a406-f9b2ab67d13e",
+  "code": "sreality",
+  "name": "Sreality.cz",
+  "active": true
+ },
+ {
+  "id": "6df6cea1-3305-465c-a4b6-d00a44284e51",
+  "code": "idnes",
+  "name": "Reality.iDNES.cz",
+  "active": true
+ },
+ {
+  "id": "82fc1d09-0a0e-4743-ab63-65e7fb57d849",
+  "code": "realitymix",
+  "name": "RealityMIX",
+  "active": true
+ }
+]
