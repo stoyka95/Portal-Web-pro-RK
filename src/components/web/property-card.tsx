@@ -22,10 +22,13 @@ export function PropertyCard({
   listing,
   priority = false,
   layout = "grid",
+  preview = false,
 }: {
   listing: PublicListingSummary;
   priority?: boolean;
   layout?: "grid" | "row";
+  /** Náhled v administraci: bez odkazu a bez oblíbených. */
+  preview?: boolean;
 }) {
   const perM2 = listing.category !== "land" ? pricePerM2(listing.priceCzk, listing.usableArea) : pricePerM2(listing.priceCzk, listing.plotArea);
   const location = [listing.city, listing.district].filter(Boolean).join(" – ");
@@ -37,15 +40,19 @@ export function PropertyCard({
         <CardPhotos photos={listing.photos} title={listing.title} priority={priority} />
         <div className="pointer-events-none absolute inset-x-3 top-3 flex items-start justify-between gap-2">
           <ListingBadges listing={listing} />
-          <FavoriteButton slug={listing.slug} title={listing.title} className="pointer-events-auto ml-auto" />
+          {preview ? null : <FavoriteButton slug={listing.slug} title={listing.title} className="pointer-events-auto ml-auto" />}
         </div>
       </div>
       <div className={layout === "row" ? "self-center p-3 sm:p-4" : "flex flex-1 flex-col px-3 pb-3 pt-4"}>
         <p className="text-xs font-medium uppercase tracking-wider text-muted">{location}</p>
         <h3 className="mt-1.5 text-lg leading-snug">
-          <Link href={`/nemovitost/${listing.slug}`} className="hover:text-primary hover:underline underline-offset-4">
-            {listing.title}
-          </Link>
+          {preview ? (
+            listing.title
+          ) : (
+            <Link href={`/nemovitost/${listing.slug}`} className="hover:text-primary hover:underline underline-offset-4">
+              {listing.title}
+            </Link>
+          )}
         </h3>
         <ul className="mt-3 flex flex-wrap gap-1.5 text-xs" aria-label="Parametry">
           {listingFacts(listing).map((f) => (
