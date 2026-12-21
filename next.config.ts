@@ -8,7 +8,8 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/**": ["./db/migrations/*.sql", "./seed/seed.sql", "./assets/fonts/*.ttf", "./node_modules/@electric-sql/pglite/dist/*.{wasm,data}"],
   },
-  images: { formats: ["image/avif", "image/webp"] },
+  // Fotky mají v názvu unikátní id, takže se nemění: optimalizované verze drží cache 31 dní.
+  images: { formats: ["image/avif", "image/webp"], minimumCacheTTL: 2678400 },
   turbopack: {
     rules: {
       "*.css": {
