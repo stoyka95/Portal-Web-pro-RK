@@ -140,7 +140,7 @@ async function Detail({ l }: { l: PublicListingDetail }) {
           </div>
         </div>
         <div className="mt-6">
-          <Gallery photos={l.photos} title={l.title} />
+          <Gallery photos={l.photos} title={l.title} slug={l.slug} />
         </div>
         </div>
       </Container>

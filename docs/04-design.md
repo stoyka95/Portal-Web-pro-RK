@@ -35,7 +35,7 @@ Všechny barvy, písma, zaoblení, stíny a časování patří do `src/design/t
 ## Rozvržení
 
 - **Hlavička**: plovoucí karta s blur pozadím, přilepená nahoře, odsazená od okraje.
-- **Úvod**: bento mřížka. Velká hero karta s fotkou, aurora přechodem a vyhledáváním; vedle karty s čísly (počítadlo), hodnocením a výzvou „Chci prodat“. Pod tím karty nabídek, pásy kategorií, kroky prodeje, tým, běžící pás referencí (marquee) a články.
+- **Úvod**: tmavě zelená scéna s nadpisem, hledáním a „dveřmi do domu“ (fotka v oblouku), které se při scrollu otevřou přes celou obrazovku. Pak karusel vybraných nabídek, rozšiřující se panely kategorií, pás měst, nové nabídky, příběh prodeje, tmavá scéna s balíčky karet (makléři a reference) a články.
 - **Výpis**: filtry v levé kartě, výsledky jako karty; mapa v kartě.
 - **Detail**: galerie v kartě, parametry, popis, energie, historie ceny, poloha a hypotéka jako samostatné karty; makléř v přilepené kartě vpravo.
 - **Patička**: tmavá karta v primární tmavé barvě.
@@ -47,13 +47,18 @@ Všechny barvy, písma, zaoblení, stíny a časování patří do `src/design/t
 |---|---|
 | Odhalení při scrollu | karty vyjedou 24 px zespodu a zprůhlední se postupně (stagger 60 ms) |
 | Aurora | statický rozmazaný barevný přechod v hero kartě (bez animace kvůli výkonu) |
-| Počítadlo | čísla v bento kartách naběhnou od nuly, když se karta objeví |
 | Marquee | nekonečný pás referencí a lokalit, pozastaví se při najetí |
-| 3D náklon | karty nabídek a týmu se mírně naklánějí za myší (max 6°) |
 | Zoom fotky | při najetí na kartu nabídky fotka zvětší na 105 % |
+| Dveře do domu | úvodní fotka v oblouku se při načtení pootevře a při scrollu rozšíří na celou obrazovku (`HeroDoor`) |
+| Nadpis po slovech | H1 se složí po slovech (`Words`) |
+| Karta do detailu | fotka z karty se plynule zvětší do hlavní fotky detailu (`PhotoMorph`), detail se přednačte při najetí (`DetailLink`) |
+| Karusel nabídek | tažení myší s dojezdem, prst, šipky (`CardCarousel`) |
+| Příběh prodeje | kroky se rozsvěcují podél čáry a fotka v oblouku se mění (`SellStory`) |
+| Balíček karet | horní karta se odhodí tažením nebo šipkou (`CardDeck`) |
+| Panely kategorií | panel pod kurzorem nebo s fokusem se rozšíří |
 | CTA šipka | hlavní tlačítko má vpravo šipku v kroužku; při najetí tlačítko ztmavne a šipka se posune o 3 px. Žádný lesk. |
 
-- Vše jen přes `transform` a `opacity`.
+- Přednostně `transform` a `opacity`; výjimky jsou `clip-path` u dveří a příběhu prodeje a `flex-grow` u panelů kategorií.
 - Při `prefers-reduced-motion` je všechno vypnuté: obsah je hned vidět, čísla jsou konečná a marquee stojí jako zalamovaný seznam.
 - Bez JavaScriptu je obsah vidět celý (odhalení se zapíná třídou na `<html>` až po hydrataci).
 
@@ -63,7 +68,7 @@ Všechny barvy, písma, zaoblení, stíny a časování patří do `src/design/t
 - Mobil: filtry ve vysouvacím panelu, na detailu přilepené tlačítko „Mám zájem“.
 - Stavy loading, prázdno a chyba u každé obrazovky, také jako karty.
 - Kontrast alespoň WCAG AA, i textu na fotce a na auroře.
-- Knihovny animací nepřidávat bez souhlasu; „AI vzhled“ hlídat: maximálně jeden dekorativní efekt na sekci.
+- Pohyb podle scrollu a tažení řeší knihovna Motion (schváleno 21. 12. 2026), zbytek CSS. Další knihovny animací nepřidávat bez souhlasu. Inspirace: Aceternity UI, vlastní kód, bez „tech“ efektů (záře, paprsky, mřížky); „AI vzhled“ hlídat: maximálně jeden dekorativní efekt na sekci.
 
 ## Výpis nabídek a mapa
 

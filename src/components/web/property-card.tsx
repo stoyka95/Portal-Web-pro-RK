@@ -1,11 +1,11 @@
 import Image from "next/image";
-import Link from "next/link";
 import { formatArea, formatPrice, pricePerM2 } from "@/lib/format";
 import { categoryLabel, subtypeLabel } from "@/lib/labels";
 import type { PublicListingSummary } from "@/server/public/types";
 import { ListingBadges } from "./badges";
 import { CardPhotos } from "./card-photos";
 import { FavoriteButton } from "./favorite-button";
+import { DetailLink } from "./detail-link";
 import { OldPrice } from "./old-price";
 import { Reveal } from "@/components/motion/reveal";
 
@@ -70,12 +70,12 @@ export function PropertyCard({
             <OldPrice listing={listing} percent={false} className="text-xs" />
           </p>
           <h3 className="mt-0.5 line-clamp-2 font-sans text-sm leading-snug tracking-normal">
-            <Link
-              href={`/nemovitost/${listing.slug}`}
+            <DetailLink
+              slug={listing.slug}
               className="after:absolute after:inset-0 hover:text-primary"
             >
               {listing.title}
-            </Link>
+            </DetailLink>
           </h3>
           <p className="mt-1 truncate text-xs text-muted">
             {[location, ...listingFacts(listing).slice(1)].join(" · ")}
@@ -93,8 +93,9 @@ export function PropertyCard({
           photos={listing.photos}
           title={listing.title}
           priority={priority}
+          slug={preview ? undefined : listing.slug}
         />
-        <div className="pointer-events-none absolute inset-x-3 top-3 flex items-start justify-between gap-2">
+        <div className="pointer-events-none absolute inset-x-3 top-3 z-20 flex items-start justify-between gap-2">
           <ListingBadges listing={listing} />
           {preview ? null : (
             <FavoriteButton
@@ -121,12 +122,12 @@ export function PropertyCard({
           {preview ? (
             listing.title
           ) : (
-            <Link
-              href={`/nemovitost/${listing.slug}`}
+            <DetailLink
+              slug={listing.slug}
               className="hover:text-primary hover:underline underline-offset-4"
             >
               {listing.title}
-            </Link>
+            </DetailLink>
           )}
         </h3>
         <ul
@@ -159,8 +160,8 @@ export function PropertyCard({
         </p>
         {layout === "list" && !preview ? (
           <p className="mt-3 hidden items-center gap-2 border-t border-line pt-3 text-sm font-medium text-primary sm:group-data-[view=seznam]/list:flex">
-            <Link
-              href={`/nemovitost/${listing.slug}`}
+            <DetailLink
+              slug={listing.slug}
               tabIndex={-1}
               aria-hidden="true"
               className="inline-flex items-center gap-2 hover:underline underline-offset-4"
@@ -176,7 +177,7 @@ export function PropertyCard({
               >
                 <path d="M4 10h11M11 5l5 5-5 5" />
               </svg>
-            </Link>
+            </DetailLink>
             <span className="ml-auto text-xs font-normal text-muted">
               č. {listing.refCode}
             </span>

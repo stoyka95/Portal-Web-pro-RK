@@ -7,7 +7,7 @@ const field = "rk-input";
 /** Hledání v hlavičce. Funguje bez JavaScriptu: odešle GET na /hledat, ten přesměruje na výpis. */
 export function HeroSearch({ cities }: { cities: string[] }) {
   return (
-    <form action="/hledat" method="get" role="search" aria-label="Hledat nemovitost" className="rounded-3xl bg-surface p-3 text-ink shadow-card-hover sm:p-4">
+    <form action="/hledat" method="get" role="search" aria-label="Hledat nemovitost" className="@container rounded-3xl bg-surface p-3 text-ink shadow-card-hover sm:p-4">
       <fieldset className="mb-3 inline-flex gap-1 rounded-full bg-surface-muted p-1 ring-1 ring-line">
         <legend className="sr-only">Typ nabídky</legend>
         {[
@@ -22,8 +22,8 @@ export function HeroSearch({ cities }: { cities: string[] }) {
           </label>
         ))}
       </fieldset>
-      <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_auto]">
-        <label className="text-xs font-medium text-muted">
+      <div className="grid gap-2 @md:grid-cols-2 @3xl:grid-cols-[1fr_1fr_1fr_auto]">
+        <label className="text-xs font-medium text-muted max-sm:hidden">
           <span className="mb-1 block px-1">Typ</span>
           <select name="typ" className={field} defaultValue="">
             <option value="">Vše</option>
@@ -45,7 +45,7 @@ export function HeroSearch({ cities }: { cities: string[] }) {
             ))}
           </select>
         </label>
-        <label className="text-xs font-medium text-muted">
+        <label className="text-xs font-medium text-muted max-sm:hidden">
           <span className="mb-1 block px-1">Cena do (Kč)</span>
           <input name="cena_do" inputMode="numeric" pattern="[0-9 ]*" placeholder="např. 8 000 000" className={field} />
         </label>

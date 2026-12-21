@@ -30,7 +30,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 pt-3">
       <Container>
-        <div className="flex h-16 items-center justify-between gap-4 rounded-full border border-line/80 bg-surface/80 pl-3 pr-2 shadow-card backdrop-blur-md supports-[backdrop-filter]:bg-surface/70 sm:pl-4">
+        <div className="flex h-16 items-center justify-between gap-4 rounded-full border border-line/80 bg-surface/95 pl-3 pr-2 shadow-card backdrop-blur-md supports-[backdrop-filter]:bg-surface/90 sm:pl-4">
           <Logo />
           <nav aria-label="Hlavní" className="hidden lg:block">
             <ul className="flex items-center gap-1 text-sm font-medium">

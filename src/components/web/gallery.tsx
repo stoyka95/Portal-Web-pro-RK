@@ -3,10 +3,11 @@
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { plural } from "@/lib/format";
+import { PhotoMorph } from "@/components/motion/photo-morph";
 import type { PublicPhoto } from "@/server/public/types";
 
 /** Mozaika 1 velká + 4 malé a lightbox (dialog, šipky, Esc). */
-export function Gallery({ photos, title }: { photos: PublicPhoto[]; title: string }) {
+export function Gallery({ photos, title, slug }: { photos: PublicPhoto[]; title: string; slug: string }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [index, setIndex] = useState(0);
 
@@ -37,6 +38,7 @@ export function Gallery({ photos, title }: { photos: PublicPhoto[]; title: strin
   return (
     <>
       <div className="grid gap-2 sm:grid-cols-4 sm:grid-rows-2">
+        <PhotoMorph slug={slug}>
         <button
           type="button"
           onClick={() => open(0)}
@@ -45,6 +47,7 @@ export function Gallery({ photos, title }: { photos: PublicPhoto[]; title: strin
         >
           <Image src={photos[0].src} alt={alt(0)} fill priority sizes="(min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-500 hover:scale-[1.02]" />
         </button>
+        </PhotoMorph>
         {tiles.map((p, k) => {
           const i = k + 1;
           const last = i === 4 && photos.length > 5;

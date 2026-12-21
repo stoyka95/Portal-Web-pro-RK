@@ -1,7 +1,9 @@
 "use client";
 
 import Image from "next/image";
+import { PhotoMorph } from "@/components/motion/photo-morph";
 import { useRef, useState } from "react";
+import { DetailLink } from "./detail-link";
 import type { PublicPhoto } from "@/server/public/types";
 
 /** Listování 3–5 fotkami na kartě: tažení prstem (scroll-snap) nebo šipky. */
@@ -9,10 +11,13 @@ export function CardPhotos({
   photos,
   title,
   priority = false,
+  slug,
 }: {
   photos: PublicPhoto[];
   title: string;
   priority?: boolean;
+  /** Fotka vede na detail a přechází do něj. Bez slugu (náhled v administraci) je jen fotka. */
+  slug?: string;
 }) {
   const track = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState(0);
@@ -36,7 +41,7 @@ export function CardPhotos({
     );
   }
 
-  return (
+  const gallery = (
     <div
       className="group/photos photo-zoom relative aspect-[4/3] overflow-hidden rounded-2xl bg-sand"
       onPointerEnter={arm}
@@ -56,6 +61,11 @@ export function CardPhotos({
             key={p.src + i}
             className="relative h-full w-full shrink-0 snap-start overflow-hidden"
           >
+            {slug ? (
+              <DetailLink slug={slug} tabIndex={-1} className="absolute inset-0 z-10">
+                <span className="sr-only">{title}</span>
+              </DetailLink>
+            ) : null}
             {i > 0 && !armed ? null : (
               <Image
                 src={p.src}
@@ -74,7 +84,7 @@ export function CardPhotos({
           <button
             type="button"
             onClick={() => go(index - 1)}
-            className="absolute left-2 top-1/2 hidden size-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-surface/95 text-ink shadow-card opacity-0 transition-opacity duration-200 group-hover/photos:opacity-100 focus-visible:opacity-100 [@media(hover:hover)]:flex"
+            className="absolute left-2 top-1/2 z-20 hidden size-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-surface/95 text-ink shadow-card opacity-0 transition-opacity duration-200 group-hover/photos:opacity-100 focus-visible:opacity-100 [@media(hover:hover)]:flex"
             aria-label="Předchozí fotka"
           >
             <svg
@@ -95,7 +105,7 @@ export function CardPhotos({
           <button
             type="button"
             onClick={() => go(index + 1)}
-            className="absolute right-2 top-1/2 hidden size-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-surface/95 text-ink shadow-card opacity-0 transition-opacity duration-200 group-hover/photos:opacity-100 focus-visible:opacity-100 [@media(hover:hover)]:flex"
+            className="absolute right-2 top-1/2 z-20 hidden size-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-surface/95 text-ink shadow-card opacity-0 transition-opacity duration-200 group-hover/photos:opacity-100 focus-visible:opacity-100 [@media(hover:hover)]:flex"
             aria-label="Další fotka"
           >
             <svg
@@ -123,4 +133,5 @@ export function CardPhotos({
       ) : null}
     </div>
   );
+  return slug ? <PhotoMorph slug={slug}>{gallery}</PhotoMorph> : gallery;
 }

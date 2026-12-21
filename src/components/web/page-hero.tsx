@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Words } from "@/components/motion/words";
 import { Breadcrumbs, type Crumb } from "./breadcrumbs";
 import { Card, Container, Eyebrow } from "./container";
 
@@ -26,7 +27,7 @@ export function PageHero({
           <div>
             <Breadcrumbs items={crumbs} />
             <div className="mt-5">{eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}</div>
-            <h1 className="max-w-3xl text-3xl sm:text-5xl">{title}</h1>
+            <h1 className="max-w-3xl text-3xl sm:text-5xl"><Words text={title} /></h1>
             {intro ? <div className="mt-4 max-w-2xl text-muted">{intro}</div> : null}
             {children}
           </div>
