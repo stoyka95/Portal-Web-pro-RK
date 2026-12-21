@@ -50,6 +50,7 @@ export function FilterPanel({ cities, showDispositions, showPets, resultCount }:
 
   const body = (
     <div className="space-y-6">
+      {cities.length ? (
       <Group title="Město">
         <select value={params.get("mesto") ?? ""} onChange={(e) => setValue("mesto", e.target.value)} className="w-full rounded-xl border border-line bg-surface px-3 py-2 text-sm">
           <option value="">Kdekoli</option>
@@ -58,6 +59,7 @@ export function FilterPanel({ cities, showDispositions, showPets, resultCount }:
           ))}
         </select>
       </Group>
+      ) : null}
       {showDispositions ? (
         <Group title="Dispozice">
           <Chips options={DISPOSITIONS.map((d) => ({ value: d, label: d }))} selected={selected("dispozice")} onToggle={(v) => toggle("dispozice", v)} />

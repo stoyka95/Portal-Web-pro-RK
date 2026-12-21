@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "npm run maplibre-worker && next dev",
+    "build": "npm run maplibre-worker && next build",
     "start": "next start",
     "lint": "eslint",
     "db:reset": "tsx scripts/db-reset.ts",
@@ -13,7 +13,8 @@
     "test": "vitest run",
     "photos": "node scripts/download-photos.mjs",
     "seed": "node seed/generate.mjs",
-    "vercel-build": "node scripts/download-photos.mjs || echo 'Některé fotky se nestáhly.'; next build"
+    "vercel-build": "node scripts/download-photos.mjs || echo 'Některé fotky se nestáhly.'; npm run build",
+    "maplibre-worker": "node scripts/copy-maplibre-worker.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.3",

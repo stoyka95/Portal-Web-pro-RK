@@ -24,6 +24,13 @@ import {
 import { getGoneListing, getPublicListing, publicSlugs, similarListings } from "@/server/public/listings";
 import type { PublicListingDetail } from "@/server/public/types";
 import { GoneListingView } from "@/components/web/gone-listing";
+import { ApproxMap } from "@/components/web/approx-map";
+import { InterestTabs } from "@/components/web/interest-tabs";
+import { InquiryForm } from "@/components/forms/inquiry-form";
+import { BookingForm } from "@/components/forms/booking-form";
+import { JsonLd, breadcrumbLd } from "@/components/web/json-ld";
+import { siteUrl } from "@/lib/env";
+import Link from "next/link";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -57,7 +64,7 @@ export default async function Page({ params }: Props) {
   notFound();
 }
 
-function base(offerType: string) {
+function baseFor(offerType: string) {
   return offerType === "rent" ? "/pronajem" : "/prodej";
 }
 
@@ -78,15 +85,41 @@ async function Detail({ l }: { l: PublicListingDetail }) {
   const building = l.category !== "land" && l.category !== "other";
   const floor = l.floor != null ? (l.floorsTotal ? `${l.floor}. z ${l.floorsTotal}` : `${l.floor}.`) : null;
 
+  const base = siteUrl();
+  const crumbs = [
+    { name: "Úvod", href: "/" },
+    { name: offerTypeLabel[l.offerType], href: baseFor(l.offerType) },
+    { name: categoryPlural[l.category], href: `${baseFor(l.offerType)}/${categorySlug[l.category]}` },
+    { name: l.title, href: `/nemovitost/${l.slug}` },
+  ];
+  const ld = {
+    "@context": "https://schema.org",
+    "@type": "RealEstateListing",
+    name: l.title,
+    url: `${base}/nemovitost/${l.slug}`,
+    image: l.photos.slice(0, 5).map((p) => `${base}${p.src}`),
+    datePosted: l.publishedAt ?? undefined,
+    offers:
+      l.priceCzk != null
+        ? {
+            "@type": "Offer",
+            price: l.priceCzk,
+            priceCurrency: "CZK",
+            availability: l.status === "reserved" ? "https://schema.org/LimitedAvailability" : "https://schema.org/InStock",
+            businessFunction: l.offerType === "rent" ? "http://purl.org/goodrelations/v1#LeaseOut" : "http://purl.org/goodrelations/v1#Sell",
+          }
+        : undefined,
+  };
   return (
     <>
+      <JsonLd data={[ld, breadcrumbLd(crumbs, base)]} />
       <Container className="pt-6">
         <div className="card p-4 sm:p-8">
         <Breadcrumbs
           items={[
             { name: "Úvod", href: "/" },
-            { name: offerTypeLabel[l.offerType], href: base(l.offerType) },
-            { name: categoryPlural[l.category], href: `${base(l.offerType)}/${categorySlug[l.category]}` },
+            { name: offerTypeLabel[l.offerType], href: baseFor(l.offerType) },
+            { name: categoryPlural[l.category], href: `${baseFor(l.offerType)}/${categorySlug[l.category]}` },
             { name: l.title },
           ]}
         />
@@ -236,8 +269,9 @@ async function Detail({ l }: { l: PublicListingDetail }) {
               Poloha
             </h2>
             <p className="text-muted">
-              {location}. Přesnou adresu sdělí makléř před prohlídkou. Mapa s přibližnou polohou bude doplněna.
+              {location}. Mapa ukazuje jen přibližnou oblast; přesnou adresu sdělí makléř před prohlídkou.
             </p>
+            {l.pin ? <ApproxMap pin={l.pin} label={location} className="mt-5 h-72 overflow-hidden rounded-2xl ring-1 ring-line sm:h-96" /> : null}
           </Reveal>
 
           {l.offerType === "sale" && l.priceCzk ? <MortgageCalculator price={l.priceCzk} /> : null}
@@ -257,19 +291,21 @@ async function Detail({ l }: { l: PublicListingDetail }) {
                 </div>
               </div>
             ) : null}
-            <div className="mt-5 grid gap-2">
+            <div className="mt-5 flex flex-wrap gap-2">
               {l.broker?.phone ? (
-                <a href={`tel:${l.broker.phone.replace(/\s/g, "")}`} className={buttonClass("primary")}>
-                  Zavolat {l.broker.phone}
+                <a href={`tel:${l.broker.phone.replace(/\s/g, "")}`} className={buttonClass("secondary", "flex-1 px-4")}>
+                  {l.broker.phone}
                 </a>
               ) : null}
               {l.broker ? (
-                <a href={`mailto:${l.broker.email}?subject=${encodeURIComponent(`Dotaz: ${l.title} (${l.refCode})`)}`} className={buttonClass("secondary")}>
-                  Napsat e-mail
-                </a>
+                <Link href={`/makleri/${l.broker.slug}`} className={buttonClass("secondary", "px-4")}>
+                  Profil
+                </Link>
               ) : null}
             </div>
-            <p className="mt-4 text-xs text-muted">Formulář dotazu a výběr termínu prohlídky přibudou v další etapě.</p>
+            <div className="mt-6 border-t border-line pt-6">
+              <InterestTabs viewing={<BookingForm slug={l.slug} />} question={<InquiryForm slug={l.slug} title={l.title} />} />
+            </div>
             </div>
           </div>
         </aside>

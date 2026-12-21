@@ -27,6 +27,7 @@ export type PublicListingSummary = {
 };
 
 export type PublicBroker = {
+  slug: string;
   name: string;
   position: string | null;
   phone: string | null;
@@ -54,6 +55,8 @@ export type PublicListingDetail = PublicListingSummary & {
   floorplans: PublicPhoto[];
   priceHistory: { date: string; priceCzk: number }[];
   broker: PublicBroker | null;
+  /** Přibližná poloha [délka, šířka] zaokrouhlená na 3 desetinná místa (cca 100 m). */
+  pin: [number, number] | null;
 };
 
 export type GoneListing = {

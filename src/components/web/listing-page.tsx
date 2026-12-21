@@ -152,7 +152,7 @@ async function ListingResults({ offerType, category, city, searchParams }: Props
       {/* Kombinace filtrů nad rámec typ + město se neindexují; canonical zůstává na vstupní stránce. */}
       {hasParams ? <meta name="robots" content="noindex, follow" /> : null}
       <div className="mt-6 grid gap-6 lg:grid-cols-[17rem_minmax(0,1fr)]">
-        <FilterPanel cities={cities} showDispositions={!category || category === "flat"} showPets={offerType === "rent"} resultCount={result.total} />
+        <FilterPanel cities={city ? [] : cities} showDispositions={!category || category === "flat"} showPets={offerType === "rent"} resultCount={result.total} />
         <div className="min-w-0">
           <div className="card flex flex-wrap items-center justify-between gap-4 px-5 py-3 sm:px-6">
             <p aria-live="polite" className="text-sm">

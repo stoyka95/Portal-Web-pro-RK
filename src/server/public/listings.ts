@@ -3,6 +3,7 @@ import { cacheLife, cacheTag } from "next/cache";
 import { and, asc, desc, eq, gte, inArray, isNotNull, lte, ne, sql, type SQL } from "drizzle-orm";
 import { FEATURES, type ListingFilters } from "@/lib/filters";
 import { formatPrice } from "@/lib/format";
+import { slugify } from "@/lib/slug";
 import { getDb } from "@/server/db/client";
 import { appUsers, properties, propertyMedia, propertyPriceHistory } from "@/server/db/generated/schema";
 import { isCategory, isOfferType, type Category, type OfferType } from "@/lib/labels";
@@ -351,6 +352,8 @@ export async function getPublicListing(slug: string): Promise<PublicListingDetai
       brokerPhone: appUsers.phone,
       brokerEmail: appUsers.email,
       brokerAvatar: appUsers.avatarPath,
+      publicLat: properties.publicLat,
+      publicLng: properties.publicLng,
     })
     .from(properties)
     .leftJoin(appUsers, eq(appUsers.id, properties.brokerId))
@@ -396,6 +399,7 @@ export async function getPublicListing(slug: string): Promise<PublicListingDetai
     priceHistory: history.map((h) => ({ date: h.date, priceCzk: h.priceCzk })),
     broker: row.brokerEmail
       ? {
+          slug: slugify(`${row.brokerFirst ?? ""} ${row.brokerLast ?? ""}`),
           name: `${row.brokerFirst ?? ""} ${row.brokerLast ?? ""}`.trim(),
           position: row.brokerPosition,
           phone: row.brokerPhone,
@@ -403,6 +407,7 @@ export async function getPublicListing(slug: string): Promise<PublicListingDetai
           avatar: row.brokerAvatar,
         }
       : null,
+    pin: row.publicLat != null && row.publicLng != null ? [round3(row.publicLng), round3(row.publicLat)] : null,
   };
 }
 
@@ -463,4 +468,45 @@ export async function publicCities(): Promise<string[]> {
     .where(publicWhere())
     .orderBy(asc(properties.city));
   return rows.map((r) => r.city);
+}
+
+/** Karty pro oblíbené a porovnání (pořadí podle zadaných slugů). */
+export async function listingsBySlugs(slugs: string[]): Promise<PublicListingSummary[]> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(LISTINGS_TAG);
+  if (!slugs.length) return [];
+  const db = await getDb();
+  const rows = await db.select(summaryColumns).from(properties).where(publicWhere(inArray(properties.slug, slugs)));
+  const items = await hydrate(rows);
+  return slugs.map((s) => items.find((i) => i.slug === s)).filter((i): i is PublicListingSummary => Boolean(i));
+}
+
+/** Zveřejněné nabídky jednoho makléře. */
+export async function listingsByBroker(brokerId: string, limit = 12): Promise<PublicListingSummary[]> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(LISTINGS_TAG);
+  const db = await getDb();
+  const rows = await db
+    .select(summaryColumns)
+    .from(properties)
+    .where(publicWhere(eq(properties.brokerId, brokerId)))
+    .orderBy(desc(properties.publishedAt))
+    .limit(limit);
+  return hydrate(rows);
+}
+
+/** Kombinace typ nabídky × kategorie × město, které mají aspoň jednu nabídku (vstupní stránky). */
+export async function cityCombos(): Promise<{ offerType: OfferType; category: Category; city: string; count: number }[]> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(LISTINGS_TAG);
+  const db = await getDb();
+  const rows = await db
+    .select({ offerType: properties.offerType, category: properties.category, city: properties.city, count: sql<number>`count(*)::int` })
+    .from(properties)
+    .where(publicWhere())
+    .groupBy(properties.offerType, properties.category, properties.city);
+  return rows.flatMap((r) => (isOfferType(r.offerType) && isCategory(r.category) ? [{ offerType: r.offerType, category: r.category, city: r.city, count: r.count }] : []));
 }

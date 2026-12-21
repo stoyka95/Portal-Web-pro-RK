@@ -4,6 +4,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import { useEffect, useRef } from "react";
 import type { GeoJSONSource, Map as MapLibreMap } from "maplibre-gl";
 import { mapStyle } from "@/lib/map-style";
+import { loadMaplibre } from "@/lib/maplibre";
 import type { MapPin } from "@/server/public/types";
 
 const PRIMARY = "#1F4D3A";
@@ -19,7 +20,7 @@ export function ListingMap({ pins, className = "" }: { pins: MapPin[]; className
   useEffect(() => {
     let cancelled = false;
     (async () => {
-      const maplibre = await import("maplibre-gl");
+      const maplibre = await loadMaplibre();
       if (cancelled || !el.current) return;
       const m = new maplibre.Map({
         container: el.current,
