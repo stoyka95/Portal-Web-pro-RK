@@ -54,7 +54,7 @@ export default async function Page() {
             <ol className="grid gap-4 sm:grid-cols-2">
               {STEPS.map((s, i) => (
                 <Reveal as="li" key={s.t} index={i} className="rounded-3xl bg-surface-muted p-5 ring-1 ring-line">
-                  <p className="font-serif text-3xl text-accent/80" aria-hidden="true">
+                  <p className="font-serif text-3xl text-accent-strong" aria-hidden="true">
                     0{i + 1}
                   </p>
                   <h3 className="mt-2 text-lg">{s.t}</h3>

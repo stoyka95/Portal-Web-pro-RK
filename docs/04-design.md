@@ -9,19 +9,20 @@ Všechny barvy, písma, zaoblení, stíny a časování patří do `src/design/t
 
 | Token | Hodnota | Použití |
 |---|---|---|
-| pozadí | `#F4EFE7` | plocha stránky mezi kartami |
+| pozadí | `#FAFAF9` | plocha stránky mezi kartami (moderní neutrální) |
 | plocha | `#FFFFFF` | karty |
-| plocha tlumená | `#FAF7F2` | vnořené prvky v kartě (pole, chipy) |
-| text | `#1D211F` | |
-| text tlumený | `#5F665F` | |
-| primární (zelená) | `#1F4D3A` | tlačítka, aktivní stav, tmavé karty |
-| primární tmavá | `#13261D` | tmavé bento karty, patička |
-| akcent (cihlová) | `#A4532F` | nadtitulky, čísla, zvýraznění |
-| šalvěj | `#DCE5DC` | tónovaná karta |
-| písek | `#E8DFD0` | tónovaná karta, skeletony |
-| linka | `#E7E1D6` | jemné okraje karet |
+| plocha tlumená | `#F4F4F2` | vnořené prvky v kartě (pole, přepínače) |
+| text | `#111413` | |
+| text tlumený | `#63686A` | |
+| primární (zelená) | `#0F5132` | tlačítka, aktivní stav, tmavé karty |
+| primární tmavá | `#0A2419` | tmavé bento karty, patička |
+| primární jemná | `#EEF6F1` | výběr (chipy filtru, aktivní menu, vybraný termín) |
+| akcent (oranžová) | `#E2623B` | dekorace, špendlíky, tečky nadtitulků |
+| akcent sytý | `#C44A26` | text a plná tlačítka v akcentu (kontrast AA s bílou) |
+| písek | `#F1F1EE` | tónovaná karta, skeletony |
+| linka | `#EAEAE7` | jemné okraje karet |
 
-- Zaoblení: karta 28 px (`rounded-card`), vnořený prvek 16 px (`rounded-lg`), pole 12 px, tlačítka a chipy jako pilulka (`rounded-full`).
+- Zaoblení: karta 24 px (`rounded-card`), vnořený prvek 16 px (`rounded-lg`), pole 12 px, tlačítka a chipy jako pilulka (`rounded-full`).
 - Stín karty: dvouvrstvý a měkký; při najetí karta vystoupí o 4 px a stín zesílí.
 - Mezery: mezi kartami 16 px (mobil) / 24 px (desktop), uvnitř karty 24–40 px.
 
@@ -45,12 +46,12 @@ Všechny barvy, písma, zaoblení, stíny a časování patří do `src/design/t
 | Prvek | Chování |
 |---|---|
 | Odhalení při scrollu | karty vyjedou 24 px zespodu a zprůhlední se postupně (stagger 60 ms) |
-| Aurora | pomalu se pohybující barevný přechod v hero kartě |
+| Aurora | statický rozmazaný barevný přechod v hero kartě (bez animace kvůli výkonu) |
 | Počítadlo | čísla v bento kartách naběhnou od nuly, když se karta objeví |
 | Marquee | nekonečný pás referencí a lokalit, pozastaví se při najetí |
 | 3D náklon | karty nabídek a týmu se mírně naklánějí za myší (max 6°) |
 | Zoom fotky | při najetí na kartu nabídky fotka zvětší na 105 % |
-| Shimmer | lesk přejíždějící po hlavním tlačítku |
+| CTA šipka | hlavní tlačítko má vpravo šipku v kroužku; při najetí tlačítko ztmavne a šipka se posune o 3 px. Žádný lesk. |
 
 - Vše jen přes `transform` a `opacity`.
 - Při `prefers-reduced-motion` je všechno vypnuté: obsah je hned vidět, čísla jsou konečná a marquee stojí jako zalamovaný seznam.
@@ -63,3 +64,11 @@ Všechny barvy, písma, zaoblení, stíny a časování patří do `src/design/t
 - Stavy loading, prázdno a chyba u každé obrazovky, také jako karty.
 - Kontrast alespoň WCAG AA, i textu na fotce a na auroře.
 - Knihovny animací nepřidávat bez souhlasu; „AI vzhled“ hlídat: maximálně jeden dekorativní efekt na sekci.
+
+## Výpis nabídek a mapa
+
+- Filtry jsou v modálním okně (nativní `<dialog>`): na mobilu vyjede zdola, na desktopu je uprostřed. Změna se hned projeví v URL a počet v tlačítku „Zobrazit N nabídek“ se přepočítá.
+- Aktivní filtry jsou nad výsledky jako odebíratelné chipy.
+- Režim mapa: mapa přes celou šířku, cenové štítky se shlukováním, po kliknutí plovoucí karta nabídky, seznam ve vysouvacím panelu.
+- Formulářové prvky mají jednotnou třídu `rk-input` (pole, select) a `rk-switch` (přepínač).
+

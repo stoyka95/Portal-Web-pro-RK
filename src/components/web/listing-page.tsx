@@ -7,7 +7,6 @@ import { listPublicListings, listingPins, publicCities } from "@/server/public/l
 import { Breadcrumbs, type Crumb } from "./breadcrumbs";
 import { buttonClass } from "./button";
 import { Card, Container } from "./container";
-import { Reveal } from "@/components/motion/reveal";
 import { FilterPanel } from "./filter-panel";
 import { ListingControls } from "./listing-controls";
 import { ListingMap } from "./listing-map";
@@ -56,6 +55,7 @@ export function ListingPage({ offerType, category, city, searchParams }: Props) 
   const categories: Category[] = ["flat", "house", "land", "commercial"];
 
   return (
+    <>
     <Container className="pt-6">
       <Card className="relative overflow-hidden p-6 sm:p-10">
       <div className="aurora opacity-[0.12]" aria-hidden="true" />
@@ -83,10 +83,11 @@ export function ListingPage({ offerType, category, city, searchParams }: Props) 
       </nav>
       </div>
       </Card>
-      <Suspense fallback={<div className="mt-6"><CardGridSkeleton /></div>}>
+    </Container>
+      <Suspense fallback={<Container className="mt-6"><CardGridSkeleton /></Container>}>
         <ListingResults offerType={offerType} category={category} city={city} searchParams={searchParams} />
       </Suspense>
-    </Container>
+    </>
   );
 }
 
@@ -114,87 +115,103 @@ async function ListingResults({ offerType, category, city, searchParams }: Props
     return qs ? `?${qs}` : "?";
   };
 
+  const empty = (
+    <div className="mt-6">
+      <EmptyState title="Takovou nabídku teď nemáme">
+        <p>Zkuste uvolnit některý filtr, nebo si nastavte hlídacího psa a dáme vám vědět, jakmile se objeví.</p>
+        <div className="mt-6 flex flex-wrap justify-center gap-3">
+          <Link href={basePath(offerType) + (category ? `/${categorySlug[category]}` : "")} className={buttonClass("secondary")}>
+            Zrušit filtry
+          </Link>
+          <a href="#hlidaci-pes" className={buttonClass("primary")}>
+            Nastavit hlídacího psa
+          </a>
+        </div>
+      </EmptyState>
+    </div>
+  );
+
   const list =
     result.items.length === 0 ? (
-      <div className="mt-6">
-        <EmptyState title="Takovou nabídku teď nemáme">
-          <p>Zkuste uvolnit některý filtr, nebo si nastavte hlídacího psa a dáme vám vědět, jakmile se objeví.</p>
-          <div className="mt-6 flex flex-wrap justify-center gap-3">
-            <Link href={basePath(offerType) + (category ? `/${categorySlug[category]}` : "")} className={buttonClass("secondary")}>
-              Zrušit filtry
-            </Link>
-            <a href="#hlidaci-pes" className={buttonClass("primary")}>
-              Nastavit hlídacího psa
-            </a>
-          </div>
-        </EmptyState>
-      </div>
+      empty
     ) : (
-      <ul
-        className={
-          view === "seznam"
-            ? "mt-6 grid gap-4 sm:gap-6"
-            : view === "mapa"
-              ? "mt-6 grid gap-4 sm:grid-cols-2 sm:gap-6 xl:grid-cols-1"
-              : "mt-6 grid gap-4 sm:grid-cols-2 sm:gap-6 xl:grid-cols-3"
-        }
-      >
+      <ul className={view === "seznam" ? "mt-6 grid gap-4 sm:gap-6" : "mt-6 grid gap-4 sm:grid-cols-2 sm:gap-6 xl:grid-cols-3"}>
         {result.items.map((l, i) => (
-          <Reveal as="li" key={l.slug} index={i % 6}>
+          <li key={l.slug}>
             <PropertyCard listing={l} priority={i < 3} layout={view === "seznam" ? "row" : "grid"} />
-          </Reveal>
+          </li>
         ))}
       </ul>
     );
+
+  const pagination =
+    result.pages > 1 ? (
+      <nav aria-label="Stránkování" className="mt-12 flex flex-wrap items-center justify-center gap-2 text-sm">
+        {result.page > 1 ? (
+          <Link href={href(result.page - 1)} rel="prev" className="rounded-full border border-line bg-surface px-4 py-2 hover:border-ink/40">
+            ← Předchozí
+          </Link>
+        ) : null}
+        {Array.from({ length: result.pages }, (_, i) => i + 1).map((p) => (
+          <Link
+            key={p}
+            href={href(p)}
+            aria-current={p === result.page ? "page" : undefined}
+            className={`min-w-10 rounded-full border px-3 py-2 text-center ${p === result.page ? "border-ink bg-ink text-surface" : "border-line bg-surface hover:border-ink/40"}`}
+          >
+            {p}
+          </Link>
+        ))}
+        {result.page < result.pages ? (
+          <Link href={href(result.page + 1)} rel="next" className="rounded-full border border-line bg-surface px-4 py-2 hover:border-ink/40">
+            Další →
+          </Link>
+        ) : null}
+      </nav>
+    ) : null;
 
   return (
     <>
       {/* Kombinace filtrů nad rámec typ + město se neindexují; canonical zůstává na vstupní stránce. */}
       {hasParams ? <meta name="robots" content="noindex, follow" /> : null}
-      <div className="mt-6 grid gap-6 lg:grid-cols-[17rem_minmax(0,1fr)]">
-        <FilterPanel cities={city ? [] : cities} showDispositions={!category || category === "flat"} showPets={offerType === "rent"} resultCount={result.total} />
-        <div className="min-w-0">
-          <div className="card flex flex-wrap items-center justify-between gap-4 px-5 py-3 sm:px-6">
-            <p aria-live="polite" className="text-sm">
-              <strong>{result.total}</strong> {plural(result.total, "nabídka", "nabídky", "nabídek")}
+      <Container className="z-30 mt-4 sm:sticky sm:top-[5.25rem]">
+        <div className="card flex flex-wrap items-center justify-between gap-x-3 gap-y-2 px-3 py-2.5 sm:px-4">
+          <FilterPanel cities={city ? [] : cities} showDispositions={!category || category === "flat"} showPets={offerType === "rent"} resultCount={result.total} />
+          <div className="flex flex-wrap items-center gap-3">
+            <p aria-live="polite" className="hidden text-sm text-muted md:block">
+              <strong className="text-ink">{result.total}</strong> {plural(result.total, "nabídka", "nabídky", "nabídek")}
             </p>
             <ListingControls />
           </div>
-          {view === "mapa" ? (
-            <div className="grid gap-6 xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-              <ListingMap pins={pins} className="mt-6 h-[60vh] overflow-hidden rounded-card border border-line shadow-card xl:sticky xl:top-24 xl:order-2 xl:h-[calc(100vh-7.5rem)]" />
-              <div className="xl:order-1">{list}</div>
-            </div>
-          ) : (
-            list
-          )}
-          {result.pages > 1 ? (
-            <nav aria-label="Stránkování" className="mt-12 flex flex-wrap items-center justify-center gap-2 text-sm">
-              {result.page > 1 ? (
-                <Link href={href(result.page - 1)} rel="prev" className="rounded-full border border-line bg-surface px-4 py-2 shadow-card hover:border-primary">
-                  ← Předchozí
-                </Link>
-              ) : null}
-              {Array.from({ length: result.pages }, (_, i) => i + 1).map((p) => (
-                <Link
-                  key={p}
-                  href={href(p)}
-                  aria-current={p === result.page ? "page" : undefined}
-                  className={`min-w-10 rounded-full border px-3 py-2 text-center ${p === result.page ? "border-primary bg-primary text-on-primary" : "border-line bg-surface hover:border-primary"}`}
-                >
-                  {p}
-                </Link>
-              ))}
-              {result.page < result.pages ? (
-                <Link href={href(result.page + 1)} rel="next" className="rounded-full border border-line bg-surface px-4 py-2 shadow-card hover:border-primary">
-                  Další →
-                </Link>
-              ) : null}
-            </nav>
-          ) : null}
-          <WatchdogInline offerType={offerType} category={category} filters={filters} />
         </div>
-      </div>
+      </Container>
+      {view === "mapa" ? (
+        <div className="mt-4">
+          <ListingMap pins={pins} total={result.total}>
+            {result.items.length === 0 ? (
+              <p className="p-4 text-sm text-muted">Filtru neodpovídá žádná nabídka.</p>
+            ) : (
+              <ul className="grid gap-3">
+                {result.items.map((l) => (
+                  <li key={l.slug}>
+                    <PropertyCard listing={l} layout="compact" />
+                  </li>
+                ))}
+              </ul>
+            )}
+            {pagination}
+          </ListingMap>
+          <Container>
+            <WatchdogInline offerType={offerType} category={category} filters={filters} />
+          </Container>
+        </div>
+      ) : (
+        <Container>
+          {list}
+          {pagination}
+          <WatchdogInline offerType={offerType} category={category} filters={filters} />
+        </Container>
+      )}
     </>
   );
 }

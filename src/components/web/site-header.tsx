@@ -1,5 +1,7 @@
 import Link from "next/link";
+import { Arrow, buttonClass } from "./button";
 import { Container } from "./container";
+import { NavLink } from "./nav-link";
 
 export const NAV = [
   { href: "/prodej", label: "Prodej" },
@@ -13,11 +15,11 @@ export const NAV = [
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <Link href="/" className={`flex items-center gap-2 font-serif text-lg sm:text-xl ${light ? "text-on-primary" : "text-primary"}`}>
-      <span aria-hidden="true" className="grid size-9 shrink-0 place-items-center whitespace-nowrap rounded-full bg-primary font-serif text-sm text-on-primary">
+      <span aria-hidden="true" className="flex size-9 shrink-0 items-center justify-center whitespace-nowrap rounded-full bg-primary font-serif text-[13px] tracking-tight text-on-primary">
         D<span className="text-[#e3a07f]">·</span>K
       </span>
       <span>
-        Dvorek <span className="text-accent">&amp;</span> Klíč
+        Dvorek <span className="text-accent-strong">&amp;</span> Klíč
       </span>
       <span className="sr-only">– úvodní stránka</span>
     </Link>
@@ -34,22 +36,25 @@ export function SiteHeader() {
             <ul className="flex items-center gap-1 text-sm font-medium">
               {NAV.map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href} className="rounded-full px-4 py-2 transition-colors hover:bg-bg hover:text-primary">
+                  <NavLink href={item.href} className="rounded-full px-4 py-2 transition-colors hover:bg-surface-muted hover:text-ink" activeClassName="bg-primary-soft text-primary">
                     {item.label}
-                  </Link>
+                  </NavLink>
                 </li>
               ))}
             </ul>
           </nav>
           <div className="flex items-center gap-2">
-            <Link href="/oblibene" className="hidden rounded-full px-3 py-2 text-sm font-medium hover:bg-bg sm:inline-flex" aria-label="Oblíbené nabídky">
-              <span aria-hidden="true">♡</span>
+            <Link href="/oblibene" className="hidden size-10 items-center justify-center rounded-full hover:bg-surface-muted sm:inline-flex" aria-label="Oblíbené nabídky">
+              <svg viewBox="0 0 20 20" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+                <path d="M10 16.5s-6.5-3.9-6.5-8.6A3.6 3.6 0 0 1 10 5.6a3.6 3.6 0 0 1 6.5 2.3c0 4.7-6.5 8.6-6.5 8.6z" strokeLinejoin="round" />
+              </svg>
             </Link>
             <Link
               href="/prodat-nemovitost"
-              className="shimmer hidden rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-on-primary hover:bg-primary-hover lg:inline-flex"
+              className={buttonClass("primary", "max-lg:hidden", true)}
             >
               Ocenit nemovitost
+              <Arrow />
             </Link>
             <details className="group relative lg:hidden">
               <summary className="flex cursor-pointer list-none items-center gap-2 rounded-full bg-primary px-4 py-2.5 text-sm font-semibold text-on-primary [&::-webkit-details-marker]:hidden">
@@ -59,9 +64,9 @@ export function SiteHeader() {
                 <ul>
                   {NAV.map((item) => (
                     <li key={item.href}>
-                      <Link href={item.href} className="block rounded-2xl px-4 py-3 font-medium hover:bg-bg">
+                      <NavLink href={item.href} className="block rounded-2xl px-4 py-3 font-medium hover:bg-surface-muted" activeClassName="bg-primary-soft text-primary">
                         {item.label}
-                      </Link>
+                      </NavLink>
                     </li>
                   ))}
                   <li>

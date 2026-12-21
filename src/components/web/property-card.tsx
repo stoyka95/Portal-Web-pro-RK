@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { formatArea, formatPrice, pricePerM2 } from "@/lib/format";
 import { categoryLabel, subtypeLabel } from "@/lib/labels";
@@ -26,12 +27,31 @@ export function PropertyCard({
 }: {
   listing: PublicListingSummary;
   priority?: boolean;
-  layout?: "grid" | "row";
+  layout?: "grid" | "row" | "compact";
   /** Náhled v administraci: bez odkazu a bez oblíbených. */
   preview?: boolean;
 }) {
   const perM2 = listing.category !== "land" ? pricePerM2(listing.priceCzk, listing.usableArea) : pricePerM2(listing.priceCzk, listing.plotArea);
   const location = [listing.city, listing.district].filter(Boolean).join(" – ");
+  if (layout === "compact") {
+    const photo = listing.photos[0];
+    return (
+      <article className="group/card relative flex gap-3 rounded-2xl p-2 transition-colors hover:bg-surface-muted">
+        <div className="relative aspect-[4/3] w-28 shrink-0 overflow-hidden rounded-xl bg-sand">
+          {photo ? <Image src={photo.src} alt="" fill sizes="112px" className="object-cover" /> : null}
+        </div>
+        <div className="min-w-0 py-0.5">
+          <p className="font-semibold">{formatPrice(listing.priceCzk, listing.priceNote, listing.offerType)}</p>
+          <h3 className="mt-0.5 line-clamp-2 font-sans text-sm leading-snug tracking-normal">
+            <Link href={`/nemovitost/${listing.slug}`} className="after:absolute after:inset-0 hover:text-primary">
+              {listing.title}
+            </Link>
+          </h3>
+          <p className="mt-1 truncate text-xs text-muted">{[location, ...listingFacts(listing).slice(1)].join(" · ")}</p>
+        </div>
+      </article>
+    );
+  }
   return (
     <article
       className={`card card-hover group/card relative h-full p-2.5 ${layout === "row" ? "grid gap-5 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]" : "flex flex-col"}`}

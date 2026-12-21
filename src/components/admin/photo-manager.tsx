@@ -157,7 +157,7 @@ export function PhotoManager({ propertyId, initial, canEdit }: { propertyId: str
               <div className={`relative aspect-[4/3] bg-sand ${canEdit ? "cursor-grab active:cursor-grabbing" : ""}`}>
                 <Image src={m.path} alt={m.alt ?? ""} fill sizes="(min-width: 1280px) 20vw, (min-width: 640px) 30vw, 50vw" className="object-cover" draggable={false} />
                 <span className="absolute left-2 top-2 rounded-full bg-primary-deep/80 px-2 py-0.5 text-xs font-semibold text-white">{i + 1}</span>
-                {m.isCover ? <span className="absolute right-2 top-2 rounded-full bg-accent px-2 py-0.5 text-xs font-semibold text-on-accent">Titulní</span> : null}
+                {m.isCover ? <span className="absolute right-2 top-2 rounded-full bg-accent-strong px-2 py-0.5 text-xs font-semibold text-on-accent">Titulní</span> : null}
                 {m.kind !== "photo" ? <span className="absolute bottom-2 left-2 rounded-full bg-surface/90 px-2 py-0.5 text-xs">Půdorys</span> : null}
               </div>
               <div className="space-y-2 p-2.5">
@@ -192,7 +192,7 @@ export function PhotoManager({ propertyId, initial, canEdit }: { propertyId: str
                       <button type="button" aria-label={`Posunout fotku ${i + 1} dopředu`} disabled={i === 0 || pending} onClick={() => move(m.id, -1)} className="grid h-7 w-7 place-items-center rounded-full border border-line text-xs hover:border-primary disabled:opacity-40">←</button>
                       <button type="button" aria-label={`Posunout fotku ${i + 1} dozadu`} disabled={i === items.length - 1 || pending} onClick={() => move(m.id, 1)} className="grid h-7 w-7 place-items-center rounded-full border border-line text-xs hover:border-primary disabled:opacity-40">→</button>
                       {!m.isCover && m.kind === "photo" ? (
-                        <button type="button" disabled={pending} onClick={() => run(() => setCoverAction(propertyId, m.id))} className="rounded-full border border-line px-2 text-xs hover:border-accent hover:text-accent">Titulní</button>
+                        <button type="button" disabled={pending} onClick={() => run(() => setCoverAction(propertyId, m.id))} className="rounded-full border border-line px-2 text-xs hover:border-accent hover:text-accent-strong">Titulní</button>
                       ) : null}
                     </span>
                   </div>

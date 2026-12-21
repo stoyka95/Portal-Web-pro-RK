@@ -1,7 +1,8 @@
 import { categoryPlural, type Category } from "@/lib/labels";
+import { Arrow, buttonClass } from "./button";
 
 const CATEGORIES: Category[] = ["flat", "house", "land", "commercial"];
-const field = "w-full rounded-xl border border-line bg-surface-muted px-3 py-3 text-sm";
+const field = "rk-input";
 
 /** Hledání v hlavičce. Funguje bez JavaScriptu: odešle GET na /hledat, ten přesměruje na výpis. */
 export function HeroSearch({ cities }: { cities: string[] }) {
@@ -48,8 +49,9 @@ export function HeroSearch({ cities }: { cities: string[] }) {
           <span className="mb-1 block px-1">Cena do (Kč)</span>
           <input name="cena_do" inputMode="numeric" pattern="[0-9 ]*" placeholder="např. 8 000 000" className={field} />
         </label>
-        <button type="submit" className="shimmer self-end rounded-full bg-primary px-7 py-3 text-sm font-semibold text-on-primary hover:bg-primary-hover">
+        <button type="submit" className={buttonClass("primary", "self-end", true)}>
           Hledat
+          <Arrow />
         </button>
       </div>
     </form>

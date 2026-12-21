@@ -143,7 +143,7 @@ async function Detail({ l }: { l: PublicListingDetail }) {
         </div>
       </Container>
 
-      <Container className="mt-4 grid gap-4 sm:mt-6 sm:gap-6 lg:grid-cols-[minmax(0,1fr)_23rem]">
+      <Container className="mt-4 grid grid-cols-1 gap-4 sm:mt-6 sm:gap-6 lg:grid-cols-[minmax(0,1fr)_23rem]">
         <div className="min-w-0 space-y-4 sm:space-y-6">
           <Reveal as="section" aria-labelledby="cena" className="card relative overflow-hidden p-6 sm:p-8">
             <h2 id="cena" className="sr-only">
@@ -277,7 +277,7 @@ async function Detail({ l }: { l: PublicListingDetail }) {
           {l.offerType === "sale" && l.priceCzk ? <MortgageCalculator price={l.priceCzk} /> : null}
         </div>
 
-        <aside id="zajem" className="scroll-mt-24 lg:sticky lg:top-24 lg:self-start" aria-label="Kontakt na makléře">
+        <aside id="zajem" className="min-w-0 scroll-mt-24 lg:self-start" aria-label="Kontakt na makléře">
           <div className="card relative overflow-hidden p-6 sm:p-7">
             <div className="aurora opacity-[0.08]" aria-hidden="true" />
             <div className="relative">
@@ -322,8 +322,20 @@ async function Detail({ l }: { l: PublicListingDetail }) {
         </Container>
       ) : null}
 
-      <div className="fixed inset-x-3 bottom-3 z-20 rounded-full border border-line bg-surface/90 p-1.5 shadow-card-hover backdrop-blur lg:hidden print:hidden">
-        <a href="#zajem" className={buttonClass("primary", "w-full")}>
+      <div className="fixed inset-x-3 bottom-3 z-20 flex items-center gap-2 rounded-full border border-line bg-surface/95 p-1.5 pl-5 shadow-card-hover backdrop-blur lg:hidden print:hidden">
+        <p className="min-w-0 flex-1 truncate text-sm font-semibold">{formatPrice(l.priceCzk, l.priceNote, l.offerType)}</p>
+        {l.broker?.phone ? (
+          <a
+            href={`tel:${l.broker.phone.replace(/\s/g, "")}`}
+            aria-label={`Zavolat makléři ${l.broker.name}`}
+            className="grid size-11 shrink-0 place-items-center rounded-full ring-1 ring-line hover:bg-surface-muted"
+          >
+            <svg viewBox="0 0 20 20" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+              <path d="M4 3h3l1.5 4-2 1.2a9 9 0 0 0 5.3 5.3l1.2-2 4 1.5v3a1.5 1.5 0 0 1-1.6 1.5A14 14 0 0 1 2.5 4.6 1.5 1.5 0 0 1 4 3z" strokeLinejoin="round" />
+            </svg>
+          </a>
+        ) : null}
+        <a href="#zajem" className={buttonClass("primary", "shrink-0")}>
           Mám zájem
         </a>
       </div>

@@ -1,12 +1,12 @@
 "use client";
 
 import Link from "next/link";
+import { Arrow, buttonClass } from "@/components/web/button";
 import { useFormStatus } from "react-dom";
 import { useId, type InputHTMLAttributes, ReactNode, SelectHTMLAttributes, TextareaHTMLAttributes } from "react";
 import type { FormState } from "@/server/forms/schemas";
 
-export const inputClass =
-  "w-full rounded-xl border border-line bg-surface-muted px-3.5 py-3 text-sm transition-colors focus:border-primary focus:bg-surface aria-[invalid=true]:border-danger";
+export const inputClass = "rk-input aria-[invalid=true]:border-danger aria-[invalid=true]:bg-danger/5";
 
 type Base = { label: string; name: string; state: FormState; hint?: string; className?: string };
 
@@ -115,9 +115,10 @@ export function SubmitButton({ children, className = "" }: { children: ReactNode
     <button
       type="submit"
       disabled={pending}
-      className={`shimmer inline-flex items-center justify-center gap-2 rounded-full bg-primary px-7 py-3 text-sm font-semibold text-on-primary transition-colors hover:bg-primary-hover disabled:cursor-wait disabled:opacity-70 ${className}`}
+      className={buttonClass("primary", `disabled:cursor-wait ${className}`, true)}
     >
       {pending ? "Odesílám…" : children}
+      <Arrow />
     </button>
   );
 }

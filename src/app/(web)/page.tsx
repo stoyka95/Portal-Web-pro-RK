@@ -103,7 +103,7 @@ export default async function HomePage() {
               <p className="mt-2 text-sm text-muted">Odhad podložený skutečnými prodeji v okolí. Zdarma, do dvou pracovních dnů.</p>
             </div>
             <ButtonLink href="/prodat-nemovitost" className="self-start">
-              Chci odhad ceny →
+              Chci odhad ceny
             </ButtonLink>
           </Card>
         </Reveal>
@@ -123,8 +123,10 @@ export default async function HomePage() {
                 <span className="font-serif text-2xl">{categoryPlural[t.category]}</span>
                 <span className="mt-1 flex items-center justify-between text-sm opacity-90">
                   {byCategory[t.category] ?? 0} {plural(byCategory[t.category] ?? 0, "nabídka", "nabídky", "nabídek")}
-                  <span aria-hidden="true" className="grid size-8 place-items-center rounded-full bg-surface/20 backdrop-blur transition-transform group-hover:translate-x-1">
-                    →
+                  <span aria-hidden="true" className="grid size-8 place-items-center rounded-full bg-surface/20 backdrop-blur">
+                    <svg viewBox="0 0 20 20" className="size-4 transition-transform duration-200 group-hover:translate-x-[3px]" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M4 10h11M11 5.5 15.5 10 11 14.5" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
                   </span>
                 </span>
               </Link>
@@ -139,7 +141,7 @@ export default async function HomePage() {
             id="vybrane"
             eyebrow="Vybíráme"
             title="Nabídky, které stojí za prohlídku"
-            action={<ButtonLink href="/prodej" variant="secondary">Všechny nabídky →</ButtonLink>}
+            action={<ButtonLink href="/prodej" variant="secondary">Všechny nabídky</ButtonLink>}
           />
           <PropertyGrid items={featured} priorityFirst={false} />
         </Card>
@@ -195,7 +197,7 @@ export default async function HomePage() {
         <ol className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:col-span-7">
           {SELL_STEPS.map((s, i) => (
             <Reveal as="li" key={s.title} index={i} className="card card-hover p-6 sm:p-7">
-              <p className="font-serif text-5xl text-accent/80" aria-hidden="true">
+              <p className="font-serif text-5xl text-accent-strong" aria-hidden="true">
                 0{i + 1}
               </p>
               <h3 className="mt-4 text-xl">{s.title}</h3>
@@ -210,7 +212,7 @@ export default async function HomePage() {
           id="tym"
           eyebrow="Lidé"
           title="Makléři, kteří znají svou čtvrť"
-          action={<ButtonLink href="/makleri" variant="secondary">Celý tým →</ButtonLink>}
+          action={<ButtonLink href="/makleri" variant="secondary">Celý tým</ButtonLink>}
         />
         <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
           {team.slice(0, 6).map((m, i) => (
@@ -254,7 +256,7 @@ export default async function HomePage() {
             id="clanky"
             eyebrow="Rádce"
             title="Než začnete prodávat nebo kupovat"
-            action={<ButtonLink href="/blog" variant="secondary">Všechny články →</ButtonLink>}
+            action={<ButtonLink href="/blog" variant="secondary">Všechny články</ButtonLink>}
           />
           <ul className="grid gap-4 sm:gap-6 md:grid-cols-3">
             {posts.map((p, i) => (

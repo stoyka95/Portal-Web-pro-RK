@@ -18,7 +18,7 @@ export function MortgageCalculator({ price }: { price: number }) {
     const n = years * 12;
     return Math.round((principal * m) / (1 - (1 + m) ** -n));
   })() : null;
-  const input = "w-full rounded-xl border border-line bg-surface px-3 py-2";
+  const input = "rk-input";
 
   return (
     <div className="card p-6 sm:p-8">

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: { locale: "cs_CZ", type: "website", siteName: "Dvorek & Klíč Reality" },
 };
 
-export const viewport: Viewport = { themeColor: "#F4EFE7" };
+export const viewport: Viewport = { themeColor: "#FAFAF9" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (

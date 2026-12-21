@@ -2,8 +2,8 @@ import type { PublicListingSummary } from "@/server/public/types";
 
 const styles = {
   new: "bg-primary text-on-primary",
-  reserved: "bg-accent text-on-accent",
-  discount: "bg-surface text-accent ring-1 ring-accent",
+  reserved: "bg-accent-strong text-on-accent",
+  discount: "bg-surface text-accent-strong ring-1 ring-accent",
 } as const;
 
 /** Štítky nabídky – vždy text, barva jen doplňuje. */

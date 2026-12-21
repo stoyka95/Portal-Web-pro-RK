@@ -53,7 +53,7 @@ export default async function Page({ params }: Props) {
           <div className="p-6 sm:p-10">
             {p.excerpt ? <p className="mb-6 text-lg text-muted">{p.excerpt}</p> : null}
             <Markdown source={p.body} />
-            <ButtonLink href="/blog" variant="secondary" className="mt-10">
+            <ButtonLink href="/blog" variant="secondary" className="mt-10" arrow={false}>
               ← Všechny články
             </ButtonLink>
           </div>

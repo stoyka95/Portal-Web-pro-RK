@@ -20,13 +20,13 @@ export function Markdown({ source }: { source: string }) {
         const lines = t.split("\n");
         if (lines.every((l) => /^[-*] /.test(l)))
           return (
-            <ul key={i} className="list-disc space-y-1 pl-6 marker:text-accent">
+            <ul key={i} className="list-disc space-y-1 pl-6 marker:text-accent-strong">
               {lines.map((l, j) => <li key={j}>{inline(l.slice(2))}</li>)}
             </ul>
           );
         if (lines.every((l) => /^\d+\. /.test(l)))
           return (
-            <ol key={i} className="list-decimal space-y-1 pl-6 marker:text-accent">
+            <ol key={i} className="list-decimal space-y-1 pl-6 marker:text-accent-strong">
               {lines.map((l, j) => <li key={j}>{inline(l.replace(/^\d+\. /, ""))}</li>)}
             </ol>
           );

@@ -38,7 +38,7 @@ export function Eyebrow({ children, light = false }: { children: ReactNode; ligh
   return (
     <p
       className={`mb-3 inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-wider ${
-        light ? "bg-on-primary/10 text-on-primary" : "bg-accent/10 text-accent"
+        light ? "bg-on-primary/10 text-on-primary" : "bg-accent/10 text-accent-strong"
       }`}
     >
       <span aria-hidden="true" className={`size-1.5 rounded-full ${light ? "bg-on-primary" : "bg-accent"}`} />

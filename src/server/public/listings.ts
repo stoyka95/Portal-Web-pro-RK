@@ -227,9 +227,21 @@ export async function listingPins(q: Omit<ListingQuery, "sort" | "page" | "perPa
       title: l.title,
       price: formatPrice(l.priceCzk, l.priceNote, l.offerType),
       photo: l.photos[0]?.src ?? null,
+      short: shortPrice(l.priceCzk, l.offerType),
+      location: [l.city, l.district].filter(Boolean).join(" – "),
+      area: l.usableArea ?? l.plotArea,
+      reserved: l.status === "reserved",
       pin: [round3(r.pLng ?? 0), round3(r.pLat ?? 0)],
     };
   });
+}
+
+function shortPrice(czk: number | null, offerType: string): string {
+  if (!czk) return "Info";
+  const nf = (n: number, d: number) => n.toLocaleString("cs-CZ", { maximumFractionDigits: d });
+  if (czk >= 1_000_000) return `${nf(czk / 1_000_000, 1)} mil.`;
+  if (czk >= 1_000) return `${nf(czk / 1_000, 0)} tis.${offerType === "rent" ? "/měs." : ""}`;
+  return `${nf(czk, 0)} Kč`;
 }
 
 const round3 = (n: number) => Math.round(n * 1000) / 1000;

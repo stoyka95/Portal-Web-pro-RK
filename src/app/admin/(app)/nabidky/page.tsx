@@ -92,7 +92,7 @@ export default async function PropertiesPage({ searchParams }: { searchParams: P
                 <td className="whitespace-nowrap">{formatPrice(r.priceCzk, r.priceNote, r.offerType)}</td>
                 <td className="whitespace-nowrap">{r.brokerFirst ? `${r.brokerFirst} ${r.brokerLast}` : <span className="text-muted">nepřiřazeno</span>}</td>
                 <td className={r.photos < 3 ? "font-semibold text-danger" : ""}>{r.photos}</td>
-                <td>{r.newInquiries ? <span className="font-semibold text-accent">{r.newInquiries}</span> : <span className="text-muted">0</span>}</td>
+                <td>{r.newInquiries ? <span className="font-semibold text-accent-strong">{r.newInquiries}</span> : <span className="text-muted">0</span>}</td>
                 <td className="whitespace-nowrap text-muted">{formatDate(r.updatedAt)}</td>
               </tr>
             ))}

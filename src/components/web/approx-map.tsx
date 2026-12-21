@@ -1,6 +1,5 @@
 "use client";
 
-import "maplibre-gl/dist/maplibre-gl.css";
 import { useEffect, useRef } from "react";
 import { mapStyle } from "@/lib/map-style";
 import { loadMaplibre } from "@/lib/maplibre";
@@ -38,8 +37,8 @@ export function ApproxMap({ pin, label, className = "" }: { pin: [number, number
       m.addControl(new maplibre.NavigationControl({ showCompass: false }), "top-right");
       m.on("load", () => {
         m.addSource("area", { type: "geojson", data: circle(pin) });
-        m.addLayer({ id: "area-fill", type: "fill", source: "area", paint: { "fill-color": "#A4532F", "fill-opacity": 0.18 } });
-        m.addLayer({ id: "area-line", type: "line", source: "area", paint: { "line-color": "#A4532F", "line-width": 2 } });
+        m.addLayer({ id: "area-fill", type: "fill", source: "area", paint: { "fill-color": "#E2623B", "fill-opacity": 0.18 } });
+        m.addLayer({ id: "area-line", type: "line", source: "area", paint: { "line-color": "#E2623B", "line-width": 2 } });
       });
       destroy = () => m.remove();
     })();

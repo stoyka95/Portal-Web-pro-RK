@@ -12,8 +12,10 @@
   --color-primary-deep: var(--rk-primary-deep);
   --color-on-primary: var(--rk-on-primary);
   --color-accent: var(--rk-accent);
+  --color-accent-strong: var(--rk-accent-strong);
   --color-on-accent: var(--rk-on-accent);
   --color-sage: var(--rk-sage);
+  --color-primary-soft: var(--rk-primary-soft);
   --color-sand: var(--rk-sand);
   --color-line: var(--rk-line);
   --color-danger: var(--rk-danger);
@@ -53,6 +55,9 @@
     letter-spacing: -0.02em;
     text-wrap: balance;
   }
+  fieldset {
+    min-width: 0;
+  }
   :focus-visible {
     outline: 2px solid var(--rk-primary);
     outline-offset: 2px;
@@ -86,6 +91,7 @@
       opacity var(--rk-duration) var(--rk-ease),
       transform var(--rk-duration) var(--rk-ease);
     transition-delay: var(--reveal-delay, 0ms);
+    transition-duration: 450ms;
   }
   .js .reveal.is-visible {
     opacity: 1;
@@ -101,7 +107,7 @@
       radial-gradient(30% 40% at 80% 20%, color-mix(in oklab, var(--rk-aurora-2) 70%, transparent), transparent 70%),
       radial-gradient(40% 45% at 60% 80%, color-mix(in oklab, var(--rk-aurora-3) 60%, transparent), transparent 70%);
     filter: blur(40px);
-    animation: rk-aurora 18s ease-in-out infinite alternate;
+    /* Statická: nekonečně animovaný rozmazaný gradient zbytečně vytěžuje GPU a baterii. */
     pointer-events: none;
   }
 
@@ -125,20 +131,141 @@
     animation-play-state: paused;
   }
 
-  /* Shimmer na hlavním tlačítku. */
-  .shimmer {
-    position: relative;
-    overflow: hidden;
-    isolation: isolate;
+  /* Formulářové prvky – jednotný vzhled na webu. */
+  .rk-input {
+    display: block;
+    width: 100%;
+    min-height: 2.75rem;
+    border-radius: 0.875rem;
+    border: 1px solid var(--rk-line);
+    background: var(--rk-surface);
+    padding: 0.625rem 0.875rem;
+    font-size: 0.9375rem;
+    color: var(--rk-text);
+    transition:
+      border-color 150ms,
+      box-shadow 150ms;
   }
-  .shimmer::after {
+  .rk-input:hover {
+    border-color: color-mix(in oklab, var(--rk-text) 25%, var(--rk-line));
+  }
+  .rk-input:focus {
+    outline: none;
+    border-color: var(--rk-primary);
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--rk-primary) 18%, transparent);
+  }
+  select.rk-input {
+    appearance: none;
+    padding-right: 2.5rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2363686a' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 1.1rem;
+  }
+
+  /* Přepínač (checkbox s role="switch"). */
+  .rk-switch {
+    appearance: none;
+    position: relative;
+    flex-shrink: 0;
+    width: 2.75rem;
+    height: 1.5rem;
+    border-radius: 999px;
+    background: var(--rk-line);
+    cursor: pointer;
+    transition: background-color 200ms var(--rk-ease);
+  }
+  .rk-switch::after {
     content: "";
     position: absolute;
-    inset: 0;
+    top: 0.1875rem;
+    left: 0.1875rem;
+    width: 1.125rem;
+    height: 1.125rem;
+    border-radius: 999px;
+    background: #fff;
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.2);
+    transition: transform 200ms var(--rk-ease);
+  }
+  .rk-switch:checked {
+    background: var(--rk-primary);
+  }
+  .rk-switch:checked::after {
+    transform: translateX(1.25rem);
+  }
+
+  /* Modální okno (nativní <dialog>): na mobilu vyjede zdola, na desktopu uprostřed. */
+  .rk-dialog {
+    border: 0;
+  }
+  .rk-dialog[open] {
+    animation: rk-dialog-in 260ms var(--rk-ease);
+  }
+  .rk-dialog::backdrop {
+    background: rgb(17 20 19 / 0.45);
+    backdrop-filter: blur(2px);
+  }
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  /* Značky na mapě nabídek: cenový štítek a shluk. */
+  .rk-map-pin {
+    position: relative;
+    cursor: pointer;
+    border-radius: 999px;
+    background: var(--rk-surface);
+    color: var(--rk-text);
+    padding: 0.3rem 0.6rem;
+    font: 600 0.8125rem/1 var(--font-sans);
+    white-space: nowrap;
+    box-shadow:
+      0 0 0 1px rgb(17 20 19 / 0.12),
+      0 4px 12px -4px rgb(17 20 19 / 0.35);
+    transition:
+      background-color 150ms,
+      color 150ms,
+      transform 150ms var(--rk-ease);
+  }
+  .rk-map-pin::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    width: 10px;
+    height: 10px;
+    background: inherit;
+    transform: translateX(-50%) rotate(45deg);
+    box-shadow: 1px 1px 0 rgb(17 20 19 / 0.12);
     z-index: -1;
-    background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / 0.28) 50%, transparent 70%);
-    transform: translateX(-100%);
-    animation: rk-shimmer 3.2s var(--rk-ease) infinite;
+  }
+  .rk-map-pin:hover,
+  .rk-map-pin:focus-visible {
+    transform: scale(1.06);
+    z-index: 2;
+  }
+  .rk-map-pin.is-active {
+    background: var(--rk-primary);
+    color: #fff;
+    z-index: 3;
+  }
+  .rk-map-cluster {
+    display: grid;
+    place-items: center;
+    width: var(--s, 40px);
+    height: var(--s, 40px);
+    cursor: pointer;
+    border-radius: 999px;
+    background: var(--rk-primary);
+    color: #fff;
+    font: 700 0.875rem/1 var(--font-sans);
+    box-shadow:
+      0 0 0 4px color-mix(in oklab, var(--rk-primary) 25%, transparent),
+      0 4px 12px -4px rgb(17 20 19 / 0.4);
+    transition: transform 150ms var(--rk-ease);
+  }
+  .rk-map-cluster:hover {
+    transform: scale(1.08);
   }
 
   /* 3D náklon řídí klientská komponenta přes --rx / --ry. */
@@ -157,29 +284,15 @@
   }
 }
 
-@keyframes rk-aurora {
-  0% {
-    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
-  }
-  50% {
-    transform: translate3d(6%, -4%, 0) rotate(20deg) scale(1.1);
-  }
-  100% {
-    transform: translate3d(-6%, 5%, 0) rotate(-12deg) scale(1.05);
-  }
-}
 @keyframes rk-marquee {
   to {
     transform: translateX(calc(-100% - var(--gap)));
   }
 }
-@keyframes rk-shimmer {
-  0%,
-  55% {
-    transform: translateX(-100%);
-  }
-  100% {
-    transform: translateX(100%);
+@keyframes rk-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
   }
 }
 

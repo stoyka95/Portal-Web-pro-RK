@@ -14,7 +14,7 @@ export async function GoneListingView({ l }: { l: GoneListing }) {
   const verb = l.status === "rented" ? "pronajata" : l.status === "sold" ? "prodána" : "stažena z nabídky";
   return (
     <Container className="py-14">
-      <p className="text-sm font-semibold uppercase tracking-wider text-accent">Nabídka skončila</p>
+      <p className="text-sm font-semibold uppercase tracking-wider text-accent-strong">Nabídka skončila</p>
       <h1 className="mt-2 text-4xl">{l.title}</h1>
       <p className="mt-3 max-w-prose text-muted">Tato nemovitost už byla {verb}. Podívejte se na podobné nabídky, nebo si nastavte hlídacího psa.</p>
       <div className="mt-6 flex flex-wrap gap-3">

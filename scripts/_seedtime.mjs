@@ -1,0 +1,15 @@
+import { PGlite } from "@electric-sql/pglite";
+import { readFileSync, readdirSync } from "node:fs";
+const files = [...readdirSync("db/migrations").filter(f=>f.endsWith(".sql")).sort().map(f=>"db/migrations/"+f), "seed/seed.sql"];
+let t=performance.now();
+const c = new PGlite();
+await c.waitReady;
+console.log("init", Math.round(performance.now()-t)); t=performance.now();
+for (const f of files) await c.exec(readFileSync(f,"utf8"));
+console.log("exec", Math.round(performance.now()-t)); t=performance.now();
+const dump = await c.dumpDataDir("gzip");
+console.log("dump", Math.round(performance.now()-t), dump.size);
+t=performance.now();
+const c2 = new PGlite({ loadDataDir: dump });
+await c2.waitReady;
+console.log("load", Math.round(performance.now()-t), (await c2.query("select count(*) from properties")).rows);
