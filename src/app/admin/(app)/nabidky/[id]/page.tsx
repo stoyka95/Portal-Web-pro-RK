@@ -237,7 +237,7 @@ export default async function PropertyDetail({ params, searchParams }: { params:
                     slug: p.slug, refCode: p.refCode, offerType: p.offerType as OfferType, category: p.category as Category, subtype: p.subtype,
                     status: status === "reserved" ? "reserved" : "published", title: p.title, city: p.city, district: p.district,
                     priceCzk: p.priceCzk, priceNote: p.priceNote, usableArea: p.usableArea, plotArea: p.plotArea, publishedAt: p.publishedAt,
-                    isNew: false, isDiscounted: false, photos: photos.slice(0, 5).map((m) => ({ src: m.path, alt: m.alt ?? "" })),
+                    isNew: false, isDiscounted: false, previousPriceCzk: null, photos: photos.slice(0, 5).map((m) => ({ src: m.path, alt: m.alt ?? "" })),
                   }}
                 />
               </div>

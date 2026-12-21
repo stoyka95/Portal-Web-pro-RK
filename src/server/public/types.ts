@@ -23,6 +23,8 @@ export type PublicListingSummary = {
   publishedAt: string | null;
   isNew: boolean;
   isDiscounted: boolean;
+  /** Původní vyšší cena, pokud byla nabídka zlevněna. */
+  previousPriceCzk: number | null;
   photos: PublicPhoto[];
 };
 

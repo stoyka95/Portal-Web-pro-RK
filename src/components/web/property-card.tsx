@@ -6,6 +6,7 @@ import type { PublicListingSummary } from "@/server/public/types";
 import { ListingBadges } from "./badges";
 import { CardPhotos } from "./card-photos";
 import { FavoriteButton } from "./favorite-button";
+import { OldPrice } from "./old-price";
 import { Reveal } from "@/components/motion/reveal";
 
 export function listingFacts(
@@ -32,7 +33,8 @@ export function PropertyCard({
 }: {
   listing: PublicListingSummary;
   priority?: boolean;
-  layout?: "grid" | "row" | "compact";
+  /** `list`: mřížka, nebo řádek uvnitř seznamu s `data-view="seznam"` (viz ListingViewList). */
+  layout?: "grid" | "list" | "compact";
   /** Náhled v administraci: bez odkazu a bez oblíbených. */
   preview?: boolean;
 }) {
@@ -57,12 +59,15 @@ export function PropertyCard({
           ) : null}
         </div>
         <div className="min-w-0 py-0.5">
-          <p className="font-semibold">
-            {formatPrice(
-              listing.priceCzk,
-              listing.priceNote,
-              listing.offerType,
-            )}
+          <p className="flex flex-wrap items-baseline gap-x-2">
+            <span className="font-semibold">
+              {formatPrice(
+                listing.priceCzk,
+                listing.priceNote,
+                listing.offerType,
+              )}
+            </span>
+            <OldPrice listing={listing} percent={false} className="text-xs" />
           </p>
           <h3 className="mt-0.5 line-clamp-2 font-sans text-sm leading-snug tracking-normal">
             <Link
@@ -81,7 +86,7 @@ export function PropertyCard({
   }
   return (
     <article
-      className={`card card-hover group/card relative h-full p-2.5 ${layout === "row" ? "grid gap-2 sm:grid-cols-[17rem_minmax(0,1fr)] sm:gap-5 lg:grid-cols-[21rem_minmax(0,1fr)]" : "flex flex-col"}`}
+      className={`card card-hover group/card relative h-full p-2.5 flex flex-col ${layout === "list" ? "sm:group-data-[view=seznam]/list:grid sm:group-data-[view=seznam]/list:grid-cols-[17rem_minmax(0,1fr)] sm:group-data-[view=seznam]/list:gap-5 lg:group-data-[view=seznam]/list:grid-cols-[21rem_minmax(0,1fr)]" : ""}`}
     >
       <div className="relative">
         <CardPhotos
@@ -102,8 +107,8 @@ export function PropertyCard({
       </div>
       <div
         className={
-          layout === "row"
-            ? "flex flex-col px-3 pb-3 pt-2 sm:py-4 sm:pl-0 sm:pr-4"
+          layout === "list"
+            ? "flex flex-1 flex-col px-3 pb-3 pt-4 sm:group-data-[view=seznam]/list:py-4 sm:group-data-[view=seznam]/list:pl-0 sm:group-data-[view=seznam]/list:pr-4"
             : "flex flex-1 flex-col px-3 pb-3 pt-4"
         }
       >
@@ -111,7 +116,7 @@ export function PropertyCard({
           {location}
         </p>
         <h3
-          className={`mt-1.5 leading-snug ${layout === "row" ? "text-lg sm:text-xl" : "text-lg"}`}
+          className={`mt-1.5 leading-snug text-lg ${layout === "list" ? "sm:group-data-[view=seznam]/list:text-xl" : ""}`}
         >
           {preview ? (
             listing.title
@@ -137,7 +142,10 @@ export function PropertyCard({
             </li>
           ))}
         </ul>
-        <p className="mt-auto flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 pt-4">
+        <OldPrice listing={listing} className="mt-auto pt-4 text-sm" />
+        <p
+          className={`flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 ${listing.previousPriceCzk ? "pt-0.5" : "mt-auto pt-4"}`}
+        >
           <span className="font-serif text-xl text-primary">
             {formatPrice(
               listing.priceCzk,
@@ -149,8 +157,8 @@ export function PropertyCard({
             <span className="text-xs text-muted">{perM2}</span>
           ) : null}
         </p>
-        {layout === "row" && !preview ? (
-          <p className="mt-3 hidden items-center gap-2 border-t border-line pt-3 text-sm font-medium text-primary sm:flex">
+        {layout === "list" && !preview ? (
+          <p className="mt-3 hidden items-center gap-2 border-t border-line pt-3 text-sm font-medium text-primary sm:group-data-[view=seznam]/list:flex">
             <Link
               href={`/nemovitost/${listing.slug}`}
               tabIndex={-1}

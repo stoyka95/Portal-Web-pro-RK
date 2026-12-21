@@ -4,10 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "npm run maplibre-worker && next dev",
-    "build": "npm run maplibre-worker && next build",
+    "build": "npm run maplibre-worker && npm run db:snapshot && next build",
     "start": "next start",
     "lint": "eslint",
     "db:reset": "tsx scripts/db-reset.ts",
+    "db:snapshot": "tsx scripts/db-snapshot.ts",
     "db:pull": "drizzle-kit pull && rm -rf src/server/db/generated/meta src/server/db/generated/*.sql",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",

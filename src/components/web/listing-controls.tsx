@@ -22,9 +22,16 @@ export function ListingControls() {
     else next.delete(key);
     if (key === "razeni") next.delete("strana");
     const qs = next.toString();
+    const url = qs ? `${pathname}?${qs}` : pathname;
+    // Mřížka ↔ seznam je jen jiné rozložení týchž dat: stačí změnit adresu, server se neptá.
+    const current = params.get("zobrazeni") ?? "";
+    if (key === "zobrazeni" && value !== "mapa" && current !== "mapa") {
+      window.history.replaceState(null, "", url);
+      return;
+    }
     startTransition(() => {
       addTransitionType("filter");
-      router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+      router.replace(url, { scroll: false });
     });
   };
 

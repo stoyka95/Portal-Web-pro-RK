@@ -82,12 +82,12 @@ async function photosFor(ids: string[], limit: number): Promise<Map<string, Publ
   return map;
 }
 
-/** Nabídky, jejichž cena někdy byla vyšší než dnešní. */
-async function discountedIds(ids: string[]): Promise<Set<string>> {
-  if (!ids.length) return new Set();
+/** Původní (nejvyšší dřívější) cena u nabídek, jejichž cena někdy byla vyšší než dnešní. */
+async function previousPrices(ids: string[]): Promise<Map<string, number>> {
+  if (!ids.length) return new Map();
   const db = await getDb();
   const rows = await db
-    .selectDistinct({ id: propertyPriceHistory.propertyId })
+    .select({ id: propertyPriceHistory.propertyId, price: sql<number>`max(${propertyPriceHistory.priceCzk})`.mapWith(Number) })
     .from(propertyPriceHistory)
     .innerJoin(properties, eq(properties.id, propertyPriceHistory.propertyId))
     .where(
@@ -95,11 +95,12 @@ async function discountedIds(ids: string[]): Promise<Set<string>> {
         inArray(propertyPriceHistory.propertyId, ids),
         sql`${propertyPriceHistory.priceCzk} > ${properties.priceCzk}`,
       ),
-    );
-  return new Set(rows.map((r) => r.id));
+    )
+    .groupBy(propertyPriceHistory.propertyId);
+  return new Map(rows.map((r) => [r.id, r.price]));
 }
 
-function toSummary(row: SummaryRow, photos: PublicPhoto[], discounted: boolean, now: number): PublicListingSummary | null {
+function toSummary(row: SummaryRow, photos: PublicPhoto[], previousPrice: number | null, now: number): PublicListingSummary | null {
   if (!isOfferType(row.offerType) || !isCategory(row.category) || !isPublicStatus(row.status)) return null;
   const published = row.publishedAt ? new Date(row.publishedAt).getTime() : 0;
   return {
@@ -118,17 +119,18 @@ function toSummary(row: SummaryRow, photos: PublicPhoto[], discounted: boolean, 
     plotArea: row.plotArea,
     publishedAt: row.publishedAt,
     isNew: published > 0 && now - published < NEW_DAYS * 86_400_000,
-    isDiscounted: discounted,
+    isDiscounted: previousPrice !== null,
+    previousPriceCzk: previousPrice,
     photos,
   };
 }
 
 async function hydrate(rows: SummaryRow[], photoLimit = CARD_PHOTOS): Promise<PublicListingSummary[]> {
   const ids = rows.map((r) => r.id);
-  const [photos, discounted] = await Promise.all([photosFor(ids, photoLimit), discountedIds(ids)]);
+  const [photos, previous] = await Promise.all([photosFor(ids, photoLimit), previousPrices(ids)]);
   const now = Date.now();
   return rows
-    .map((r) => toSummary(r, photos.get(r.id) ?? [], discounted.has(r.id), now))
+    .map((r) => toSummary(r, photos.get(r.id) ?? [], previous.get(r.id) ?? null, now))
     .filter((x): x is PublicListingSummary => x !== null);
 }
 

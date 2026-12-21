@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
   serverExternalPackages: ["@electric-sql/pglite"],
   // SQL soubory čte server při startu databáze v paměti (Vercel).
   outputFileTracingIncludes: {
-    "/**": ["./db/migrations/*.sql", "./seed/seed.sql", "./assets/fonts/*.ttf", "./node_modules/@electric-sql/pglite/dist/*.{wasm,data}"],
+    "/**": ["./db/migrations/*.sql", "./seed/seed.sql", "./.data/snapshot.tar.gz", "./assets/fonts/*.ttf", "./node_modules/@electric-sql/pglite/dist/*.{wasm,data}"],
   },
   // Fotky mají v názvu unikátní id, takže se nemění: optimalizované verze drží cache 31 dní.
   images: { formats: ["image/avif", "image/webp"], minimumCacheTTL: 2678400 },

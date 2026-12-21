@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OldPrice } from "@/components/web/old-price";
 import Image from "next/image";
 import { Reveal } from "@/components/motion/reveal";
 import { notFound } from "next/navigation";
@@ -150,6 +151,7 @@ async function Detail({ l }: { l: PublicListingDetail }) {
             <h2 id="cena" className="sr-only">
               Cena
             </h2>
+            <OldPrice listing={l} className="mb-1 text-base" />
             <p className="font-serif text-4xl text-primary sm:text-5xl">{formatPrice(l.priceCzk, l.priceNote, l.offerType)}</p>
             <p className="mt-1 text-sm text-muted">
               {[perM2, l.priceNote && l.priceCzk != null ? l.priceNote : null].filter(Boolean).join(" · ")}

@@ -1,3 +1,4 @@
+import { ListingViewList, ViewAwareLink } from "./listing-view";
 import Link from "next/link";
 import { Suspense } from "react";
 import { parseFilters, parsePage, parseSort, parseView } from "@/lib/filters";
@@ -108,7 +109,7 @@ async function ListingResults({ offerType, category, city, searchParams }: Props
     const q = new URLSearchParams();
     for (const [k, v] of Object.entries(sp)) {
       const value = Array.isArray(v) ? v[0] : v;
-      if (value && k !== "strana") q.set(k, value);
+      if (value && k !== "strana" && k !== "zobrazeni") q.set(k, value);
     }
     if (p > 1) q.set("strana", String(p));
     const qs = q.toString();
@@ -135,37 +136,37 @@ async function ListingResults({ offerType, category, city, searchParams }: Props
     result.items.length === 0 ? (
       empty
     ) : (
-      <ul className={view === "seznam" ? "mt-6 grid gap-4 sm:gap-6" : "mt-6 grid gap-4 sm:grid-cols-2 sm:gap-6 xl:grid-cols-3"}>
+      <ListingViewList>
         {result.items.map((l, i) => (
           <li key={l.slug}>
-            <PropertyCard listing={l} priority={i < 3} layout={view === "seznam" ? "row" : "grid"} />
+            <PropertyCard listing={l} priority={i < 3} layout="list" />
           </li>
         ))}
-      </ul>
+      </ListingViewList>
     );
 
   const pagination =
     result.pages > 1 ? (
       <nav aria-label="Stránkování" className="mt-12 flex flex-wrap items-center justify-center gap-2 text-sm">
         {result.page > 1 ? (
-          <Link href={href(result.page - 1)} rel="prev" className="rounded-full border border-line bg-surface px-4 py-2 hover:border-ink/40">
+          <ViewAwareLink href={href(result.page - 1)} rel="prev" className="rounded-full border border-line bg-surface px-4 py-2 hover:border-ink/40">
             ← Předchozí
-          </Link>
+          </ViewAwareLink>
         ) : null}
         {Array.from({ length: result.pages }, (_, i) => i + 1).map((p) => (
-          <Link
+          <ViewAwareLink
             key={p}
             href={href(p)}
             aria-current={p === result.page ? "page" : undefined}
             className={`min-w-10 rounded-full border px-3 py-2 text-center ${p === result.page ? "border-ink bg-ink text-surface" : "border-line bg-surface hover:border-ink/40"}`}
           >
             {p}
-          </Link>
+          </ViewAwareLink>
         ))}
         {result.page < result.pages ? (
-          <Link href={href(result.page + 1)} rel="next" className="rounded-full border border-line bg-surface px-4 py-2 hover:border-ink/40">
+          <ViewAwareLink href={href(result.page + 1)} rel="next" className="rounded-full border border-line bg-surface px-4 py-2 hover:border-ink/40">
             Další →
-          </Link>
+          </ViewAwareLink>
         ) : null}
       </nav>
     ) : null;
