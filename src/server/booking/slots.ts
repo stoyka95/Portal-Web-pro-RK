@@ -5,7 +5,7 @@ import { calendarEvents, settings } from "@/server/db/generated/schema";
 import type { AppDb } from "@/server/db/client";
 import { pragueTime, pragueToday } from "@/lib/time";
 
-const bookingSettings = z.object({
+export const bookingSettingsSchema = z.object({
   slotMinutes: z.number().int().min(15).max(240).default(45),
   bufferMinutes: z.number().int().min(0).max(120).default(15),
   fromHour: z.number().int().min(0).max(23).default(9),
@@ -13,11 +13,11 @@ const bookingSettings = z.object({
   days: z.array(z.number().int().min(1).max(7)).default([1, 2, 3, 4, 5]),
   horizonDays: z.number().int().min(1).max(60).default(14),
 });
-export type BookingSettings = z.infer<typeof bookingSettings>;
+export type BookingSettings = z.infer<typeof bookingSettingsSchema>;
 
 export async function getBookingSettings(db: AppDb): Promise<BookingSettings> {
   const [row] = await db.select({ value: settings.value }).from(settings).where(eq(settings.key, "booking"));
-  return bookingSettings.parse(row?.value ?? {});
+  return bookingSettingsSchema.parse(row?.value ?? {});
 }
 
 export type Slot = { start: string; end: string };

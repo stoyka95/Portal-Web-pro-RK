@@ -168,7 +168,8 @@ describe("nabídky", () => {
     const hist = await db.select().from(propertyPriceHistory).where(eq(propertyPriceHistory.propertyId, id));
     expect(hist.map((h) => Number(h.priceCzk))).toEqual(expect.arrayContaining([4_990_000, 4_790_000]));
     const [p] = await db.select().from(properties).where(eq(properties.id, id));
-    expect(p?.publicLat).not.toBe(p?.lat);
+    // Posun má náhodný směr: při čistě východozápadním posunu může šířka po zaokrouhlení zůstat stejná.
+    expect(p?.publicLat !== p?.lat || p?.publicLng !== p?.lng).toBe(true);
     const [plat, plng] = publicPosition(id, 49.2, 16.6);
     const meters = Math.hypot((plat - 49.2) * 111_320, (plng - 16.6) * 111_320 * Math.cos((49.2 * Math.PI) / 180));
     expect(meters).toBeGreaterThan(90);

@@ -10,18 +10,18 @@ function Status({ msg }: { msg: { ok: boolean; text?: string } | null }) {
 }
 
 /** Výběr, který se uloží hned po změně (např. fáze obchodu). */
-export function QuickSelect({ label, value: initial, options, action }: {
+export function QuickSelect({ label, value: initial, options, action, hideLabel = false }: {
   label: string;
   value: string;
   options: [string, string][];
   action: (value: string) => Promise<ActionResult>;
+  /** V tabulce stačí popisek pro čtečky; sloupec má záhlaví. */
+  hideLabel?: boolean;
 }) {
   const [value, setValue] = useState(initial);
   const [msg, setMsg] = useState<{ ok: boolean; text?: string } | null>(null);
   const [pending, start] = useTransition();
-  return (
-    <div>
-      <Field label={label}>
+  const select = (
         <select
           value={value}
           disabled={pending}
@@ -39,18 +39,23 @@ export function QuickSelect({ label, value: initial, options, action }: {
         >
           {options.map(([k, l]) => <option key={k} value={k}>{l}</option>)}
         </select>
-      </Field>
+  );
+  return (
+    <div>
+      {hideLabel ? <label className="block"><span className="sr-only">{label}</span>{select}</label> : <Field label={label}>{select}</Field>}
       <Status msg={msg} />
     </div>
   );
 }
 
 /** Zaškrtávátko s okamžitým uložením (kontrolní seznam, hotové úkoly). */
-export function QuickCheck({ checked: initial, label, action, children }: {
+export function QuickCheck({ checked: initial, label, action, children, strike = true }: {
   checked: boolean;
   label: string;
   action: (checked: boolean) => Promise<ActionResult>;
   children?: ReactNode;
+  /** Přeškrtnout hotovou položku (úkoly, kontrolní seznam); u přepínačů vypnout. */
+  strike?: boolean;
 }) {
   const [checked, setChecked] = useState(initial);
   const [err, setErr] = useState<string | null>(null);
@@ -79,7 +84,7 @@ export function QuickCheck({ checked: initial, label, action, children }: {
         }}
       />
       <span className="min-w-0 flex-1">
-        <span className={`text-sm ${checked ? "text-muted line-through" : "text-ink"}`}>{label}</span>
+        <span className={`text-sm ${checked && strike ? "text-muted line-through" : "text-ink"}`}>{label}</span>
         {children}
         {err ? <span role="status" className="block text-xs text-danger">{err}</span> : null}
       </span>

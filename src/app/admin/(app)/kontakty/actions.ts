@@ -7,6 +7,7 @@ import { getDb } from "@/server/db/client";
 import { requireUser } from "@/server/auth/session";
 import { runAction } from "@/server/admin/run-action";
 import { formToObject, type ActionResult } from "@/server/admin/form-data";
+import { anonymizeContact } from "@/server/admin/gdpr";
 import { activitySchema, addActivity, contactSchema, createContact, mergeContacts, setMarketingConsent, updateContact } from "@/server/admin/contacts";
 
 export async function createContactAction(_prev: ActionResult<{ id: string }> | null, fd: FormData): Promise<ActionResult<{ id: string }>> {
@@ -49,4 +50,13 @@ export async function mergeAction(_prev: ActionResult | null, fd: FormData): Pro
     await mergeContacts(await getDb(), user, keep, drop);
     revalidatePath("/admin/kontakty/duplicity");
   }, "Kontakty sloučeny");
+}
+
+export async function anonymizeAction(id: string): Promise<ActionResult> {
+  const user = await requireUser();
+  return runAction(async () => {
+    await anonymizeContact(await getDb(), user, z.uuid().parse(id));
+    revalidatePath(`/admin/kontakty/${id}`);
+    revalidatePath("/admin/kontakty");
+  }, "Kontakt anonymizován");
 }

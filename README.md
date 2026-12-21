@@ -38,6 +38,20 @@ podpis / odmítnutí“, který posílá podepsaný webhook na `/api/podpisy/moc
 `signature_events` s unikátním klíčem, takže opakované doručení nic nezmění. Podepsané PDF se uloží do
 dokumentů. PDF se generuje přes `pdf-lib` s písmy DM Sans a Libre Baskerville (`assets/fonts`, licence OFL).
 
+Publikace: u nabídky záložka „Publikace“ (stav na každém portálu, chyba srozumitelně, publikovat /
+aktualizovat / stáhnout) a přehled `/admin/publikace` (nabídky × portály, graf zobrazení a poptávek).
+Portály jdou přes rozhraní `PortalProvider` (`src/integrations/portals/`), zatím jen mock – na portály
+se neposílá ulice, číslo domu ani přesná poloha. Report pro majitele je tajný odkaz `/report/<token>`
+(podepsaný HMAC, platnost 1–30 dní, období max. 30 dní, `noindex`), bez jmen a kontaktů zájemců.
+Odkaz nejde zneplatnit jednotlivě – jen změnou `REPORT_SECRET` (zneplatní všechny).
+
+AML (`/admin/aml`): jen admin a makléř u svých kontaktů, číslo dokladu je v seznamu skryté a každé
+zobrazení detailu jde do auditu. Prahy (prodej v €, nájem v € měsíčně, kurz) a doba uchování jsou
+v Nastavení. GDPR u kontaktu: export údajů jako JSON a anonymizace (jen admin); co musí zůstat kvůli
+zákonu (AML do konce lhůty, podepsané smlouvy), zůstane s datem. Audit (`/admin/audit`) a Nastavení
+(`/admin/nastaveni`: kancelář, AML, pracovní doba, uživatelé a role, pobočky, portály, právní kontrola
+šablon) vidí jen administrátor.
+
 ## Příkazy
 
 | Příkaz | Co dělá |

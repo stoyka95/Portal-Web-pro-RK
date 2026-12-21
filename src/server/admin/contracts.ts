@@ -94,11 +94,12 @@ export async function prefill(db: AppDb, dealId: string, now = new Date()): Prom
 }
 
 // ── Seznam a detail ─────────────────────────────────────────────────────────
-export type ContractFilters = { q?: string; status?: string };
+export type ContractFilters = { q?: string; status?: string; propertyId?: string };
 
 export async function listContracts(db: AppDb, user: SessionUser, f: ContractFilters) {
   const where: SQL[] = [contractReadWhere(user)];
   if (f.status && (CONTRACT_STATUSES as readonly string[]).includes(f.status)) where.push(eq(contracts.status, f.status));
+  if (f.propertyId) where.push(eq(contracts.propertyId, f.propertyId));
   if (f.q) where.push(or(ilike(contracts.number, `%${f.q}%`), ilike(properties.refCode, `%${f.q}%`), ilike(properties.title, `%${f.q}%`)) ?? sql`true`);
   return db
     .select({

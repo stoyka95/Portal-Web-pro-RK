@@ -54,3 +54,6 @@ export function localToIso(date: unknown, time: unknown, fallback: [number, numb
 /** Datum v Praze jako RRRR-MM-DD. */
 export const pragueDateKey = (iso: string | Date) =>
   new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(iso));
+
+/** Datum (YYYY-MM-DD v Praze) posunuté o daný počet dní od dneška; záporné = do minulosti. */
+export const pragueDayOffset = (days: number, now = new Date()) => pragueDateKey(new Date(now.getTime() + days * 86_400_000));

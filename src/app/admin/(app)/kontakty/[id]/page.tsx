@@ -8,7 +8,9 @@ import { ForbiddenError, NotFoundError } from "@/server/auth/types";
 import { isStaffAll } from "@/server/auth/permissions";
 import { ACTIVITY_TYPES, activityLabel, contactName, getContact, gdprBasisLabel, ownerOptions } from "@/server/admin/contacts";
 import { inquiryKindLabel } from "@/server/admin/inquiries";
-import { addActivityAction, consentAction, updateContactAction } from "../actions";
+import { addActivityAction, anonymizeAction, consentAction, updateContactAction } from "../actions";
+import { legalHolds } from "@/server/admin/gdpr";
+import { ActionButton } from "@/components/admin/quick-controls";
 import { ActionForm } from "@/components/admin/action-form";
 import { AutosaveForm } from "@/components/admin/autosave-form";
 import { CONTACT_LABELS, ContactFields } from "@/components/admin/contact-fields";
@@ -39,6 +41,7 @@ export default async function ContactDetail({ params }: { params: Promise<{ id: 
   }
   const { contact: c, timeline, owned, demands, inquiries, canWrite, ownerName } = data;
   const anonymized = Boolean(c.anonymizedAt);
+  const holds = user.role === "admin" && !anonymized ? await legalHolds(await getDb(), id) : null;
   return (
     <>
       <p className="mb-2 text-sm"><Link href="/admin/kontakty" className="text-primary hover:underline">← Kontakty</Link></p>
@@ -105,6 +108,20 @@ export default async function ContactDetail({ params }: { params: Promise<{ id: 
                 <input type="hidden" name="on" value={c.marketingConsentAt ? "0" : "1"} />
                 <button type="submit" className={btn("secondary", "px-3 py-1.5 text-xs")}>{c.marketingConsentAt ? "Odvolat souhlas" : "Zaznamenat souhlas (doložený)"}</button>
               </ActionForm>
+            ) : null}
+            {anonymized ? <p className="mt-2 text-sm text-muted">Anonymizováno {formatDateTime(c.anonymizedAt!)}.{c.note ? ` ${c.note}` : ""}</p> : null}
+            <div className="mt-3 flex flex-wrap gap-2 border-t border-line pt-3">
+              {canWrite && !anonymized ? <a href={`/admin/kontakty/${id}/export`} className={btn("secondary", "px-3 py-1.5 text-xs")}>Export údajů (JSON)</a> : null}
+              {user.role !== "assistant" && !anonymized ? <Link href={`/admin/aml?kontakt=${id}`} className={btn("secondary", "px-3 py-1.5 text-xs")}>AML kontrola</Link> : null}
+              {user.role === "admin" && !anonymized ? (
+                <ActionButton action={anonymizeAction.bind(null, id)} variant="danger" className="px-3 py-1.5 text-xs"
+                  confirm={`Anonymizovat kontakt? Smažou se kontaktní údaje, poznámky, požadavky a texty komunikace.${holds?.amlUntil || holds?.signedContracts.length ? " Jméno a záznamy potřebné podle zákona zůstanou do konce lhůty." : ""} Akci nejde vrátit.`}>
+                  Anonymizovat
+                </ActionButton>
+              ) : null}
+            </div>
+            {user.role === "admin" && !anonymized && holds && (holds.amlUntil || holds.signedContracts.length) ? (
+              <p className="mt-2 text-xs text-muted">Zákonné uchování: {holds.amlUntil ? `AML do ${holds.amlUntil}` : ""}{holds.amlUntil && holds.signedContracts.length ? ", " : ""}{holds.signedContracts.length ? `podepsané smlouvy ${holds.signedContracts.join(", ")}` : ""}.</p>
             ) : null}
           </Panel>
 

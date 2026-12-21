@@ -14,4 +14,8 @@ export const NAV_ITEMS: NavItem[] = [
   { href: "/admin/smlouvy", label: "Smlouvy", icon: "M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6" },
   { href: "/admin/dokumenty", label: "Dokumenty", icon: "M3 7h6l2 2h10v10H3z" },
   { href: "/admin/kontakty", label: "Kontakty", icon: "M16 19v-1a4 4 0 00-8 0v1M12 11a3 3 0 100-6 3 3 0 000 6zM20 19v-1a3 3 0 00-2-2.8M17 5.2a3 3 0 010 5.6" },
+  { href: "/admin/publikace", label: "Publikace", icon: "M4 19h16M7 16V9M12 16V5M17 16v-4" },
+  { href: "/admin/aml", label: "AML", icon: "M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3zM9 12l2 2 4-4", roles: ["admin", "broker"] },
+  { href: "/admin/audit", label: "Audit", icon: "M5 4h14v16H5zM8 8h8M8 12h8M8 16h5", roles: ["admin"] },
+  { href: "/admin/nastaveni", label: "Nastavení", icon: "M12 15a3 3 0 100-6 3 3 0 000 6zM19 12l2-1-1-3-2 .2-1.3-1.3.2-2-3-1-1 2h-1.8l-1-2-3 1 .2 2L6 7.2 4 7 3 10l2 1v2l-2 1 1 3 2-.2 1.3 1.3-.2 2 3 1 1-2h1.8l1 2 3-1-.2-2 1.3-1.3 2 .2 1-3-2-1z", roles: ["admin"] },
 ];

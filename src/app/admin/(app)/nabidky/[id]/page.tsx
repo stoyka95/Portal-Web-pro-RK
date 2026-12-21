@@ -18,13 +18,20 @@ import {
 } from "@/server/admin/properties";
 import { calendarEvents } from "@/server/db/generated/schema";
 import { and, desc, eq } from "drizzle-orm";
-import { savePropertySectionAction, changeStatusAction } from "../actions";
+import { savePropertySectionAction, changeStatusAction, ownerReportLinkAction, portalPublishAction } from "../actions";
+import { OWN_WEB, dailyViews, publicationRows, publicationStatusLabel, statsByPortal } from "@/server/admin/portals";
+import { documentKindLabel, listDocuments } from "@/server/admin/documents";
+import { listContracts } from "@/server/admin/contracts";
+import { contractStatusLabel } from "@/server/admin/contract-labels";
+import { ActionButton } from "@/components/admin/quick-controls";
+import { ReportLinkForm } from "@/components/admin/report-link-form";
+import { DailyColumns, PortalBars } from "@/components/admin/charts";
 import { AutosaveForm } from "@/components/admin/autosave-form";
 import { Check, Grid, Select, TextArea, TextInput } from "@/components/admin/editor-fields";
 import { PhotoManager } from "@/components/admin/photo-manager";
 import { StatusControl } from "@/components/admin/status-control";
 import { InquiryStatusPill, PropertyStatusPill } from "@/components/admin/status";
-import { Empty, LinkButton, PageHeader, Panel, Table, Tabs } from "@/components/admin/ui";
+import { Empty, LinkButton, PageHeader, Panel, Pill, Table, Tabs, type Tone } from "@/components/admin/ui";
 import { PropertyCard } from "@/components/web/property-card";
 import { CONDITIONS, CONSTRUCTIONS, ENERGY, FURNISHED, OWNERSHIPS } from "@/lib/filters";
 import {
@@ -38,7 +45,7 @@ import {
   type OfferType,
 } from "@/lib/labels";
 import { formatCzk, formatDate } from "@/lib/format";
-import { formatDateTime } from "@/lib/time";
+import { formatDateTime, pragueDayOffset } from "@/lib/time";
 import { inquiryKindLabel } from "@/server/admin/inquiries";
 import { eventStatusLabel, eventTypeLabel, type EventType } from "@/server/admin/events";
 
@@ -56,8 +63,11 @@ const FIELD_LABELS: Record<string, string> = {
 const TABS = [
   { key: "prehled", label: "Přehled" },
   { key: "fotky", label: "Fotky" },
+  { key: "dokumenty", label: "Dokumenty" },
+  { key: "publikace", label: "Publikace" },
   { key: "poptavky", label: "Poptávky" },
   { key: "prohlidky", label: "Prohlídky" },
+  { key: "smlouvy", label: "Smlouvy" },
   { key: "historie", label: "Historie" },
 ] as const;
 
@@ -261,8 +271,115 @@ export default async function PropertyDetail({ params, searchParams }: { params:
       ) : null}
 
       {tab === "prohlidky" ? <ViewingsTab id={id} /> : null}
+      {tab === "publikace" ? <PublicationsTab id={id} canEdit={canEdit} isPublic={isPublic} /> : null}
+      {tab === "dokumenty" ? <DocumentsTab id={id} /> : null}
+      {tab === "smlouvy" ? <ContractsTab id={id} /> : null}
       {tab === "historie" ? <HistoryTab id={id} /> : null}
     </>
+  );
+}
+
+const pubTone: Record<string, Tone> = { published: "green", error: "red", queued: "amber", withdrawn: "neutral", expired: "amber" };
+
+async function PublicationsTab({ id, canEdit, isPublic }: { id: string; canEdit: boolean; isPublic: boolean }) {
+  const db = await getDb();
+  const to = pragueDayOffset(-1);
+  const from = pragueDayOffset(-30);
+  const [rows, stats, daily] = await Promise.all([publicationRows(db, id), statsByPortal(db, from, to, id), dailyViews(db, from, to, id)]);
+  return (
+    <div className="grid gap-4 xl:grid-cols-[1fr_360px]">
+      <div className="space-y-4">
+        <Panel title="Kde je inzerát">
+          {!isPublic ? <p className="mb-3 rounded-xl bg-[#fdf3dc] px-3 py-2 text-sm text-[#7a5300]">Na portály jde jen zveřejněná nebo rezervovaná nabídka. Stáhnout ji můžete vždy.</p> : null}
+          <Table head={["Portál", "Stav", "Poslední synchronizace", "Platnost", ""]}>
+            {rows.map(({ portal, publication: pub }) => {
+              const own = portal.code === OWN_WEB;
+              const status = own ? (isPublic ? "published" : "none") : pub?.status ?? "none";
+              return (
+                <tr key={portal.id}>
+                  <td>
+                    <span className="font-semibold">{portal.name}</span>
+                    {pub?.externalUrl && status === "published" ? <a href={pub.externalUrl} target="_blank" rel="noreferrer" className="block text-xs text-primary hover:underline">inzerát ↗</a> : null}
+                    {own ? <span className="block text-xs text-muted">řídí se stavem nabídky</span> : null}
+                  </td>
+                  <td>
+                    <Pill tone={pubTone[status] ?? "neutral"}>{publicationStatusLabel[status] ?? status}</Pill>
+                    {pub?.lastError && status === "error" ? <p className="mt-1 max-w-xs text-xs text-danger">{pub.lastError}</p> : null}
+                  </td>
+                  <td className="whitespace-nowrap text-muted">{pub?.lastSyncAt ? formatDateTime(pub.lastSyncAt) : "—"}</td>
+                  <td className="whitespace-nowrap text-muted">{pub?.expiresAt && status === "published" ? formatDate(pub.expiresAt) : "—"}</td>
+                  <td>
+                    {canEdit && !own ? (
+                      <div className="flex flex-wrap justify-end gap-1.5">
+                        {status !== "published" ? <ActionButton action={portalPublishAction.bind(null, id, portal.code, "publish")} variant="primary">{status === "error" ? "Zkusit znovu" : "Publikovat"}</ActionButton> : null}
+                        {status === "published" ? <ActionButton action={portalPublishAction.bind(null, id, portal.code, "update")}>Aktualizovat</ActionButton> : null}
+                        {status === "published" || status === "error" ? <ActionButton action={portalPublishAction.bind(null, id, portal.code, "withdraw")} variant="danger" confirm={`Stáhnout inzerát z portálu ${portal.name}?`}>Stáhnout</ActionButton> : null}
+                      </div>
+                    ) : null}
+                  </td>
+                </tr>
+              );
+            })}
+          </Table>
+          <p className="mt-3 text-xs text-muted">Portály jsou zatím napojené přes ukázkové rozhraní (mock). Ulice, číslo domu ani přesná poloha se na portály neposílají.</p>
+        </Panel>
+        <Panel title={`Výkon za ${formatDate(from)} – ${formatDate(to)}`}>
+          <div className="grid gap-6 lg:grid-cols-2">
+            <PortalBars rows={stats} />
+            <DailyColumns rows={daily} />
+          </div>
+        </Panel>
+      </div>
+      <aside>
+        <Panel title="Report pro majitele">
+          <p className="mb-3 text-sm text-muted">Tajný odkaz s omezenou platností: zobrazení, poptávky, prohlídky se zpětnou vazbou a vaše doporučení. Bez jmen a kontaktů zájemců.</p>
+          {canEdit ? <ReportLinkForm action={ownerReportLinkAction.bind(null, id)} defaultFrom={from} defaultTo={to} /> : <p className="text-sm text-muted">Report vytváří makléř nabídky.</p>}
+        </Panel>
+      </aside>
+    </div>
+  );
+}
+
+async function DocumentsTab({ id }: { id: string }) {
+  const user = await requireUser();
+  const rows = await listDocuments(await getDb(), user, { propertyId: id });
+  return (
+    <Panel title="Dokumenty k nabídce" actions={<Link href="/admin/dokumenty" className="text-sm font-semibold text-primary hover:underline">Nahrát →</Link>}>
+      {rows.length === 0 ? <Empty>K nabídce nejsou dokumenty.</Empty> : (
+        <Table head={["Dokument", "Typ", "Platnost", "Nahráno"]}>
+          {rows.map((d) => (
+            <tr key={d.id}>
+              <td><a href={`/admin/dokumenty/${d.id}`} target="_blank" rel="noreferrer" className="font-semibold text-primary hover:underline">{d.name}</a></td>
+              <td>{documentKindLabel[d.kind] ?? d.kind}</td>
+              <td className="whitespace-nowrap">{d.validUntil ? formatDate(d.validUntil) : "—"}</td>
+              <td className="whitespace-nowrap text-muted">{formatDate(d.createdAt)}</td>
+            </tr>
+          ))}
+        </Table>
+      )}
+    </Panel>
+  );
+}
+
+async function ContractsTab({ id }: { id: string }) {
+  const user = await requireUser();
+  const rows = await listContracts(await getDb(), user, { propertyId: id });
+  return (
+    <Panel title="Smlouvy k nabídce">
+      {rows.length === 0 ? <Empty>K nabídce nejsou smlouvy, které můžete vidět.</Empty> : (
+        <Table head={["Číslo", "Šablona", "Stav", "Platnost", "Podepsáno"]}>
+          {rows.map((c) => (
+            <tr key={c.id}>
+              <td><Link href={`/admin/smlouvy/${c.id}`} className="font-semibold text-primary hover:underline">{c.number}</Link></td>
+              <td>{c.template}</td>
+              <td>{contractStatusLabel[c.status] ?? c.status}</td>
+              <td className="whitespace-nowrap">{c.validUntil ? formatDate(c.validUntil) : "—"}</td>
+              <td className="whitespace-nowrap text-muted">{c.signedAt ? formatDate(c.signedAt) : "—"}</td>
+            </tr>
+          ))}
+        </Table>
+      )}
+    </Panel>
   );
 }
 

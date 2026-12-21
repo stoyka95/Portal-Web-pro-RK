@@ -11,7 +11,7 @@ const eslintConfig = defineConfig([
       "@typescript-eslint/no-unused-vars": ["error", { argsIgnorePattern: "^_" }],
     },
   },
-  globalIgnores([".next/**", "out/**", "build/**", "next-env.d.ts", "src/server/db/generated/**", ".data/**", "storage/**"]),
+  globalIgnores([".next/**", "out/**", "build/**", "next-env.d.ts", "src/server/db/generated/**", ".data/**", "storage/**", "public/maplibre/**"]),
 ]);
 
 export default eslintConfig;

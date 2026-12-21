@@ -96,11 +96,11 @@ export default async function Dashboard() {
           </List>
         </Panel>
 
-        <Panel title="Chyby publikace na portály">
+        <Panel title="Chyby publikace na portály" actions={<Link href="/admin/publikace?chyby=1&moje=0" className="text-sm font-semibold text-primary hover:underline">Publikace →</Link>}>
           <List items={d.pubErrors} empty="Všechny portály bez chyb.">
             {(p) => (
               <li key={p.id} className="py-2">
-                <Link href={`/admin/nabidky/${p.propertyId}`} className="text-primary hover:underline">{p.ref}</Link> <span className="text-muted">· {p.portal}</span>
+                <Link href={`/admin/nabidky/${p.propertyId}?tab=publikace`} className="text-primary hover:underline">{p.ref}</Link> <span className="text-muted">· {p.portal}</span>
                 {p.error ? <span className="block text-xs text-[#8a2c0d]">{p.error}</span> : null}
               </li>
             )}

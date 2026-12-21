@@ -25,10 +25,11 @@ export function documentReadWhere(u: SessionUser): SQL {
        or exists (select 1 from deals d where d.id = c.deal_id and d.broker_id = ${u.id}))))`;
 }
 
-export async function listDocuments(db: AppDb, user: SessionUser, f: { q?: string; kind?: string; expiring?: boolean }) {
+export async function listDocuments(db: AppDb, user: SessionUser, f: { q?: string; kind?: string; expiring?: boolean; propertyId?: string }) {
   const where: SQL[] = [documentReadWhere(user)];
   if (f.kind && (DOCUMENT_KINDS as readonly string[]).includes(f.kind)) where.push(eq(documents.kind, f.kind));
   if (f.expiring) where.push(sql`${documents.validUntil} <= (current_date + 60)`);
+  if (f.propertyId) where.push(eq(documents.propertyId, f.propertyId));
   if (f.q) where.push(or(ilike(documents.name, `%${f.q}%`), ilike(properties.refCode, `%${f.q}%`)) ?? sql`true`);
   return db
     .select({
