@@ -1,12 +1,15 @@
 import "server-only";
 import { cacheLife, cacheTag } from "next/cache";
-import { and, asc, desc, eq, inArray, lte, ne, sql, type SQL } from "drizzle-orm";
+import { and, asc, desc, eq, gte, inArray, isNotNull, lte, ne, sql, type SQL } from "drizzle-orm";
+import { FEATURES, type ListingFilters } from "@/lib/filters";
+import { formatPrice } from "@/lib/format";
 import { getDb } from "@/server/db/client";
 import { appUsers, properties, propertyMedia, propertyPriceHistory } from "@/server/db/generated/schema";
 import { isCategory, isOfferType, type Category, type OfferType } from "@/lib/labels";
 import type {
   GoneListing,
   ListingSort,
+  MapPin,
   PublicListingDetail,
   PublicListingSummary,
   PublicPhoto,
@@ -149,8 +152,7 @@ function orderFor(sort: ListingSort): SQL[] {
 export type ListingQuery = {
   offerType: OfferType;
   category?: Category;
-  city?: string;
-  priceMax?: number;
+  filters?: Partial<ListingFilters>;
   sort?: ListingSort;
   page?: number;
   perPage?: number;
@@ -158,18 +160,36 @@ export type ListingQuery = {
 
 export type ListingPage = { items: PublicListingSummary[]; total: number; page: number; pages: number };
 
+/** Podmínky výpisu z filtrů. Hodnoty jsou už ověřené v parseFilters (allow-list). */
+function listingWhere(q: Pick<ListingQuery, "offerType" | "category" | "filters">): SQL | undefined {
+  const f = q.filters ?? {};
+  const conds: (SQL | undefined)[] = [
+    eq(properties.offerType, q.offerType),
+    q.category ? eq(properties.category, q.category) : undefined,
+    f.city ? sql`lower(${properties.city}) = lower(${f.city})` : undefined,
+    f.priceMin ? gte(properties.priceCzk, f.priceMin) : undefined,
+    f.priceMax ? lte(properties.priceCzk, f.priceMax) : undefined,
+    f.areaMin ? gte(properties.usableArea, f.areaMin) : undefined,
+    f.areaMax ? lte(properties.usableArea, f.areaMax) : undefined,
+    f.dispositions?.length ? inArray(properties.subtype, f.dispositions) : undefined,
+    f.conditions?.length ? inArray(properties.condition, f.conditions) : undefined,
+    f.constructions?.length ? inArray(properties.construction, f.constructions) : undefined,
+    f.ownerships?.length ? inArray(properties.ownership, f.ownerships) : undefined,
+    f.energy?.length ? inArray(properties.energyClass, f.energy) : undefined,
+    f.furnished ? eq(properties.furnished, f.furnished) : undefined,
+    f.pets ? eq(properties.petsAllowed, true) : undefined,
+    ...(f.features ?? []).map((k) => eq(properties[FEATURES[k].column], true)),
+  ];
+  return publicWhere(...conds);
+}
+
 export async function listPublicListings(q: ListingQuery): Promise<ListingPage> {
   "use cache";
   cacheLife("hours");
   cacheTag(LISTINGS_TAG);
   const db = await getDb();
   const perPage = q.perPage ?? 12;
-  const where = publicWhere(
-    eq(properties.offerType, q.offerType),
-    q.category ? eq(properties.category, q.category) : undefined,
-    q.city ? sql`lower(${properties.city}) = lower(${q.city})` : undefined,
-    q.priceMax ? lte(properties.priceCzk, q.priceMax) : undefined,
-  );
+  const where = listingWhere(q);
   const [{ count }] = await db.select({ count: sql<number>`count(*)::int` }).from(properties).where(where);
   const pages = Math.max(1, Math.ceil(count / perPage));
   const page = Math.min(Math.max(1, q.page ?? 1), pages);
@@ -182,6 +202,36 @@ export async function listPublicListings(q: ListingQuery): Promise<ListingPage> 
     .offset((page - 1) * perPage);
   return { items: await hydrate(rows), total: count, page, pages };
 }
+
+/**
+ * Body pro mapu: jen posunutá veřejná poloha (public_lat/public_lng), zaokrouhlená.
+ * Klíč `pin` = [délka, šířka], přesné souřadnice se nikdy nevrací.
+ */
+export async function listingPins(q: Omit<ListingQuery, "sort" | "page" | "perPage">): Promise<MapPin[]> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(LISTINGS_TAG);
+  const db = await getDb();
+  const rows = await db
+    .select({ ...summaryColumns, pLat: properties.publicLat, pLng: properties.publicLng })
+    .from(properties)
+    .where(and(listingWhere(q), isNotNull(properties.publicLat), isNotNull(properties.publicLng)))
+    .limit(500);
+  const items = await hydrate(rows, 1);
+  const bySlug = new Map(rows.map((r) => [r.slug, r]));
+  return items.map((l) => {
+    const r = bySlug.get(l.slug)!;
+    return {
+      slug: l.slug,
+      title: l.title,
+      price: formatPrice(l.priceCzk, l.priceNote, l.offerType),
+      photo: l.photos[0]?.src ?? null,
+      pin: [round3(r.pLng ?? 0), round3(r.pLat ?? 0)],
+    };
+  });
+}
+
+const round3 = (n: number) => Math.round(n * 1000) / 1000;
 
 export async function featuredListings(limit = 6): Promise<PublicListingSummary[]> {
   "use cache";
@@ -223,6 +273,22 @@ export async function countPublicListings(): Promise<Record<OfferType, number>> 
     .groupBy(properties.offerType);
   const out: Record<OfferType, number> = { sale: 0, rent: 0, auction: 0 };
   for (const r of rows) if (isOfferType(r.offerType)) out[r.offerType] = r.count;
+  return out;
+}
+
+/** Počet zveřejněných nabídek podle kategorie (pro dlaždice na úvodu). */
+export async function countByCategory(): Promise<Partial<Record<Category, number>>> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(LISTINGS_TAG);
+  const db = await getDb();
+  const rows = await db
+    .select({ category: properties.category, count: sql<number>`count(*)::int` })
+    .from(properties)
+    .where(publicWhere())
+    .groupBy(properties.category);
+  const out: Partial<Record<Category, number>> = {};
+  for (const r of rows) if (isCategory(r.category)) out[r.category] = r.count;
   return out;
 }
 

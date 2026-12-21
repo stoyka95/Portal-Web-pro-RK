@@ -18,11 +18,11 @@ export function CardPhotos({ photos, title, priority = false }: { photos: Public
   };
 
   if (!photos.length) {
-    return <div className="flex aspect-[4/3] items-center justify-center rounded-md bg-sand text-sm text-muted">Fotky připravujeme</div>;
+    return <div className="flex aspect-[4/3] items-center justify-center rounded-2xl bg-sand text-sm text-muted">Fotky připravujeme</div>;
   }
 
   return (
-    <div className="group/photos relative aspect-[4/3] overflow-hidden rounded-md bg-sand">
+    <div className="group/photos photo-zoom relative aspect-[4/3] overflow-hidden rounded-2xl bg-sand">
       <div
         ref={track}
         className="flex h-full snap-x snap-mandatory overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
@@ -62,7 +62,7 @@ export function CardPhotos({ photos, title, priority = false }: { photos: Public
           >
             <span aria-hidden="true">›</span>
           </button>
-          <p className="absolute bottom-2 right-2 rounded-sm bg-ink/70 px-2 py-0.5 text-xs text-surface" aria-live="polite">
+          <p className="absolute bottom-2 right-2 rounded-full bg-ink/70 px-2 py-0.5 text-xs text-surface" aria-live="polite">
             {index + 1} / {photos.length}
           </p>
         </>

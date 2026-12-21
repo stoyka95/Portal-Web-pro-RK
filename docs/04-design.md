@@ -1,23 +1,65 @@
 # 04 – Design
 
-Výchozí směr: **světlý „editorial“** – hodně bílého místa, velké fotky, patkové nadpisy. Všechny barvy, písma a zaoblení patří do `src/design/tokens.css`, ať jde styl vyměnit na jednom místě. Pokud dostaneš odkaz nebo snímek požadovaného stylu, má přednost před touto stránkou.
+Směr: **měkké bento**. Teplé světlé pozadí a na něm bílé karty s velkým zaoblením a jemným stínem. Každá sekce webu je karta nebo mřížka karet, nic „nevisí“ volně na pozadí. Velké fotky, patkové nadpisy, výrazný, ale vždy vypnutelný pohyb.
+(Změna podle klienta 21. 12. 2026, původně světlý „editorial“. Inspirace: Magic UI, Aceternity UI, BentoGrids, Godly. Komponenty jsou napsané vlastní v Tailwindu, bez dalších knihoven.)
 
-| Token | Hodnota |
-|---|---|
-| pozadí | `#FAF7F2` |
-| plocha | `#FFFFFF` |
-| text | `#1D211F` |
-| text tlumený | `#5F665F` |
-| primární (zelená) | `#1F4D3A` |
-| akcent (cihlová) | `#A4532F` |
-| písek | `#E8DFD0` |
-| linka | `#E3DDD2` |
+Všechny barvy, písma, zaoblení, stíny a časování patří do `src/design/tokens.css`, ať jde styl vyměnit na jednom místě. Pokud dostaneš odkaz nebo snímek požadovaného stylu, má přednost před touto stránkou.
 
-- Nadpisy: patkové písmo s plnou českou diakritikou (např. Fraunces); text: Inter. Přes `next/font`.
+## Tokeny
+
+| Token | Hodnota | Použití |
+|---|---|---|
+| pozadí | `#F4EFE7` | plocha stránky mezi kartami |
+| plocha | `#FFFFFF` | karty |
+| plocha tlumená | `#FAF7F2` | vnořené prvky v kartě (pole, chipy) |
+| text | `#1D211F` | |
+| text tlumený | `#5F665F` | |
+| primární (zelená) | `#1F4D3A` | tlačítka, aktivní stav, tmavé karty |
+| primární tmavá | `#13261D` | tmavé bento karty, patička |
+| akcent (cihlová) | `#A4532F` | nadtitulky, čísla, zvýraznění |
+| šalvěj | `#DCE5DC` | tónovaná karta |
+| písek | `#E8DFD0` | tónovaná karta, skeletony |
+| linka | `#E7E1D6` | jemné okraje karet |
+
+- Zaoblení: karta 28 px (`rounded-card`), vnořený prvek 16 px (`rounded-lg`), pole 12 px, tlačítka a chipy jako pilulka (`rounded-full`).
+- Stín karty: dvouvrstvý a měkký; při najetí karta vystoupí o 4 px a stín zesílí.
+- Mezery: mezi kartami 16 px (mobil) / 24 px (desktop), uvnitř karty 24–40 px.
+
+## Písmo
+
+- Nadpisy: Libre Baskerville; text: DM Sans (obě s plnou českou diakritikou), přes `next/font`.
+- H1 na úvodu až 72 px; čísla v bento kartách serifem a velká.
+- Nadtitulek sekce: malé verzálky v akcentu, nebo pilulka s tečkou.
+
+## Rozvržení
+
+- **Hlavička**: plovoucí karta s blur pozadím, přilepená nahoře, odsazená od okraje.
+- **Úvod**: bento mřížka. Velká hero karta s fotkou, aurora přechodem a vyhledáváním; vedle karty s čísly (počítadlo), hodnocením a výzvou „Chci prodat“. Pod tím karty nabídek, pásy kategorií, kroky prodeje, tým, běžící pás referencí (marquee) a články.
+- **Výpis**: filtry v levé kartě, výsledky jako karty; mapa v kartě.
+- **Detail**: galerie v kartě, parametry, popis, energie, historie ceny, poloha a hypotéka jako samostatné karty; makléř v přilepené kartě vpravo.
+- **Patička**: tmavá karta v primární tmavé barvě.
 - Fotky 4:3 na kartách, na detailu mozaika 1 velká + 4 malé.
-- Pohyb střídmý: přechod fotek, zvýraznění značky na mapě; respektovat `prefers-reduced-motion`.
-- Admin používá stejné tokeny, ale sans písmo, menší rozestupy a tmavý boční panel v primární barvě. Stav vždy barvou i textem.
-- Mobil: filtry ve vysouvacím panelu, na detailu přilepené tlačítko „Mám zájem“.
-- Stavy loading, prázdno a chyba u každé obrazovky. Kontrast alespoň WCAG AA.
 
-Než postavíš celý web, ukaž domovskou stránku, výpis a detail a nech si je schválit.
+## Pohyb (výrazný)
+
+| Prvek | Chování |
+|---|---|
+| Odhalení při scrollu | karty vyjedou 24 px zespodu a zprůhlední se postupně (stagger 60 ms) |
+| Aurora | pomalu se pohybující barevný přechod v hero kartě |
+| Počítadlo | čísla v bento kartách naběhnou od nuly, když se karta objeví |
+| Marquee | nekonečný pás referencí a lokalit, pozastaví se při najetí |
+| 3D náklon | karty nabídek a týmu se mírně naklánějí za myší (max 6°) |
+| Zoom fotky | při najetí na kartu nabídky fotka zvětší na 105 % |
+| Shimmer | lesk přejíždějící po hlavním tlačítku |
+
+- Vše jen přes `transform` a `opacity`.
+- Při `prefers-reduced-motion` je všechno vypnuté: obsah je hned vidět, čísla jsou konečná a marquee stojí jako zalamovaný seznam.
+- Bez JavaScriptu je obsah vidět celý (odhalení se zapíná třídou na `<html>` až po hydrataci).
+
+## Pravidla
+
+- Admin používá stejné tokeny, ale sans písmo, menší rozestupy, menší zaoblení a tmavý boční panel v primární barvě. Bez dekorativních animací. Stav vždy barvou i textem.
+- Mobil: filtry ve vysouvacím panelu, na detailu přilepené tlačítko „Mám zájem“.
+- Stavy loading, prázdno a chyba u každé obrazovky, také jako karty.
+- Kontrast alespoň WCAG AA, i textu na fotce a na auroře.
+- Knihovny animací nepřidávat bez souhlasu; „AI vzhled“ hlídat: maximálně jeden dekorativní efekt na sekci.

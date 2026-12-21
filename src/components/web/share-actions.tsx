@@ -14,7 +14,7 @@ export function ShareActions({ title }: { title: string }) {
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   };
-  const btn = "cursor-pointer rounded-md border border-line bg-surface px-3 py-2 text-sm hover:border-primary";
+  const btn = "cursor-pointer rounded-full border border-line bg-surface px-3 py-2 text-sm hover:border-primary";
   return (
     <div className="flex flex-wrap gap-2 print:hidden">
       <button type="button" onClick={share} className={btn}>

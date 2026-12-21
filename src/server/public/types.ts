@@ -66,3 +66,6 @@ export type GoneListing = {
 };
 
 export type ListingSort = "newest" | "price_asc" | "price_desc" | "price_m2" | "area_desc";
+
+/** Bod na mapě: jen přibližná (posunutá) poloha, [délka, šířka]. */
+export type MapPin = { slug: string; title: string; price: string; photo: string | null; pin: [number, number] };

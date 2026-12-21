@@ -83,7 +83,7 @@ export function Gallery({ photos, title }: { photos: PublicPhoto[]; title: strin
             <p aria-live="polite">
               {index + 1} / {photos.length}
             </p>
-            <button type="button" onClick={() => dialog.current?.close()} className="cursor-pointer rounded-md px-3 py-2 hover:bg-surface/10">
+            <button type="button" onClick={() => dialog.current?.close()} className="cursor-pointer rounded-full px-3 py-2 hover:bg-surface/10">
               Zavřít ✕
             </button>
           </div>

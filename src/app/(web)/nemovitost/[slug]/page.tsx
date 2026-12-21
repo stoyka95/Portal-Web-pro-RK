@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
+import { Reveal } from "@/components/motion/reveal";
 import { notFound } from "next/navigation";
 import { EnergyLabel, ListingBadges } from "@/components/web/badges";
 import { Breadcrumbs } from "@/components/web/breadcrumbs";
@@ -22,7 +22,8 @@ import {
   ownershipLabel,
 } from "@/lib/labels";
 import { getGoneListing, getPublicListing, publicSlugs, similarListings } from "@/server/public/listings";
-import type { GoneListing, PublicListingDetail } from "@/server/public/types";
+import type { PublicListingDetail } from "@/server/public/types";
+import { GoneListingView } from "@/components/web/gone-listing";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -52,7 +53,7 @@ export default async function Page({ params }: Props) {
   const listing = await getPublicListing(slug);
   if (listing) return <Detail l={listing} />;
   const gone = await getGoneListing(slug);
-  if (gone) return <Gone l={gone} />;
+  if (gone) return <GoneListingView l={gone} />;
   notFound();
 }
 
@@ -60,38 +61,10 @@ function base(offerType: string) {
   return offerType === "rent" ? "/pronajem" : "/prodej";
 }
 
-async function Gone({ l }: { l: GoneListing }) {
-  const similar = await similarListings(l, 3);
-  const verb = l.status === "rented" ? "pronajata" : l.status === "sold" ? "prodána" : "stažena z nabídky";
-  return (
-    <Container className="py-14">
-      <p className="text-sm font-semibold uppercase tracking-wider text-accent">Nabídka skončila</p>
-      <h1 className="mt-2 text-4xl">{l.title}</h1>
-      <p className="mt-3 max-w-prose text-muted">Tato nemovitost už byla {verb}. Podívejte se na podobné nabídky, nebo si nastavte hlídacího psa.</p>
-      <div className="mt-6 flex flex-wrap gap-3">
-        <Link href={`${base(l.offerType)}/${categorySlug[l.category]}`} className={buttonClass("primary")}>
-          {categoryPlural[l.category]} – {offerTypeLabel[l.offerType].toLowerCase()}
-        </Link>
-        <Link href="/hlidaci-pes" className={buttonClass("secondary")}>
-          Nastavit hlídacího psa
-        </Link>
-      </div>
-      {similar.length ? (
-        <section aria-labelledby="podobne" className="mt-16">
-          <h2 id="podobne" className="mb-6 text-3xl">
-            Podobné nabídky
-          </h2>
-          <PropertyGrid items={similar} />
-        </section>
-      ) : null}
-    </Container>
-  );
-}
-
 function Param({ label, value }: { label: string; value: string | null | undefined }) {
   if (!value) return null;
   return (
-    <div className="flex justify-between gap-4 border-b border-line py-2.5 text-sm">
+    <div className="flex justify-between gap-4 border-b border-line py-2.5 text-sm last:border-b-0">
       <dt className="text-muted">{label}</dt>
       <dd className="text-right font-medium">{value}</dd>
     </div>
@@ -107,7 +80,8 @@ async function Detail({ l }: { l: PublicListingDetail }) {
 
   return (
     <>
-      <Container className="py-8">
+      <Container className="pt-6">
+        <div className="card p-4 sm:p-8">
         <Breadcrumbs
           items={[
             { name: "Úvod", href: "/" },
@@ -133,15 +107,16 @@ async function Detail({ l }: { l: PublicListingDetail }) {
         <div className="mt-6">
           <Gallery photos={l.photos} title={l.title} />
         </div>
+        </div>
       </Container>
 
-      <Container className="grid gap-12 pb-8 lg:grid-cols-[minmax(0,1fr)_22rem]">
-        <div className="min-w-0 space-y-12">
-          <section aria-labelledby="cena">
+      <Container className="mt-4 grid gap-4 sm:mt-6 sm:gap-6 lg:grid-cols-[minmax(0,1fr)_23rem]">
+        <div className="min-w-0 space-y-4 sm:space-y-6">
+          <Reveal as="section" aria-labelledby="cena" className="card relative overflow-hidden p-6 sm:p-8">
             <h2 id="cena" className="sr-only">
               Cena
             </h2>
-            <p className="font-serif text-4xl">{formatPrice(l.priceCzk, l.priceNote, l.offerType)}</p>
+            <p className="font-serif text-4xl text-primary sm:text-5xl">{formatPrice(l.priceCzk, l.priceNote, l.offerType)}</p>
             <p className="mt-1 text-sm text-muted">
               {[perM2, l.priceNote && l.priceCzk != null ? l.priceNote : null].filter(Boolean).join(" · ")}
             </p>
@@ -151,11 +126,17 @@ async function Detail({ l }: { l: PublicListingDetail }) {
                 {l.depositCzk ? <>Vratná kauce {formatCzk(l.depositCzk)}.</> : null}
               </p>
             ) : null}
-            <p className="mt-4 text-lg">{listingFacts(l).join(" · ")}</p>
-          </section>
+            <ul className="mt-5 flex flex-wrap gap-2" aria-label="Základní údaje">
+              {listingFacts(l).map((f) => (
+                <li key={f} className="rounded-full bg-surface-muted px-4 py-1.5 text-sm ring-1 ring-line">
+                  {f}
+                </li>
+              ))}
+            </ul>
+          </Reveal>
 
           {l.description ? (
-            <section aria-labelledby="popis">
+            <Reveal as="section" aria-labelledby="popis" className="card p-6 sm:p-8">
               <h2 id="popis" className="mb-4 text-2xl">
                 Popis
               </h2>
@@ -164,11 +145,11 @@ async function Detail({ l }: { l: PublicListingDetail }) {
                   <p key={p.slice(0, 40)}>{p}</p>
                 ))}
               </div>
-            </section>
+            </Reveal>
           ) : null}
 
-          <section aria-labelledby="parametry" className="grid gap-10 md:grid-cols-2">
-            <div>
+          <section aria-labelledby="parametry" className="grid gap-4 sm:gap-6 md:grid-cols-2">
+            <Reveal className="card p-6 sm:p-8">
               <h2 id="parametry" className="mb-3 text-2xl">
                 Parametry
               </h2>
@@ -184,46 +165,46 @@ async function Detail({ l }: { l: PublicListingDetail }) {
                 <Param label="Zvířata" value={l.petsAllowed == null ? null : l.petsAllowed ? "povolena" : "nepovolena"} />
                 <Param label="K dispozici od" value={l.availableFrom ? formatDate(l.availableFrom) : null} />
               </dl>
-            </div>
-            <div className="space-y-8">
+            </Reveal>
+            <div className="space-y-4 sm:space-y-6">
               {l.features.length ? (
-                <div>
+                <Reveal index={1} className="card p-6 sm:p-8">
                   <h2 className="mb-3 text-2xl">Vybavení a příslušenství</h2>
                   <ul className="flex flex-wrap gap-2">
                     {l.features.map((f) => (
-                      <li key={f} className="rounded-full bg-sand px-3 py-1 text-sm">
+                      <li key={f} className="rounded-full bg-sage px-3 py-1 text-sm">
                         {f}
                       </li>
                     ))}
                   </ul>
-                </div>
+                </Reveal>
               ) : null}
               {building ? (
-                <div>
+                <Reveal index={2} className="card p-6 sm:p-8">
                   <h2 className="mb-3 text-2xl">Energetická náročnost</h2>
                   <EnergyLabel energyClass={l.energyClass} note={l.energyNote} />
-                </div>
+                </Reveal>
               ) : null}
             </div>
           </section>
 
           {l.floorplans.length ? (
-            <section aria-labelledby="pudorys">
+            <Reveal as="section" aria-labelledby="pudorys" className="card p-6 sm:p-8">
               <h2 id="pudorys" className="mb-4 text-2xl">
                 Půdorys
               </h2>
               <div className="grid gap-4 sm:grid-cols-2">
                 {l.floorplans.map((f) => (
-                  <div key={f.src} className="relative aspect-[4/3] overflow-hidden rounded-md border border-line bg-surface">
+                  <div key={f.src} className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-surface-muted ring-1 ring-line">
                     <Image src={f.src} alt={f.alt} fill sizes="50vw" className="object-contain" />
                   </div>
                 ))}
               </div>
-            </section>
+            </Reveal>
           ) : null}
 
           {l.priceHistory.length ? (
-            <section aria-labelledby="historie">
+            <Reveal as="section" aria-labelledby="historie" className="card p-6 sm:p-8">
               <h2 id="historie" className="mb-3 text-2xl">
                 Historie ceny
               </h2>
@@ -247,27 +228,29 @@ async function Detail({ l }: { l: PublicListingDetail }) {
                   </tr>
                 </tbody>
               </table>
-            </section>
+            </Reveal>
           ) : null}
 
-          <section aria-labelledby="poloha">
+          <Reveal as="section" aria-labelledby="poloha" className="card p-6 sm:p-8">
             <h2 id="poloha" className="mb-3 text-2xl">
               Poloha
             </h2>
             <p className="text-muted">
               {location}. Přesnou adresu sdělí makléř před prohlídkou. Mapa s přibližnou polohou bude doplněna.
             </p>
-          </section>
+          </Reveal>
 
           {l.offerType === "sale" && l.priceCzk ? <MortgageCalculator price={l.priceCzk} /> : null}
         </div>
 
-        <aside id="zajem" className="lg:sticky lg:top-6 lg:self-start" aria-label="Kontakt na makléře">
-          <div className="rounded-lg border border-line bg-surface p-6 shadow-card">
-            <h2 className="text-xl">Máte zájem?</h2>
+        <aside id="zajem" className="scroll-mt-24 lg:sticky lg:top-24 lg:self-start" aria-label="Kontakt na makléře">
+          <div className="card relative overflow-hidden p-6 sm:p-7">
+            <div className="aurora opacity-[0.08]" aria-hidden="true" />
+            <div className="relative">
+            <h2 className="text-2xl">Máte zájem?</h2>
             {l.broker ? (
               <div className="mt-4 flex items-center gap-4">
-                {l.broker.avatar ? <Image src={l.broker.avatar} alt="" width={64} height={64} className="h-16 w-16 rounded-full bg-sand" /> : null}
+                {l.broker.avatar ? <Image src={l.broker.avatar} alt="" width={64} height={64} className="h-16 w-16 rounded-full bg-sand ring-4 ring-sage" /> : null}
                 <div>
                   <p className="font-semibold">{l.broker.name}</p>
                   {l.broker.position ? <p className="text-sm text-muted">{l.broker.position}</p> : null}
@@ -287,22 +270,23 @@ async function Detail({ l }: { l: PublicListingDetail }) {
               ) : null}
             </div>
             <p className="mt-4 text-xs text-muted">Formulář dotazu a výběr termínu prohlídky přibudou v další etapě.</p>
+            </div>
           </div>
         </aside>
       </Container>
 
       {similar.length ? (
-        <section aria-labelledby="podobne" className="mt-8 bg-surface py-14 print:hidden">
-          <Container>
-            <h2 id="podobne" className="mb-8 text-3xl">
+        <Container className="mt-4 sm:mt-6 print:hidden">
+          <section aria-labelledby="podobne" className="rounded-card bg-sand/70 p-4 sm:p-8">
+            <h2 id="podobne" className="mb-6 text-3xl">
               Podobné nabídky
             </h2>
             <PropertyGrid items={similar} />
-          </Container>
-        </section>
+          </section>
+        </Container>
       ) : null}
 
-      <div className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-surface/95 p-3 backdrop-blur lg:hidden print:hidden">
+      <div className="fixed inset-x-3 bottom-3 z-20 rounded-full border border-line bg-surface/90 p-1.5 shadow-card-hover backdrop-blur lg:hidden print:hidden">
         <a href="#zajem" className={buttonClass("primary", "w-full")}>
           Mám zájem
         </a>

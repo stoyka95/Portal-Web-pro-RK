@@ -1,13 +1,12 @@
 "use client";
 
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { SORTS } from "@/lib/filters";
 
-const SORTS = [
-  { v: "", l: "Nejnovější" },
-  { v: "cena", l: "Cena od nejnižší" },
-  { v: "cena-desc", l: "Cena od nejvyšší" },
-  { v: "cena-m2", l: "Cena za m²" },
-  { v: "plocha", l: "Plocha od největší" },
+const VIEWS = [
+  { v: "", l: "Mřížka" },
+  { v: "seznam", l: "Seznam" },
+  { v: "mapa", l: "Mapa" },
 ];
 
 /** Řazení a přepínač zobrazení. Stav je v URL, takže jde sdílet a funguje zpět. */
@@ -20,33 +19,26 @@ export function ListingControls() {
     const next = new URLSearchParams(params.toString());
     if (value) next.set(key, value);
     else next.delete(key);
-    next.delete("strana");
+    if (key === "razeni") next.delete("strana");
     const qs = next.toString();
-    router.push(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+    router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
   };
 
-  const view = params.get("zobrazeni") === "seznam" ? "seznam" : "";
+  const view = params.get("zobrazeni") ?? "";
   return (
     <div className="flex flex-wrap items-center gap-3">
       <label className="flex items-center gap-2 text-sm">
         <span className="text-muted">Řadit</span>
-        <select
-          value={params.get("razeni") ?? ""}
-          onChange={(e) => update("razeni", e.target.value)}
-          className="rounded-md border border-line bg-surface px-3 py-2"
-        >
+        <select value={params.get("razeni") ?? ""} onChange={(e) => update("razeni", e.target.value)} className="rounded-xl border border-line bg-surface px-3 py-2">
           {SORTS.map((s) => (
-            <option key={s.v} value={s.v}>
-              {s.l}
+            <option key={s.key} value={s.key}>
+              {s.label}
             </option>
           ))}
         </select>
       </label>
-      <div role="group" aria-label="Zobrazení" className="flex overflow-hidden rounded-md border border-line bg-surface text-sm">
-        {[
-          { v: "", l: "Mřížka" },
-          { v: "seznam", l: "Seznam" },
-        ].map((o) => (
+      <div role="group" aria-label="Zobrazení" className="flex overflow-hidden rounded-full border border-line bg-surface-muted p-1 gap-1 [&>button]:rounded-full text-sm">
+        {VIEWS.map((o) => (
           <button
             key={o.v}
             type="button"

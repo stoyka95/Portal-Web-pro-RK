@@ -16,7 +16,7 @@ export function ListingBadges({ listing }: { listing: Pick<PublicListingSummary,
   return (
     <ul className="flex flex-wrap gap-1.5" aria-label="Štítky">
       {items.map((b) => (
-        <li key={b.key} className={`rounded-sm px-2 py-1 text-xs font-semibold ${styles[b.key]}`}>
+        <li key={b.key} className={`rounded-full px-2.5 py-1 text-xs font-semibold shadow-sm ${styles[b.key]}`}>
           {b.label}
         </li>
       ))}
@@ -42,7 +42,7 @@ export function EnergyLabel({ energyClass, note }: { energyClass: string | null;
   return (
     <div className="flex items-center gap-3">
       <span
-        className={`inline-flex h-10 min-w-14 items-center justify-center rounded-sm px-3 font-serif text-xl font-semibold ${energyBg[letter] ?? "bg-energy-g"} ${dark ? "text-ink" : "text-on-primary"}`}
+        className={`inline-flex h-10 min-w-14 items-center justify-center rounded-xl px-3 font-serif text-xl font-semibold ${energyBg[letter] ?? "bg-energy-g"} ${dark ? "text-ink" : "text-on-primary"}`}
         aria-hidden="true"
       >
         {letter}

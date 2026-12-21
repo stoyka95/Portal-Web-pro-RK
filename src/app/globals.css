@@ -4,13 +4,16 @@
 @theme inline {
   --color-bg: var(--rk-bg);
   --color-surface: var(--rk-surface);
+  --color-surface-muted: var(--rk-surface-muted);
   --color-ink: var(--rk-text);
   --color-muted: var(--rk-text-muted);
   --color-primary: var(--rk-primary);
   --color-primary-hover: var(--rk-primary-hover);
+  --color-primary-deep: var(--rk-primary-deep);
   --color-on-primary: var(--rk-on-primary);
   --color-accent: var(--rk-accent);
   --color-on-accent: var(--rk-on-accent);
+  --color-sage: var(--rk-sage);
   --color-sand: var(--rk-sand);
   --color-line: var(--rk-line);
   --color-danger: var(--rk-danger);
@@ -25,9 +28,12 @@
   --radius-sm: var(--rk-radius-sm);
   --radius-md: var(--rk-radius);
   --radius-lg: var(--rk-radius-lg);
+  --radius-card: var(--rk-radius-card);
   --shadow-card: var(--rk-shadow);
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+  --shadow-card-hover: var(--rk-shadow-hover);
+  --ease-rk: var(--rk-ease);
+  --font-sans: var(--font-sans-family), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif-family), ui-serif, Georgia, serif;
 }
 
 @layer base {
@@ -43,8 +49,8 @@
   h2,
   h3 {
     font-family: var(--font-serif);
-    font-weight: 500;
-    letter-spacing: -0.01em;
+    font-weight: 400;
+    letter-spacing: -0.02em;
     text-wrap: balance;
   }
   :focus-visible {
@@ -53,12 +59,156 @@
   }
 }
 
+@layer components {
+  /* Karta – základní stavební prvek každé sekce. */
+  .card {
+    background: var(--rk-surface);
+    border: 1px solid var(--rk-line);
+    border-radius: var(--rk-radius-card);
+    box-shadow: var(--rk-shadow);
+  }
+  .card-hover {
+    transition:
+      transform 400ms var(--rk-ease),
+      box-shadow 400ms var(--rk-ease);
+  }
+  .card-hover:hover,
+  .card-hover:focus-within {
+    transform: translateY(-4px);
+    box-shadow: var(--rk-shadow-hover);
+  }
+
+  /* Odhalení při scrollu. Skryté jen když běží JS (třída js na <html>). */
+  .js .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+      opacity var(--rk-duration) var(--rk-ease),
+      transform var(--rk-duration) var(--rk-ease);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .js .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* Aurora – pohyblivý barevný přechod. */
+  .aurora {
+    position: absolute;
+    inset: -40%;
+    background:
+      radial-gradient(35% 45% at 20% 30%, color-mix(in oklab, var(--rk-aurora-1) 85%, transparent), transparent 70%),
+      radial-gradient(30% 40% at 80% 20%, color-mix(in oklab, var(--rk-aurora-2) 70%, transparent), transparent 70%),
+      radial-gradient(40% 45% at 60% 80%, color-mix(in oklab, var(--rk-aurora-3) 60%, transparent), transparent 70%);
+    filter: blur(40px);
+    animation: rk-aurora 18s ease-in-out infinite alternate;
+    pointer-events: none;
+  }
+
+  /* Marquee – nekonečný pás. Obsah je zdvojený, druhá kopie má aria-hidden. */
+  .marquee {
+    --gap: 1.5rem;
+    display: flex;
+    gap: var(--gap);
+    overflow: hidden;
+    mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  }
+  .marquee-track {
+    display: flex;
+    flex-shrink: 0;
+    gap: var(--gap);
+    min-width: 100%;
+    animation: rk-marquee var(--marquee-duration, 50s) linear infinite;
+  }
+  .marquee:hover .marquee-track,
+  .marquee:focus-within .marquee-track {
+    animation-play-state: paused;
+  }
+
+  /* Shimmer na hlavním tlačítku. */
+  .shimmer {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .shimmer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / 0.28) 50%, transparent 70%);
+    transform: translateX(-100%);
+    animation: rk-shimmer 3.2s var(--rk-ease) infinite;
+  }
+
+  /* 3D náklon řídí klientská komponenta přes --rx / --ry. */
+  .tilt {
+    transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+    transition: transform 300ms var(--rk-ease);
+    transform-style: preserve-3d;
+  }
+
+  .photo-zoom img {
+    transition: transform 700ms var(--rk-ease);
+  }
+  .photo-zoom:hover img,
+  .photo-zoom:focus-within img {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes rk-aurora {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translate3d(6%, -4%, 0) rotate(20deg) scale(1.1);
+  }
+  100% {
+    transform: translate3d(-6%, 5%, 0) rotate(-12deg) scale(1.05);
+  }
+}
+@keyframes rk-marquee {
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+@keyframes rk-shimmer {
+  0%,
+  55% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+  }
+  .marquee {
+    flex-wrap: wrap;
+    mask-image: none;
+  }
+  .marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+  .marquee-track[aria-hidden="true"] {
+    display: none;
+  }
+  .tilt {
+    transform: none !important;
   }
 }

@@ -18,10 +18,10 @@ export function MortgageCalculator({ price }: { price: number }) {
     const n = years * 12;
     return Math.round((principal * m) / (1 - (1 + m) ** -n));
   })() : null;
-  const input = "w-full rounded-md border border-line bg-surface px-3 py-2";
+  const input = "w-full rounded-xl border border-line bg-surface px-3 py-2";
 
   return (
-    <div className="rounded-lg border border-line bg-surface p-5">
+    <div className="card p-6 sm:p-8">
       <h2 className="text-xl">Hypoteční kalkulačka</h2>
       <div className="mt-4 grid gap-4 sm:grid-cols-3">
         <label className="text-sm" htmlFor={`${id}-own`}>

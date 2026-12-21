@@ -1,10 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Inter } from "next/font/google";
+import { DM_Sans, Libre_Baskerville } from "next/font/google";
 import { isDemo, siteUrl } from "@/lib/env";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin", "latin-ext"], variable: "--font-inter", display: "swap" });
-const fraunces = Fraunces({ subsets: ["latin", "latin-ext"], variable: "--font-fraunces", display: "swap" });
+// Písma: nadpisy Libre Baskerville, text DM Sans (obě s plnou českou diakritikou).
+const sans = DM_Sans({ subsets: ["latin", "latin-ext"], variable: "--font-sans-family", display: "swap" });
+const serif = Libre_Baskerville({ subsets: ["latin", "latin-ext"], weight: "variable", variable: "--font-serif-family", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
@@ -14,11 +15,15 @@ export const metadata: Metadata = {
   openGraph: { locale: "cs_CZ", type: "website", siteName: "Dvorek & Klíč Reality" },
 };
 
-export const viewport: Viewport = { themeColor: "#1F4D3A" };
+export const viewport: Viewport = { themeColor: "#F4EFE7" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="cs" className={`${inter.variable} ${fraunces.variable}`}>
+    <html lang="cs" className={`${sans.variable} ${serif.variable}`} suppressHydrationWarning>
+      <head>
+        {/* Animace odhalení se zapínají jen s JavaScriptem; bez něj je obsah vidět hned. */}
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+      </head>
       <body className="min-h-dvh antialiased">{children}</body>
     </html>
   );
