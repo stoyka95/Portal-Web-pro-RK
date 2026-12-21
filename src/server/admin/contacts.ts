@@ -38,8 +38,8 @@ export type ContactListFilters = { q?: string; typ?: string; mine?: boolean; pag
 export async function listContacts(db: AppDb, user: SessionUser, f: ContactListFilters) {
   const where: SQL[] = [contactReadWhere(user), isNull(contacts.anonymizedAt)];
   if (f.mine) where.push(eq(contacts.ownerUserId, user.id));
-  if (f.typ === "majitel") where.push(sql`exists (select 1 from properties p where p.owner_contact_id = ${contacts.id})`);
-  if (f.typ === "zajemce") where.push(sql`(exists (select 1 from demands d where d.contact_id = ${contacts.id}) or exists (select 1 from inquiries i where i.contact_id = ${contacts.id}))`);
+  if (f.typ === "majitel") where.push(sql`exists (select 1 from properties p where p.owner_contact_id = contacts.id)`);
+  if (f.typ === "zajemce") where.push(sql`(exists (select 1 from demands d where d.contact_id = contacts.id) or exists (select 1 from inquiries i where i.contact_id = contacts.id))`);
   if (f.typ === "firma") where.push(eq(contacts.kind, "company"));
   if (f.q) {
     const q = `%${f.q}%`;
@@ -58,8 +58,8 @@ export async function listContacts(db: AppDb, user: SessionUser, f: ContactListF
       email: contacts.email, phone: contacts.phone, city: contacts.city, source: contacts.source, createdAt: contacts.createdAt,
       ownerUserId: contacts.ownerUserId, ownerFirst: appUsers.firstName, ownerLast: appUsers.lastName,
       marketing: contacts.marketingConsentAt,
-      owns: sql<number>`(select count(*)::int from properties p where p.owner_contact_id = ${contacts.id})`,
-      openInquiries: sql<number>`(select count(*)::int from inquiries i where i.contact_id = ${contacts.id} and i.status not in ('won','lost'))`,
+      owns: sql<number>`(select count(*)::int from properties p where p.owner_contact_id = contacts.id)`,
+      openInquiries: sql<number>`(select count(*)::int from inquiries i where i.contact_id = contacts.id and i.status not in ('won','lost'))`,
     })
     .from(contacts)
     .leftJoin(appUsers, eq(appUsers.id, contacts.ownerUserId))

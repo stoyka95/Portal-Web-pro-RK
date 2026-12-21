@@ -1,5 +1,5 @@
 import { relations } from "drizzle-orm/relations";
-import { branches, appUsers, calendarFeeds, contacts, properties, propertyMedia, propertyPriceHistory, demands, inquiries, deals, calendarEvents, tasks, activities, contractTemplates, contracts, contractParties, signatureRequests, signatureEvents, portalPublications, portals, documents, amlChecks, posts, testimonials, auditLog, eventAttendees, portalStatsDaily } from "./schema";
+import { branches, appUsers, calendarFeeds, contacts, properties, propertyMedia, propertyPriceHistory, demands, inquiries, deals, calendarEvents, tasks, activities, contractTemplates, contracts, contractParties, signatureRequests, signatureEvents, portalPublications, portals, documents, amlChecks, posts, testimonials, auditLog, eventAttendees, portalStatsDaily, dealChecklistItems } from "./schema";
 
 export const appUsersRelations = relations(appUsers, ({one, many}) => ({
 	branch: one(branches, {
@@ -28,6 +28,7 @@ export const appUsersRelations = relations(appUsers, ({one, many}) => ({
 	posts: many(posts),
 	testimonials: many(testimonials),
 	auditLogs: many(auditLog),
+	dealChecklistItems: many(dealChecklistItems),
 }));
 
 export const branchesRelations = relations(branches, ({many}) => ({
@@ -152,6 +153,7 @@ export const dealsRelations = relations(deals, ({one, many}) => ({
 	activities: many(activities),
 	contracts: many(contracts),
 	amlChecks: many(amlChecks),
+	dealChecklistItems: many(dealChecklistItems),
 }));
 
 export const calendarEventsRelations = relations(calendarEvents, ({one, many}) => ({
@@ -356,5 +358,16 @@ export const portalStatsDailyRelations = relations(portalStatsDaily, ({one}) => 
 	portalPublication: one(portalPublications, {
 		fields: [portalStatsDaily.publicationId],
 		references: [portalPublications.id]
+	}),
+}));
+
+export const dealChecklistItemsRelations = relations(dealChecklistItems, ({one}) => ({
+	deal: one(deals, {
+		fields: [dealChecklistItems.dealId],
+		references: [deals.id]
+	}),
+	appUser: one(appUsers, {
+		fields: [dealChecklistItems.doneBy],
+		references: [appUsers.id]
 	}),
 }));

@@ -762,6 +762,27 @@ export const portalStatsDaily = pgTable("portal_stats_daily", {
 		}).onDelete("cascade"),
 	primaryKey({ columns: [table.day, table.publicationId], name: "portal_stats_daily_pkey"}),
 ]);
+
+export const dealChecklistItems = pgTable("deal_checklist_items", {
+	dealId: uuid("deal_id").notNull(),
+	item: text().notNull(),
+	doneAt: timestamp("done_at", { withTimezone: true, mode: 'string' }),
+	doneBy: uuid("done_by"),
+	note: text(),
+}, (table) => [
+	foreignKey({
+			columns: [table.dealId],
+			foreignColumns: [deals.id],
+			name: "deal_checklist_items_deal_id_fkey"
+		}).onDelete("cascade"),
+	foreignKey({
+			columns: [table.doneBy],
+			foreignColumns: [appUsers.id],
+			name: "deal_checklist_items_done_by_fkey"
+		}),
+	primaryKey({ columns: [table.dealId, table.item], name: "deal_checklist_items_pkey"}),
+	check("deal_checklist_items_item_check", sql`item = ANY (ARRAY['ownership_extract'::text, 'penb'::text, 'reservation'::text, 'purchase_contract'::text, 'escrow'::text, 'cadastre'::text, 'handover'::text])`),
+]);
 export const publicListings = pgView("public_listings", {	id: uuid(),
 	refCode: text("ref_code"),
 	slug: text(),

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { requireUser } from "@/server/auth/session";
 import { roleLabel } from "@/server/auth/types";
 import { AdminNav } from "@/components/admin/admin-nav";
+import { CommandPalette } from "@/components/admin/command-palette";
 import { NAV_ITEMS } from "@/components/admin/nav-items";
 import { logoutAction } from "@/app/admin/prihlaseni/actions";
 
@@ -26,6 +27,7 @@ async function Shell({ children }: { children: React.ReactNode }) {
           <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-white font-serif text-xs whitespace-nowrap text-primary-deep">D·K</span>
           <span className="font-serif text-lg text-white">Administrace</span>
         </Link>
+        <CommandPalette items={items} />
         <AdminNav items={items} variant="side" />
         <div className="mt-auto space-y-3 rounded-2xl bg-white/5 p-3">
           {userBox}

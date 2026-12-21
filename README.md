@@ -27,6 +27,11 @@ Bez `ADMIN_DEMO_PASSWORD` je administrace vypnutá. Role: admin, makléř, asist
 odpovídají `db/supabase/0002_rls_storage.sql` a vynucuje je serverová vrstva (`src/server/auth/permissions.ts`)
 u každé akce. Nahrané fotky jdou do `storage/media/` (rozhraní `StorageProvider`).
 
+Obchody (pipeline a kontrolní seznam), kalendář (kolize, zpětná vazba, soukromý iCal odkaz
+`/api/kalendar/<token>.ics`), úkoly, párování požadavků s nabídkami a hledání přes Ctrl+K.
+Cron s hlavičkou `Authorization: Bearer $CRON_SECRET`: `/api/cron/pripominky` (připomínky úkolů do fronty
+e-mailů) a `/api/cron/hlidaci-pes`. E-maily se jen zapisují do `email_outbox`, v demu nic neodchází.
+
 ## Příkazy
 
 | Příkaz | Co dělá |
@@ -40,7 +45,7 @@ u každé akce. Nahrané fotky jdou do `storage/media/` (rozhraní `StorageProvi
 
 ```
 src/app/(web)/        veřejný web
-src/app/admin/        administrace (přihlášení, nabídky, poptávky, kontakty)
+src/app/admin/        administrace (přehled, nabídky, poptávky, kontakty, obchody, kalendář, úkoly, párování)
 src/server/           databáze, veřejné dotazy (allow-list sloupců)
 src/server/auth/      přihlášení (AuthProvider), session, matice oprávnění
 src/server/admin/     služby administrace – každá ověřuje oprávnění

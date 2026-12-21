@@ -38,11 +38,11 @@ export async function assertPropertyWrite(db: AppDb, u: SessionUser, propertyId:
 // ── Kontakty: admin a asistentka vše, makléř své + napojené (jen čtení) ───────
 function contactLinkedToBroker(userId: string): SQL {
   return sql`(
-    exists (select 1 from inquiries i where i.contact_id = ${contacts.id} and i.assigned_to = ${userId})
-    or exists (select 1 from deals d where d.broker_id = ${userId} and ${contacts.id} in (d.seller_contact_id, d.buyer_contact_id))
+    exists (select 1 from inquiries i where i.contact_id = contacts.id and i.assigned_to = ${userId})
+    or exists (select 1 from deals d where d.broker_id = ${userId} and contacts.id in (d.seller_contact_id, d.buyer_contact_id))
     or exists (select 1 from event_attendees a join calendar_events e on e.id = a.event_id
-               where a.contact_id = ${contacts.id} and e.broker_id = ${userId})
-    or exists (select 1 from properties p where p.owner_contact_id = ${contacts.id} and p.broker_id = ${userId}))`;
+               where a.contact_id = contacts.id and e.broker_id = ${userId})
+    or exists (select 1 from properties p where p.owner_contact_id = contacts.id and p.broker_id = ${userId}))`;
 }
 
 export function contactReadWhere(u: SessionUser): SQL {
@@ -105,7 +105,7 @@ export async function assertDealAccess(db: AppDb, u: SessionUser, dealId: string
 // ── Smlouvy: admin a asistentka vše, makléř své nebo ze svého obchodu ────────
 export function contractReadWhere(u: SessionUser): SQL {
   if (isStaffAll(u)) return TRUE;
-  return sql`(${contracts.createdBy} = ${u.id} or exists (select 1 from deals d where d.id = ${contracts.dealId} and d.broker_id = ${u.id}))`;
+  return sql`(${contracts.createdBy} = ${u.id} or exists (select 1 from deals d where d.id = contracts.deal_id and d.broker_id = ${u.id}))`;
 }
 
 export async function assertContractAccess(db: AppDb, u: SessionUser, contractId: string) {
@@ -120,7 +120,7 @@ export async function assertContractAccess(db: AppDb, u: SessionUser, contractId
 export function amlReadWhere(u: SessionUser): SQL {
   if (u.role === "admin") return TRUE;
   if (u.role !== "broker") return FALSE;
-  return sql`exists (select 1 from contacts c where c.id = ${amlChecks.contactId} and c.owner_user_id = ${u.id})`;
+  return sql`exists (select 1 from contacts c where c.id = aml_checks.contact_id and c.owner_user_id = ${u.id})`;
 }
 
 export async function assertAmlAccess(db: AppDb, u: SessionUser, amlId: string) {

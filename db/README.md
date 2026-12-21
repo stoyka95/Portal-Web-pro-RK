@@ -3,7 +3,9 @@
 | Soubor | Kde spustit |
 |---|---|
 | `migrations/0001_core.sql` | každý PostgreSQL 15+ i PGlite |
+| `migrations/0003_deal_checklist.sql` | každý PostgreSQL 15+ i PGlite (kontrolní seznam obchodu) |
 | `supabase/0002_rls_storage.sql` | jen Supabase (role, RLS, úložiště) |
+| `supabase/0004_rls_deal_checklist.sql` | jen Supabase, po 0002 a 0003 |
 | `../seed/seed.sql` | po migraci, do prázdné databáze |
 
 Ověřeno: migrace a seed prošly na PostgreSQL 16 a v PGlite 0.6.3. RLS soubor prošel na Postgresu s napodobenými rolemi Supabase (`anon`, `authenticated`, `auth.uid()`); na skutečném Supabase spuštěn nebyl a část pro Storage se při testu přeskočila.
@@ -11,11 +13,11 @@ Ověřeno: migrace a seed prošly na PostgreSQL 16 a v PGlite 0.6.3. RLS soubor 
 ## Lokálně
 ```bash
 createdb rk
-psql -d rk -v ON_ERROR_STOP=1 -f db/migrations/0001_core.sql -f seed/seed.sql
+psql -d rk -v ON_ERROR_STOP=1 -f db/migrations/0001_core.sql -f db/migrations/0003_deal_checklist.sql -f seed/seed.sql
 ```
 
 ## Supabase (až později)
-1. Nový projekt, spustit `0001_core.sql`, pak `0002_rls_storage.sql`.
+1. Nový projekt, spustit `0001_core.sql` a `0003_deal_checklist.sql`, pak `0002_rls_storage.sql` a `0004_rls_deal_checklist.sql`.
 2. Demo data jen do testovacího projektu.
 3. Uživatele založit v Supabase Auth a vyplnit `app_users.auth_user_id`.
 4. Fotky nahrát do bucketu `property-media`, cesty v `property_media.path` přepsat.

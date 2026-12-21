@@ -5,6 +5,7 @@ import path from "node:path";
 export async function readSqlFiles(root = process.cwd()): Promise<string[]> {
   return Promise.all([
     readFile(path.join(root, "db", "migrations", "0001_core.sql"), "utf8"),
+    readFile(path.join(root, "db", "migrations", "0003_deal_checklist.sql"), "utf8"),
     readFile(path.join(root, "seed", "seed.sql"), "utf8"),
   ]);
 }

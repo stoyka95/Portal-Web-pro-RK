@@ -92,9 +92,9 @@ export async function listProperties(db: AppDb, user: SessionUser, f: PropertyLi
       brokerFirst: appUsers.firstName,
       brokerLast: appUsers.lastName,
       updatedAt: properties.updatedAt,
-      photos: sql<number>`(select count(*)::int from property_media m where m.property_id = ${properties.id} and m.kind = 'photo')`,
-      cover: sql<string | null>`(select m.path from property_media m where m.property_id = ${properties.id} and m.kind = 'photo' order by m.is_cover desc, m.position limit 1)`,
-      newInquiries: sql<number>`(select count(*)::int from inquiries i where i.property_id = ${properties.id} and i.status = 'new')`,
+      photos: sql<number>`(select count(*)::int from property_media m where m.property_id = properties.id and m.kind = 'photo')`,
+      cover: sql<string | null>`(select m.path from property_media m where m.property_id = properties.id and m.kind = 'photo' order by m.is_cover desc, m.position limit 1)`,
+      newInquiries: sql<number>`(select count(*)::int from inquiries i where i.property_id = properties.id and i.status = 'new')`,
     })
     .from(properties)
     .leftJoin(appUsers, eq(appUsers.id, properties.brokerId))

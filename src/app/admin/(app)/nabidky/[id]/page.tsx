@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ActionForm } from "@/components/admin/action-form";
+import { dealStageLabel, listDeals, type DealStage } from "@/server/admin/deals";
+import { createDealAction } from "../../obchody/actions";
 import { notFound } from "next/navigation";
 import { getDb } from "@/server/db/client";
 import { requireUser } from "@/server/auth/session";
@@ -75,7 +78,7 @@ export default async function PropertyDetail({ params, searchParams }: { params:
   const { property: p, media, owner, canEdit, transitions, priceHistory } = data;
   const status = p.status as PropertyStatus;
   const isPublic = status === "published" || status === "reserved";
-  const inquiries = await propertyInquiries(db, id);
+  const [inquiries, propertyDeals] = await Promise.all([propertyInquiries(db, id), listDeals(db, user, { propertyId: id })]);
   const tabHref = (key: string) => `/admin/nabidky/${id}${key === "prehled" ? "" : `?tab=${key}`}`;
   const photos = media.filter((m) => m.kind === "photo");
 
@@ -198,6 +201,23 @@ export default async function PropertyDetail({ params, searchParams }: { params:
                 transitions={transitions}
                 checks={status === "preparing" ? await publishChecks(db, id) : null}
               />
+            </Panel>
+            <Panel title="Obchody" actions={<Link href={`/admin/parovani?nabidka=${id}`} className="text-sm font-semibold text-primary hover:underline">Párování →</Link>}>
+              {propertyDeals.length ? (
+                <ul className="mb-3 space-y-1.5 text-sm">
+                  {propertyDeals.map((d) => (
+                    <li key={d.id} className="flex justify-between gap-2">
+                      <Link href={`/admin/obchody/${d.id}`} className="text-primary hover:underline">{d.buyerName ?? "bez kupujícího"}</Link>
+                      <span className="text-muted">{dealStageLabel[d.stage as DealStage] ?? d.stage}</span>
+                    </li>
+                  ))}
+                </ul>
+              ) : <p className="mb-3 text-sm text-muted">K nabídce zatím není obchod.</p>}
+              {canEdit && user.role !== "assistant" ? (
+                <ActionForm action={createDealAction} submitLabel="Založit obchod" pendingLabel="Zakládám…">
+                  <input type="hidden" name="propertyId" value={id} />
+                </ActionForm>
+              ) : null}
             </Panel>
             <Panel title="Náhled jako na webu">
               <div className="pointer-events-none">

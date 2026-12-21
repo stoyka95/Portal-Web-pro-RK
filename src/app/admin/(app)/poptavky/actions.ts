@@ -17,7 +17,7 @@ import {
   viewingFromInquiry,
   viewingSchema,
 } from "@/server/admin/inquiries";
-import { pragueTime } from "@/lib/time";
+import { localToIso } from "@/lib/time";
 
 const touch = (id?: string) => {
   revalidatePath("/admin/poptavky");
@@ -47,14 +47,6 @@ export async function replyInquiryAction(id: string, _prev: ActionResult | null,
     await replyToInquiry(await getDb(), user, id, replySchema.parse(formToObject(fd)));
     touch(id);
   }, "Odpověď je ve frontě k odeslání (v demu se nic neodesílá).");
-}
-
-/** Datum a čas z formuláře (pražský čas) → ISO s posunem. */
-function localToIso(date: unknown, time: unknown): string | null {
-  if (typeof date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
-  const [y, m, d] = date.split("-").map(Number) as [number, number, number];
-  const [hh, mm] = typeof time === "string" && /^\d{2}:\d{2}$/.test(time) ? (time.split(":").map(Number) as [number, number]) : [9, 0];
-  return pragueTime(y, m, d, hh, mm).toISOString();
 }
 
 export async function viewingInquiryAction(id: string, _prev: ActionResult | null, fd: FormData): Promise<ActionResult> {
