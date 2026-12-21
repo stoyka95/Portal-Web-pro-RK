@@ -97,22 +97,27 @@ const praha = add("branches", { id: uuid(), name: "Praha – Karlín", city: "Pr
 const brno = add("branches", { id: uuid(), name: "Brno – Veveří", city: "Brno", address: "Ukázková 4, 602 00 Brno", phone: phone(), email: "brno@example.com" });
 
 const TEAM = [
-  ["admin", "Alžběta", "Dvorská", "Jednatelka", praha],
-  ["broker", "Matěj", "Kliment", "Senior makléř", praha],
-  ["broker", "Nikola", "Vrbová", "Makléřka – byty", praha],
-  ["broker", "Štěpán", "Hruška", "Makléř – domy a pozemky", praha],
-  ["broker", "Adéla", "Sýkorová", "Makléřka – pronájmy", brno],
-  ["broker", "Robert", "Zeman", "Makléř – komerční prostory", brno],
+  ["admin", "Alžběta", "Dvorská", "Jednatelka", praha,
+    "Vede kancelář a u každé smlouvy hlídá detaily, na kterých záleží."],
+  ["broker", "Matěj", "Kliment", "Senior makléř", praha,
+    "Vyjednává klidně a cenu vždy opře o skutečné prodeje v okolí."],
+  ["broker", "Nikola", "Vrbová", "Makléřka – byty", praha,
+    "Pomáhá s prvním bytem i s výměnou za větší, bez zbytečného spěchu."],
+  ["broker", "Štěpán", "Hruška", "Makléř – domy a pozemky", praha,
+    "U domu projde sklep, střechu i územní plán dřív než kupující."],
+  ["broker", "Adéla", "Sýkorová", "Makléřka – pronájmy", brno,
+    "Najde spolehlivé nájemníky a pohlídá smlouvu i předání bytu."],
+  ["broker", "Robert", "Zeman", "Makléř – komerční prostory", brno,
+    "Hledá kanceláře a obchody, které firmě sednou i za pět let."],
   ["assistant", "Denisa", "Malá", "Back office", praha],
   ["assistant", "Kryštof", "Šíma", "Asistent prodeje", brno],
-].map(([role, first, last, position, branch]) =>
+].map(([role, first, last, position, branch, bio = null]) =>
   add("app_users", {
     id: uuid(), branch_id: branch.id, role, first_name: first, last_name: last,
     email: `${ascii(first)}.${ascii(last)}@example.com`, phone: phone(), position,
-    bio: role === "broker"
-      ? `${position}. Pomáhá klientům od prvního ocenění po předání klíčů. (Smyšlený profil.)`
-      : null,
-    avatar_path: `/avatars/${ascii(first)}-${ascii(last)}.svg`, active: true, created_at: at(-700),
+    bio,
+    // Portréty makléřů jsou ilustrační fotky, ostatní mají iniciály.
+    avatar_path: bio ? `/photos/makleri/${ascii(first)}-${ascii(last)}.jpg` : `/avatars/${ascii(first)}-${ascii(last)}.svg`, active: true, created_at: at(-700),
   }),
 );
 const brokers = TEAM.filter((u) => u.role === "broker");
@@ -681,6 +686,7 @@ for (const table of ORDER) {
 }
 await writeFile(path.join(root, "seed/seed.sql"), `${sql}commit;\n`);
 for (const [i, u] of TEAM.entries()) {
+  if (!u.avatar_path.endsWith(".svg")) continue;
   const color = ["#1F4D3A", "#B8643F", "#3E5C76", "#6B5B3E"][i % 4];
   await writeFile(path.join(root, "public", u.avatar_path), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><rect width="96" height="96" rx="48" fill="${color}"/><text x="48" y="59" font-family="Georgia,serif" font-size="32" fill="#FAF7F2" text-anchor="middle">${u.first_name[0]}${u.last_name[0]}</text></svg>\n`);
 }

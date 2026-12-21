@@ -4,6 +4,8 @@ import { categorySlug } from "@/lib/labels";
 import { getAgency, getBranches } from "@/server/public/content";
 import { Arrow, buttonClass } from "./button";
 import { Container } from "./container";
+import { DarkScene } from "./dark-scene";
+import { LogoMark } from "./logo-mark";
 
 const COLUMNS: { title: string; links: { href: string; label: string }[] }[] = [
   {
@@ -50,7 +52,8 @@ export async function SiteFooter() {
   return (
     <footer className="pt-12 pb-3 print:hidden">
       <Container>
-        <div className="overflow-hidden rounded-card bg-primary-deep text-on-primary">
+        <div className="relative isolate overflow-hidden rounded-card bg-primary-deep text-on-primary">
+          <DarkScene />
           {/* Výzva k akci */}
           <div className="flex flex-col gap-4 border-b border-on-primary/10 px-6 py-6 sm:px-10 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-xl">
@@ -74,8 +77,11 @@ export async function SiteFooter() {
           {/* Odkazy a kontakty */}
           <div className="grid grid-cols-2 gap-x-6 gap-y-8 px-6 py-8 sm:grid-cols-3 sm:px-10 lg:grid-cols-[1.4fr_repeat(4,1fr)] lg:gap-6">
             <div className="col-span-2 sm:col-span-3 lg:col-span-1">
-              <p className="font-serif text-xl">
+              <p className="flex items-center gap-3 font-serif text-xl">
+                <LogoMark className="h-10 w-auto" light />
+                <span>
                 Dvorek <span className="text-[#f0a184]">&amp;</span> Klíč
+                </span>
               </p>
               <p className="mt-2 max-w-xs text-[13px] leading-relaxed text-on-primary/70">
                 Prodej a pronájem bytů, domů a pozemků. Každou nemovitost známe osobně a ke každé řekneme i to nepříjemné dřív, než to zjistíte sami.

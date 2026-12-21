@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useMotionValueEvent, useScroll, useTransform } from "motion/react";
 import { useRef, type ReactNode } from "react";
+import { DarkScene } from "./dark-scene";
 
 /**
  * Úvod: dveře do domu. Při načtení se pootevřou, při scrollu se rozšíří přes celou obrazovku.
@@ -19,7 +20,8 @@ export function HeroDoor({ photo, intro, inside }: { photo: string; intro: React
   });
 
   return (
-    <section ref={root} aria-labelledby="hero-nadpis" className="door-hero">
+    <section ref={root} aria-labelledby="hero-nadpis" className="door-hero isolate">
+      <DarkScene />
       <div className="door-stage">
         <div className="door-glow" aria-hidden="true" />
         <div className="door-photo" aria-hidden="true">

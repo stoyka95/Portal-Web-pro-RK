@@ -3,6 +3,7 @@ import { formatPrice } from "@/lib/format";
 import type { PublicListingSummary } from "@/server/public/types";
 import { PhotoMorph } from "@/components/motion/photo-morph";
 import { DetailLink } from "./detail-link";
+import { Glass } from "./glass";
 import { OldPrice } from "./old-price";
 import { listingFacts } from "./property-card";
 
@@ -19,8 +20,8 @@ export function ShowcaseCard({ listing }: { listing: PublicListingSummary }) {
           ) : null}
         </div>
       </PhotoMorph>
-      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-primary-deep/95 via-primary-deep/25 via-55% to-transparent" />
-      <div className="p-6 sm:p-7">
+      <div className="relative isolate m-3 rounded-2xl p-5">
+        <Glass tone="dark" />
         <p className="text-sm opacity-90">{location}</p>
         <h3 className="mt-1 text-2xl leading-tight">
           <DetailLink slug={listing.slug} draggable={false} className="after:absolute after:inset-0 focus-visible:outline-none focus-visible:after:rounded-card focus-visible:after:outline-4 focus-visible:after:-outline-offset-8 focus-visible:after:outline-on-primary">
@@ -28,7 +29,7 @@ export function ShowcaseCard({ listing }: { listing: PublicListingSummary }) {
           </DetailLink>
         </h3>
         <p className="mt-3 text-sm opacity-90">{listingFacts(listing).join(" · ")}</p>
-        <div className="mt-4 border-t border-on-primary/25 pt-4">
+        <div className="mt-3 border-t border-on-primary/25 pt-3">
           <OldPrice listing={listing} light className="text-sm" />
           <p className="font-serif text-2xl">{formatPrice(listing.priceCzk, listing.priceNote, listing.offerType)}</p>
         </div>

@@ -70,6 +70,7 @@ export default async function Page() {
           "@type": "RealEstateAgent",
           name: agency.name,
           url: siteUrl(),
+          logo: `${siteUrl()}/brand/icon-512.png`,
           email: agency.email || undefined,
           location: branches.map((b) => ({ "@type": "Place", name: b.name, address: b.address ?? undefined, telephone: b.phone ?? undefined })),
         }}

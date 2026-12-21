@@ -9,6 +9,7 @@ import { buttonClass } from "@/components/web/button";
 import { Container } from "@/components/web/container";
 import { FavoriteButton } from "@/components/web/favorite-button";
 import { Gallery } from "@/components/web/gallery";
+import { Glass } from "@/components/web/glass";
 import { MortgageCalculator } from "@/components/web/mortgage-calculator";
 import { PropertyGrid, listingFacts } from "@/components/web/property-card";
 import { ShareActions } from "@/components/web/share-actions";
@@ -287,7 +288,7 @@ async function Detail({ l }: { l: PublicListingDetail }) {
             <h2 className="text-2xl">Máte zájem?</h2>
             {l.broker ? (
               <div className="mt-4 flex items-center gap-4">
-                {l.broker.avatar ? <Image src={l.broker.avatar} alt="" width={64} height={64} className="h-16 w-16 rounded-full bg-sand ring-4 ring-sage" /> : null}
+                {l.broker.avatar ? <Image src={l.broker.avatar} alt="" width={64} height={64} className="h-16 w-16 rounded-full bg-sand object-cover object-top ring-4 ring-sage" /> : null}
                 <div>
                   <p className="font-semibold">{l.broker.name}</p>
                   {l.broker.position ? <p className="text-sm text-muted">{l.broker.position}</p> : null}
@@ -325,13 +326,14 @@ async function Detail({ l }: { l: PublicListingDetail }) {
         </Container>
       ) : null}
 
-      <div className="fixed inset-x-3 bottom-3 z-20 flex items-center gap-2 rounded-full border border-line bg-surface/95 p-1.5 pl-5 shadow-card-hover backdrop-blur lg:hidden print:hidden">
+      <div className="fixed inset-x-3 bottom-3 z-20 flex items-center gap-2 isolate rounded-full p-1.5 pl-5 lg:hidden print:hidden">
+        <Glass className="glass-solid" />
         <p className="min-w-0 flex-1 truncate text-sm font-semibold">{formatPrice(l.priceCzk, l.priceNote, l.offerType)}</p>
         {l.broker?.phone ? (
           <a
             href={`tel:${l.broker.phone.replace(/\s/g, "")}`}
             aria-label={`Zavolat makléři ${l.broker.name}`}
-            className="grid size-11 shrink-0 place-items-center rounded-full ring-1 ring-line hover:bg-surface-muted"
+            className="grid size-11 shrink-0 place-items-center rounded-full ring-1 ring-ink/15 hover:bg-ink/5"
           >
             <svg viewBox="0 0 20 20" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
               <path d="M4 3h3l1.5 4-2 1.2a9 9 0 0 0 5.3 5.3l1.2-2 4 1.5v3a1.5 1.5 0 0 1-1.6 1.5A14 14 0 0 1 2.5 4.6 1.5 1.5 0 0 1 4 3z" strokeLinejoin="round" />

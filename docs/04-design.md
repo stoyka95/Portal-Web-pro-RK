@@ -26,6 +26,20 @@ Všechny barvy, písma, zaoblení, stíny a časování patří do `src/design/t
 - Stín karty: dvouvrstvý a měkký; při najetí karta vystoupí o 4 px a stín zesílí.
 - Mezery: mezi kartami 16 px (mobil) / 24 px (desktop), uvnitř karty 24–40 px.
 
+## Logo
+
+- Dům s dvorkem a klíčem, SVG překreslené z dodaného PNG. Tvar je jen v `src/lib/brand-mark.ts`, na webu `LogoMark`, v PDF záhlaví první strany.
+- Na světlém zelený dům a oranžový klíč, na tmavém bílý dům a světlejší klíč.
+- Ikony (favicon, Apple, manifest) vytvoří `npx tsx scripts/brand-icons.ts`; pro 16–48 px je zjednodušená kresba.
+
+## Tekuté sklo
+
+- Vrstva `Glass` (světlá, tmavá, automatická): průhledný tón, rozmazání, světlá horní hrana, vnitřní stín. S `lens` se obraz na okraji láme; jen Chromium s myší a aspoň 8 jádry, jinde je sklo bez lomu.
+- Kde: hlavička, hledání na úvodu, popisky v karuselu (bez lomu), mapa (tlačítko, seznam, karta) a spodní lišta detailu. Obsahové karty zůstávají plné.
+- Malé prvky na fotkách mají `glass-chip` (na dotyku bez rozmazání kvůli plynulosti), štítky `glass-edge`.
+- Rodič skla nesmí mít `filter`, `opacity` ani `clip-path`, jinak sklo přestane rozmazávat. Sklo proto není rodič obsahu, ale vrstva pod ním.
+- Při omezené průhlednosti v systému je sklo plné.
+
 ## Písmo
 
 - Nadpisy: Libre Baskerville; text: DM Sans (obě s plnou českou diakritikou), přes `next/font`.
@@ -34,7 +48,7 @@ Všechny barvy, písma, zaoblení, stíny a časování patří do `src/design/t
 
 ## Rozvržení
 
-- **Hlavička**: plovoucí karta s blur pozadím, přilepená nahoře, odsazená od okraje.
+- **Hlavička**: plovoucí lišta z tekutého skla, přilepená nahoře, odsazená od okraje. Nad tmavou scénou (`DarkScene`) přepne na tmavé sklo se světlým textem.
 - **Úvod**: tmavě zelená scéna s nadpisem, hledáním a „dveřmi do domu“ (fotka v oblouku), které se při scrollu otevřou přes celou obrazovku. Pak karusel vybraných nabídek, rozšiřující se panely kategorií, pás měst, nové nabídky, příběh prodeje, tmavá scéna s balíčky karet (makléři a reference) a články.
 - **Výpis**: filtry v levé kartě, výsledky jako karty; mapa v kartě.
 - **Detail**: galerie v kartě, parametry, popis, energie, historie ceny, poloha a hypotéka jako samostatné karty; makléř v přilepené kartě vpravo.
@@ -52,6 +66,8 @@ Všechny barvy, písma, zaoblení, stíny a časování patří do `src/design/t
 | Dveře do domu | úvodní fotka v oblouku se při načtení pootevře a při scrollu rozšíří na celou obrazovku (`HeroDoor`) |
 | Nadpis po slovech | H1 se složí po slovech (`Words`) |
 | Karta do detailu | fotka z karty se plynule zvětší do hlavní fotky detailu (`PhotoMorph`), detail se přednačte při najetí (`DetailLink`) |
+| Kapka v menu | skleněná kapka klouže za kurzorem a fokusem, cestou se protáhne; jinak stojí na aktuální stránce (`MainNav`) |
+| Mobilní menu | rozvine se z tlačítka, položky naskočí po jedné; zavře ho výběr, klik vedle a Escape (`MobileMenu`) |
 | Karusel nabídek | tažení myší s dojezdem, prst, šipky (`CardCarousel`) |
 | Příběh prodeje | kroky se rozsvěcují podél čáry a fotka v oblouku se mění (`SellStory`) |
 | Balíček karet | horní karta se odhodí tažením nebo šipkou (`CardDeck`) |

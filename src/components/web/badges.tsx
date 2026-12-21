@@ -16,7 +16,7 @@ export function ListingBadges({ listing }: { listing: Pick<PublicListingSummary,
   return (
     <ul className="flex flex-wrap gap-1.5" aria-label="Štítky">
       {items.map((b) => (
-        <li key={b.key} className={`rounded-full px-2.5 py-1 text-xs font-semibold shadow-sm ${styles[b.key]}`}>
+        <li key={b.key} className={`rounded-full px-2.5 py-1 text-xs font-semibold glass-edge ${styles[b.key]}`}>
           {b.label}
         </li>
       ))}

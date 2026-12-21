@@ -1,3 +1,4 @@
+import { LogoMark } from "@/components/web/logo-mark";
 import type { Metadata } from "next";
 import { getDb } from "@/server/db/client";
 import { ownerReportData, verifyReportToken } from "@/server/reports/owner-report";
@@ -48,6 +49,7 @@ export default async function OwnerReportPage({ params }: { params: Promise<{ to
         <main className="mx-auto max-w-4xl space-y-4 px-4 py-10 print:py-0">
           <header className="flex flex-wrap items-end justify-between gap-4">
             <div>
+              <LogoMark className="mb-4 h-11 w-auto text-primary" />
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Report pro majitele · {data.property.refCode}</p>
               <h1 className="mt-1 font-serif text-3xl text-ink">{data.property.title}</h1>
               <p className="mt-1 text-muted">{[data.property.district, data.property.city].filter(Boolean).join(", ")} · období {formatDate(payload.f)} – {formatDate(payload.t)}</p>

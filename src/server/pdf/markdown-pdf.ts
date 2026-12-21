@@ -1,8 +1,9 @@
 import "server-only";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { PDFDocument, rgb, type PDFFont, type PDFPage } from "pdf-lib";
+import { LineCapStyle, PDFDocument, rgb, type PDFFont, type PDFPage } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
+import { MARK } from "@/lib/brand-mark";
 
 const FONT_DIR = path.join(process.cwd(), "assets", "fonts");
 let fonts: Promise<{ regular: Uint8Array; bold: Uint8Array; serif: Uint8Array }> | null = null;
@@ -16,6 +17,8 @@ const loadFonts = () =>
 const A4: [number, number] = [595.28, 841.89];
 const MARGIN = 56;
 const INK = rgb(0.11, 0.13, 0.12);
+const BRAND = rgb(0.1, 0.255, 0.16);
+const KEY = rgb(0.77, 0.32, 0.17);
 const MUTED = rgb(0.42, 0.44, 0.42);
 const MISSING = rgb(0.6, 0.17, 0.05);
 
@@ -31,6 +34,18 @@ function runs(line: string): Run[] {
     else out.push({ text: p, bold: false, missing: false });
   }
   return out;
+}
+
+/** Logo v záhlaví první strany. Vrací výšku. */
+function drawMark(page: PDFPage, x: number, top: number): number {
+  const scale = 40 / 1160;
+  const at = { x: x - 386 * scale, y: top + 505 * scale, scale, borderWidth: MARK.stroke };
+  const { cx, cy, r } = MARK.ring;
+  const ring = `M${cx - r} ${cy}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0Z`;
+  page.drawSvgPath(MARK.house, { ...at, borderColor: BRAND });
+  page.drawSvgPath(ring + MARK.teeth, { ...at, borderColor: KEY });
+  page.drawSvgPath(MARK.shaft, { ...at, borderColor: KEY, borderLineCap: LineCapStyle.Round });
+  return 920 * scale;
 }
 
 /**
@@ -51,6 +66,7 @@ export async function markdownToPdf(markdown: string, meta: { title: string; foo
   let page: PDFPage = doc.addPage(A4);
   let y = A4[1] - MARGIN;
   const width = A4[0] - 2 * MARGIN;
+  y -= drawMark(page, MARGIN, y) + 18;
   const newPage = () => {
     page = doc.addPage(A4);
     y = A4[1] - MARGIN;

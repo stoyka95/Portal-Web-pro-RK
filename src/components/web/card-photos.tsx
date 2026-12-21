@@ -84,7 +84,7 @@ export function CardPhotos({
           <button
             type="button"
             onClick={() => go(index - 1)}
-            className="absolute left-2 top-1/2 z-20 hidden size-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-surface/95 text-ink shadow-card opacity-0 transition-opacity duration-200 group-hover/photos:opacity-100 focus-visible:opacity-100 [@media(hover:hover)]:flex"
+            className="absolute left-2 top-1/2 z-20 hidden size-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full glass-chip text-ink opacity-0 transition-opacity duration-200 group-hover/photos:opacity-100 focus-visible:opacity-100 [@media(hover:hover)]:flex"
             aria-label="Předchozí fotka"
           >
             <svg
@@ -105,7 +105,7 @@ export function CardPhotos({
           <button
             type="button"
             onClick={() => go(index + 1)}
-            className="absolute right-2 top-1/2 z-20 hidden size-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-surface/95 text-ink shadow-card opacity-0 transition-opacity duration-200 group-hover/photos:opacity-100 focus-visible:opacity-100 [@media(hover:hover)]:flex"
+            className="absolute right-2 top-1/2 z-20 hidden size-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full glass-chip text-ink opacity-0 transition-opacity duration-200 group-hover/photos:opacity-100 focus-visible:opacity-100 [@media(hover:hover)]:flex"
             aria-label="Další fotka"
           >
             <svg
@@ -124,7 +124,7 @@ export function CardPhotos({
             </svg>
           </button>
           <p
-            className="absolute right-2 bottom-2 rounded-full bg-ink/65 px-2 py-0.5 text-[11px] font-medium text-surface backdrop-blur-sm"
+            className="absolute right-2 bottom-2 rounded-full glass-chip glass-dark px-2 py-0.5 text-[11px] font-medium text-on-primary"
             aria-live="polite"
           >
             {index + 1} / {photos.length}

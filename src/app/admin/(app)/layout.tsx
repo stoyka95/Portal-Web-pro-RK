@@ -1,3 +1,4 @@
+import { LogoMark } from "@/components/web/logo-mark";
 import { Suspense } from "react";
 import Link from "next/link";
 import { requireUser } from "@/server/auth/session";
@@ -24,7 +25,7 @@ async function Shell({ children }: { children: React.ReactNode }) {
     <div className="lg:grid lg:grid-cols-[248px_1fr]">
       <aside className="sticky top-0 hidden h-dvh flex-col gap-6 bg-primary-deep p-4 lg:flex">
         <Link href="/admin" className="flex items-center gap-2.5 px-2 pt-1">
-          <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-white font-serif text-xs whitespace-nowrap text-primary-deep">D·K</span>
+          <LogoMark className="h-8 w-auto text-white" light />
           <span className="font-serif text-lg text-white">Administrace</span>
         </Link>
         <CommandPalette items={items} />

@@ -7,6 +7,7 @@ import type { GeoJSONSource, Map as MapLibreMap, Marker } from "maplibre-gl";
 import { mapStyle } from "@/lib/map-style";
 import { loadMaplibre } from "@/lib/maplibre";
 import type { MapPin } from "@/server/public/types";
+import { Glass } from "./glass";
 
 type Props = {
   pins: MapPin[];
@@ -157,7 +158,7 @@ export function ListingMap({ pins, total, children }: Props) {
   }, []);
 
   return (
-    <div className="relative h-[calc(100dvh-10rem)] min-h-[30rem] overflow-hidden rounded-card border border-line bg-sand">
+    <div className="relative isolate h-[calc(100dvh-10rem)] min-h-[30rem] overflow-hidden rounded-card border border-line bg-sand">
       <div className="absolute inset-0">
         <div ref={el} className="h-full w-full" role="region" aria-label="Mapa nabídek (přibližné polohy)" />
       </div>
@@ -169,14 +170,15 @@ export function ListingMap({ pins, total, children }: Props) {
         onClick={() => setPanel((v) => !v)}
         aria-expanded={panel}
         aria-controls="mapa-seznam"
-        className="absolute top-3 left-3 z-10 inline-flex cursor-pointer items-center gap-2 rounded-full bg-surface px-4 py-2.5 text-sm font-semibold shadow-card-hover ring-1 ring-line transition-colors hover:bg-surface-muted"
+        className="absolute top-3 left-3 z-10 inline-flex cursor-pointer items-center gap-2 isolate rounded-full px-4 py-2.5 text-sm font-semibold"
       >
+        <Glass lens />
         <svg viewBox="0 0 20 20" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
           <path d="M4 5h12M4 10h12M4 15h12" strokeLinecap="round" />
         </svg>
         {panel ? "Skrýt seznam" : `Seznam (${total})`}
       </button>
-      <p className="pointer-events-none absolute bottom-3 left-1/2 z-10 hidden -translate-x-1/2 rounded-full bg-ink/75 px-3 py-1 text-xs text-white backdrop-blur sm:block">
+      <p className="pointer-events-none absolute bottom-3 left-1/2 z-10 hidden -translate-x-1/2 rounded-full glass-chip glass-dark px-3 py-1 text-xs text-white sm:block">
         Polohy jsou přibližné, přesnou adresu sdělí makléř.
       </p>
 
@@ -184,10 +186,11 @@ export function ListingMap({ pins, total, children }: Props) {
       <aside
         id="mapa-seznam"
         aria-label="Seznam nabídek na mapě"
-        className={`absolute inset-x-0 bottom-0 z-20 flex max-h-[75%] flex-col rounded-t-card bg-surface shadow-card-hover transition-transform duration-300 ease-rk sm:inset-x-auto sm:top-3 sm:bottom-3 sm:left-3 sm:max-h-none sm:w-[24rem] sm:rounded-card ${panel ? "translate-y-0 sm:translate-x-0" : "pointer-events-none translate-y-full sm:translate-x-[calc(-100%-1rem)] sm:translate-y-0"}`}
+        className={`absolute inset-x-0 bottom-0 z-20 flex max-h-[75%] flex-col isolate rounded-t-card transition-transform duration-300 ease-rk sm:inset-x-auto sm:top-3 sm:bottom-3 sm:left-3 sm:max-h-none sm:w-[24rem] sm:rounded-card ${panel ? "translate-y-0 sm:translate-x-0" : "pointer-events-none translate-y-full sm:translate-x-[calc(-100%-1rem)] sm:translate-y-0"}`}
         inert={!panel}
       >
-        <div className="flex items-center justify-between border-b border-line px-5 py-3">
+        <Glass className="glass-solid" />
+        <div className="flex items-center justify-between border-b border-ink/10 px-5 py-3">
           <p className="text-sm font-semibold">
             {total} {total === 1 ? "nabídka" : total >= 2 && total <= 4 ? "nabídky" : "nabídek"}
           </p>
@@ -204,13 +207,14 @@ export function ListingMap({ pins, total, children }: Props) {
       {pin ? (
         <article
           aria-label={pin.title}
-          className="absolute inset-x-3 bottom-3 z-30 flex overflow-hidden rounded-2xl bg-surface shadow-card-hover ring-1 ring-line sm:inset-x-auto sm:right-14 sm:bottom-auto sm:top-3 sm:w-[22rem] sm:flex-col"
+          className="absolute inset-x-3 bottom-3 isolate z-30 flex rounded-card p-2 sm:inset-x-auto sm:right-14 sm:bottom-auto sm:top-3 sm:w-[22rem] sm:flex-col"
         >
-          <Link href={`/nemovitost/${pin.slug}`} className="relative block w-32 shrink-0 bg-sand sm:aspect-[16/10] sm:w-full">
+          <Glass lens className="glass-solid" />
+          <Link href={`/nemovitost/${pin.slug}`} className="relative block w-32 shrink-0 overflow-hidden rounded-2xl bg-sand sm:aspect-[16/10] sm:w-full">
             {pin.photo ? <Image src={pin.photo} alt="" fill sizes="(min-width: 640px) 352px, 128px" className="object-cover" /> : null}
             {pin.reserved ? <span className="absolute top-2 left-2 rounded-full bg-accent-strong px-2 py-0.5 text-xs font-semibold text-on-accent">Rezervováno</span> : null}
           </Link>
-          <div className="min-w-0 flex-1 p-4">
+          <div className="min-w-0 flex-1 p-3">
             <p className="text-lg font-semibold tracking-tight">{pin.price}</p>
             <h3 className="mt-0.5 line-clamp-2 font-sans text-sm font-medium tracking-normal">
               <Link href={`/nemovitost/${pin.slug}`} className="hover:text-primary">
@@ -229,7 +233,7 @@ export function ListingMap({ pins, total, children }: Props) {
             type="button"
             onClick={() => setSelected(null)}
             aria-label="Zavřít kartu"
-            className="absolute top-2 right-2 grid size-8 cursor-pointer place-items-center rounded-full bg-surface/90 shadow-card backdrop-blur hover:bg-surface"
+            className="absolute top-4 right-4 grid size-8 cursor-pointer place-items-center rounded-full glass-chip"
           >
             <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
               <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />

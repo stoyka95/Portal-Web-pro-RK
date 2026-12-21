@@ -1,3 +1,4 @@
+import { LogoMark } from "@/components/web/logo-mark";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { redirect } from "next/navigation";
@@ -23,7 +24,7 @@ export default function LoginPage(props: { searchParams: Promise<{ next?: string
     <main className="mx-auto flex min-h-[80dvh] max-w-md flex-col justify-center px-4 py-10">
       <div className="rounded-[28px] border border-line bg-surface p-6 shadow-[var(--rk-shadow)] sm:p-8">
         <div className="mb-6 flex items-center gap-3">
-          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-primary font-serif text-sm whitespace-nowrap text-on-primary">D·K</span>
+          <LogoMark className="h-11 w-auto text-primary" />
           <div>
             <h1 className="font-serif text-2xl text-ink">Administrace</h1>
             <p className="text-sm text-muted">Dvorek & Klíč Reality</p>

@@ -268,13 +268,6 @@
     transform: scale(1.08);
   }
 
-  /* 3D náklon řídí klientská komponenta přes --rx / --ry. */
-  .tilt {
-    transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
-    transition: transform 300ms var(--rk-ease);
-    transform-style: preserve-3d;
-  }
-
   /* Jemné přiblížení jen u právě viditelné fotky; každý snímek má vlastní ořez. */
   .photo-zoom img {
     transition: transform 900ms var(--rk-ease);
@@ -402,6 +395,243 @@
     --door-w: min(36cqw, 31rem);
     --door-r: max(2.5rem, calc((100cqw - 80rem) / 2 + 2rem));
     --door-shift: 13%;
+  }
+}
+
+/*
+ * Tekuté sklo. .glass je vrstva pod obsahem (komponenta Glass), .glass-chip malý prvek na fotce,
+ * .glass-edge jen skleněná hrana na plné barvě. Lom na okraji (--glass-lens) dodává Glass v Chromiu.
+ * Rozmazání mají jen plochy, kterých je na stránce pár; malé prvky na dotyku jsou bez něj kvůli plynulosti.
+ */
+.glass,
+.glass-chip {
+  --glass-tint: rgb(255 255 255 / 0.72);
+  --glass-shine: rgb(255 255 255 / 0.95);
+  --glass-rim: rgb(255 255 255 / 0.55);
+  --glass-line: rgb(17 20 19 / 0.1);
+  --glass-shade: rgb(17 20 19 / 0.1);
+  --glass-tone: saturate(1.7) brightness(1.08);
+}
+.glass-dark,
+html[data-over-dark] .glass-auto,
+html:not([data-tone-ready]):has(.door-hero) .glass-auto {
+  --glass-tint: rgb(10 36 25 / 0.5);
+  --glass-shine: rgb(255 255 255 / 0.5);
+  --glass-rim: rgb(255 255 255 / 0.16);
+  --glass-line: rgb(255 255 255 / 0.12);
+  --glass-shade: rgb(0 0 0 / 0.28);
+  --glass-tone: saturate(1.5) brightness(0.62);
+}
+.glass-solid {
+  --glass-tint: rgb(255 255 255 / 0.8);
+}
+.glass {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background-color: var(--glass-tint);
+  background-image: linear-gradient(170deg, rgb(255 255 255 / 0.22), transparent 45%);
+  -webkit-backdrop-filter: blur(14px) var(--glass-tone);
+  backdrop-filter: blur(14px) var(--glass-tone);
+  box-shadow:
+    0 0 0 1px var(--glass-line),
+    inset 0 1.5px 1px -0.5px var(--glass-shine),
+    inset 1px 0 1px -0.5px var(--glass-rim),
+    inset -1px 0 1px -0.5px var(--glass-rim),
+    inset 0 -1px 1px -0.5px var(--glass-rim),
+    inset 0 -10px 16px -12px var(--glass-shade),
+    0 1px 2px rgb(17 20 19 / 0.06),
+    0 16px 36px -16px rgb(17 20 19 / 0.3);
+  transition: background-color 350ms var(--rk-ease);
+}
+.glass[style*="--glass-lens"] {
+  backdrop-filter: blur(5px) var(--glass-lens) var(--glass-tone);
+}
+.glass-chip {
+  background-color: rgb(255 255 255 / 0.86);
+  box-shadow:
+    inset 0 1.5px 1px -0.5px var(--glass-shine),
+    inset 0 -6px 10px -8px var(--glass-shade),
+    0 4px 12px -4px rgb(17 20 19 / 0.35);
+}
+.glass-chip.glass-dark {
+  background-color: rgb(10 36 25 / 0.74);
+}
+@media (hover: hover) {
+  .glass-chip {
+    background-color: rgb(255 255 255 / 0.66);
+    backdrop-filter: blur(8px) saturate(1.6) brightness(1.1);
+  }
+  .glass-chip.glass-dark {
+    background-color: rgb(10 36 25 / 0.55);
+    backdrop-filter: blur(8px) saturate(1.5) brightness(0.7);
+  }
+  button.glass-chip:hover {
+    background-color: rgb(255 255 255 / 0.92);
+  }
+}
+.glass-edge {
+  box-shadow:
+    inset 0 1.5px 1px -0.5px rgb(255 255 255 / 0.5),
+    inset 0 -5px 8px -6px rgb(0 0 0 / 0.25),
+    0 3px 10px -4px rgb(17 20 19 / 0.35);
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass,
+  .glass-chip {
+    --glass-tint: var(--rk-surface);
+    background-color: var(--glass-tint) !important;
+    backdrop-filter: none !important;
+  }
+  .glass-dark,
+  html[data-over-dark] .glass-auto,
+  html:not([data-tone-ready]):has(.door-hero) .glass-auto {
+    --glass-tint: var(--rk-primary-deep);
+  }
+}
+@media print {
+  .glass {
+    display: none;
+  }
+}
+
+/* Pole na skle. */
+.rk-input-glass {
+  border-color: rgb(255 255 255 / 0.5);
+  background-color: rgb(255 255 255 / 0.97);
+}
+
+/* Hlavička: na tmavé scéně světlý text, jinde tmavý. */
+.site-header {
+  color: var(--rk-text);
+  transition: color 350ms var(--rk-ease);
+}
+.site-header .logo {
+  transition: color 350ms var(--rk-ease);
+}
+html[data-over-dark] .site-header,
+html:not([data-tone-ready]):has(.door-hero) .site-header {
+  --drop: rgb(255 255 255 / 0.16);
+  --drop-shine: rgb(255 255 255 / 0.55);
+  color: var(--rk-on-primary);
+  .logo {
+    color: inherit;
+  }
+  .logo-amp {
+    color: #e3a07f;
+  }
+  .logo-key {
+    stroke: #ee8a63;
+  }
+}
+.nav-icon {
+  transition: background-color 200ms;
+}
+.nav-icon:hover {
+  background: var(--drop, rgb(15 81 50 / 0.1));
+}
+
+/* Kapka v menu: přední hrana vyrazí dřív než zadní, proto se cestou protáhne. */
+.nav-drop {
+  position: absolute;
+  inset-block: 0;
+  border-radius: 999px;
+  background: var(--drop, rgb(15 81 50 / 0.1));
+  box-shadow:
+    inset 0 1.5px 1px -0.5px var(--drop-shine, #fff),
+    inset 0 -6px 10px -8px rgb(0 0 0 / 0.25),
+    0 4px 10px -6px rgb(17 20 19 / 0.4);
+  opacity: 0;
+  --lead: 260ms cubic-bezier(0.3, 0.9, 0.3, 1);
+  --trail: 480ms cubic-bezier(0.3, 1.25, 0.5, 1);
+  transition:
+    left var(--trail),
+    right var(--lead),
+    opacity 200ms,
+    background-color 350ms;
+}
+.nav-drop[data-dir="left"] {
+  transition:
+    left var(--lead),
+    right var(--trail),
+    opacity 200ms,
+    background-color 350ms;
+}
+.nav-drop[data-still] {
+  transition: opacity 200ms;
+}
+.nav-drop[data-shown] {
+  opacity: 1;
+}
+
+/* Mobilní menu se rozvine z tlačítka a položky naskočí po jedné. */
+.menu-icon {
+  position: relative;
+  width: 1rem;
+  height: 0.625rem;
+}
+.menu-icon::before,
+.menu-icon::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform 350ms var(--rk-ease);
+}
+.menu-icon::before {
+  top: 0;
+}
+.menu-icon::after {
+  bottom: 0;
+}
+details[open] > summary .menu-icon::before {
+  transform: translateY(4px) rotate(45deg);
+}
+details[open] > summary .menu-icon::after {
+  transform: translateY(-4px) rotate(-45deg);
+}
+/* Ořez je na skle a na seznamu zvlášť: na společném rodiči by sklo přestalo rozmazávat stránku. */
+.mobile-panel > * {
+  clip-path: inset(0 0 calc(100% - 3rem) calc(100% - 7rem) round 1.5rem);
+  opacity: 0;
+  transition:
+    clip-path 260ms var(--rk-ease),
+    opacity 200ms 40ms;
+}
+.mobile-menu::details-content {
+  transition: content-visibility 260ms allow-discrete;
+}
+.mobile-menu[open] .mobile-panel > * {
+  clip-path: inset(-3rem -3rem -4rem -3rem round 1.5rem);
+  opacity: 1;
+  transition:
+    clip-path 480ms var(--rk-ease),
+    opacity 120ms;
+}
+@starting-style {
+  .mobile-menu[open] .mobile-panel > * {
+    clip-path: inset(0 0 calc(100% - 3rem) calc(100% - 7rem) round 1.5rem);
+    opacity: 0;
+  }
+}
+.mobile-menu[open] .mobile-panel li {
+  animation: rk-menu-item 380ms var(--rk-ease) calc(60ms + var(--i) * 35ms) both;
+}
+@keyframes rk-menu-item {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+/* Hledání na počítači přesahuje přes hranu dveří, takže přes sklo prosvítá fotka. */
+@media (min-width: 64rem) {
+  .door-search {
+    width: calc(100cqw - 2 * var(--door-r) - var(--door-w) + 5.5rem);
   }
 }
 
@@ -602,9 +832,6 @@
   }
   .marquee-track[aria-hidden="true"] {
     display: none;
-  }
-  .tilt {
-    transform: none !important;
   }
 }
 

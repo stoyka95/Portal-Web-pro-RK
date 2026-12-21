@@ -5,6 +5,7 @@ import { Reveal } from "@/components/motion/reveal";
 import { Words } from "@/components/motion/words";
 import { CardCarousel } from "@/components/web/card-carousel";
 import { CardDeck } from "@/components/web/card-deck";
+import { DarkScene } from "@/components/web/dark-scene";
 import { HeroDoor } from "@/components/web/hero-door";
 import { SellStory } from "@/components/web/sell-story";
 import { ShowcaseCard } from "@/components/web/showcase-card";
@@ -117,7 +118,7 @@ export default async function HomePage() {
                 <Words text="Domov, který sedí. Prodej, který dává smysl." delay={200} />
               </h1>
               <p className="mt-5 max-w-md text-base opacity-85 sm:text-lg">Realitní kancelář pro Prahu, Brno a okolí.</p>
-              <div className="mt-7">
+              <div className="door-search mt-7">
                 <HeroSearch cities={cities} />
               </div>
             </div>
@@ -243,7 +244,8 @@ export default async function HomePage() {
         </section>
       </Container>
 
-      <section aria-label="Lidé a reference" className="mt-20 bg-primary-deep py-20 text-on-primary sm:mt-32 sm:py-28">
+      <section aria-label="Lidé a reference" className="relative isolate mt-20 bg-primary-deep py-20 text-on-primary sm:mt-32 sm:py-28">
+        <DarkScene />
         <Container>
           <div className="grid gap-20 px-2 lg:grid-cols-2 lg:gap-24 lg:px-0">
             <div>
@@ -339,15 +341,18 @@ export default async function HomePage() {
 
 function BrokerCard({ broker }: { broker: TeamMember }) {
   return (
-    <article className="flex h-full flex-col rounded-card border border-primary-deep/15 bg-surface p-7 text-ink shadow-[0_-6px_24px_-10px_rgb(10_36_25/0.35)] sm:p-9">
-      {broker.avatar ? (
-        <Image src={broker.avatar} alt="" width={176} height={176} draggable={false} className="size-36 rounded-full bg-sand object-cover sm:size-44" />
-      ) : null}
-      <h3 className="mt-auto text-2xl sm:text-3xl">{broker.name}</h3>
-      <p className="mt-1 text-muted">{broker.position}</p>
-      <Link href={`/makleri/${broker.slug}`} className="mt-4 self-start font-semibold text-primary underline-offset-4 hover:underline">
-        Profil a nabídky
-      </Link>
+    <article className="grid h-full grid-cols-[1.1fr_1fr] gap-4 rounded-card border border-primary-deep/15 bg-surface p-3 text-ink shadow-[0_-6px_24px_-10px_rgb(10_36_25/0.35)] sm:gap-6">
+      <div className="relative overflow-hidden rounded-2xl bg-sand">
+        {broker.avatar ? <Image src={broker.avatar} alt="" fill sizes="(min-width: 640px) 240px, 50vw" draggable={false} className="object-cover object-top" /> : null}
+      </div>
+      <div className="flex min-w-0 flex-col py-4 pr-2 sm:py-5 sm:pr-4">
+        <h3 className="text-xl leading-tight sm:text-2xl">{broker.name}</h3>
+        <p className="mt-1 text-sm text-muted">{broker.position}</p>
+        {broker.bio ? <p className="mt-4 text-sm leading-relaxed">{broker.bio}</p> : null}
+        <Link href={`/makleri/${broker.slug}`} className="mt-auto self-start pt-4 text-sm font-semibold text-primary underline-offset-4 hover:underline">
+          Profil a nabídky
+        </Link>
+      </div>
     </article>
   );
 }

@@ -37,7 +37,7 @@ export default async function Page({ params }: Props) {
             {m.bio ? <p className="mt-2">{m.bio}</p> : null}
           </>
         }
-        aside={m.avatar ? <Image src={m.avatar} alt="" width={176} height={176} priority className="size-36 rounded-full bg-sand ring-8 ring-sage sm:size-44" /> : null}
+        aside={m.avatar ? <Image src={m.avatar} alt="" width={320} height={400} priority className="aspect-[4/5] w-52 rounded-t-[9rem] rounded-b-3xl bg-sand object-cover object-top sm:w-64 lg:w-72" /> : null}
       >
         <div className="mt-6 flex flex-wrap gap-2">
           {m.phone ? (

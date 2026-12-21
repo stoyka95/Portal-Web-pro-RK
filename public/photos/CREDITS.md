@@ -100,3 +100,12 @@ Licence: https://unsplash.com/license
 - kancelar/photo-1780639681636-d5e1878d567e.jpg — HYEWON HWANG (Unsplash)
 - kancelar/photo-1579487785973-74d2ca7abdd5.jpg — Jose Losada (Unsplash)
 - kancelar/photo-1780639681568-0e71735c3d27.jpg — HYEWON HWANG (Unsplash)
+
+Portréty makléřů (ilustrační, lidé na fotkách s ukázkou nesouvisí; jména autorů zatím nedohledána):
+
+- makleri/alzbeta-dvorska.jpg — photo-1573497019940-1c28c88b4f3e (Unsplash)
+- makleri/matej-kliment.jpg — photo-1560250097-0b93528c311a (Unsplash)
+- makleri/nikola-vrbova.jpg — photo-1573496359142-b8d87734a5a2 (Unsplash)
+- makleri/stepan-hruska.jpg — photo-1472099645785-5658abf4ff4e (Unsplash)
+- makleri/adela-sykorova.jpg — photo-1594744803329-e58b31de8bf5 (Unsplash)
+- makleri/robert-zeman.jpg — photo-1556157382-97eda2d62296 (Unsplash)
