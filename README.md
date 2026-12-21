@@ -32,6 +32,12 @@ Obchody (pipeline a kontrolní seznam), kalendář (kolize, zpětná vazba, souk
 Cron s hlavičkou `Authorization: Bearer $CRON_SECRET`: `/api/cron/pripominky` (připomínky úkolů do fronty
 e-mailů) a `/api/cron/hlidaci-pes`. E-maily se jen zapisují do `email_outbox`, v demu nic neodchází.
 
+Smlouvy: šablona → předvyplnění z obchodu → kontrola → připraveno → podpis. Podpis jde přes rozhraní
+`SignatureProvider` (`src/integrations/signature/`); v této instalaci je jen mock s tlačítky „simulovat
+podpis / odmítnutí“, který posílá podepsaný webhook na `/api/podpisy/mock`. Události se ukládají do
+`signature_events` s unikátním klíčem, takže opakované doručení nic nezmění. Podepsané PDF se uloží do
+dokumentů. PDF se generuje přes `pdf-lib` s písmy DM Sans a Libre Baskerville (`assets/fonts`, licence OFL).
+
 ## Příkazy
 
 | Příkaz | Co dělá |
@@ -45,7 +51,7 @@ e-mailů) a `/api/cron/hlidaci-pes`. E-maily se jen zapisují do `email_outbox`,
 
 ```
 src/app/(web)/        veřejný web
-src/app/admin/        administrace (přehled, nabídky, poptávky, kontakty, obchody, kalendář, úkoly, párování)
+src/app/admin/        administrace (přehled, nabídky, poptávky, kontakty, obchody, kalendář, úkoly, párování, smlouvy, dokumenty)
 src/server/           databáze, veřejné dotazy (allow-list sloupců)
 src/server/auth/      přihlášení (AuthProvider), session, matice oprávnění
 src/server/admin/     služby administrace – každá ověřuje oprávnění

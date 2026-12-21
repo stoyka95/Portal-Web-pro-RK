@@ -142,7 +142,7 @@ export default async function DealDetail({ params }: { params: Promise<{ id: str
             </Panel>
           )}
 
-          <Panel title="Smlouvy">
+          <Panel title="Smlouvy" actions={canWrite || user.role === "assistant" ? <Link href={`/admin/smlouvy?obchod=${id}`} className="text-sm font-semibold text-primary hover:underline">+ Nová</Link> : null}>
             {data.contracts.length === 0 ? <p className="text-sm text-muted">Žádné smlouvy.</p> : (
               <ul className="space-y-1.5 text-sm">
                 {data.contracts.map((c) => (
