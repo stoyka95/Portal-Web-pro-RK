@@ -1,0 +1,33 @@
+/*
+ * Designové tokeny – jediné místo pro barvy, písma, zaoblení a stíny.
+ * Výměnou hodnot zde se změní styl webu i administrace (docs/04-design.md).
+ */
+:root {
+  --rk-bg: #faf7f2;
+  --rk-surface: #ffffff;
+  --rk-text: #1d211f;
+  --rk-text-muted: #5f665f;
+  --rk-primary: #1f4d3a;
+  --rk-primary-hover: #173b2c;
+  --rk-on-primary: #ffffff;
+  --rk-accent: #a4532f;
+  --rk-on-accent: #ffffff;
+  --rk-sand: #e8dfd0;
+  --rk-line: #e3ddd2;
+  --rk-danger: #a12a2a;
+  --rk-success: #1f6b45;
+
+  --rk-radius-sm: 6px;
+  --rk-radius: 10px;
+  --rk-radius-lg: 18px;
+  --rk-shadow: 0 1px 2px rgb(29 33 31 / 0.06), 0 4px 16px rgb(29 33 31 / 0.06);
+
+  /* Energetické štítky A–G (barva vždy doplněná písmenem). */
+  --rk-energy-a: #1f7a3a;
+  --rk-energy-b: #4f9a35;
+  --rk-energy-c: #9bb42c;
+  --rk-energy-d: #d9b51f;
+  --rk-energy-e: #e08a1e;
+  --rk-energy-f: #d0561c;
+  --rk-energy-g: #b3261e;
+}

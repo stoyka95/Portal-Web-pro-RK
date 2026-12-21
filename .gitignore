@@ -1,7 +1,31 @@
-node_modules/
+# závislosti
+/node_modules
+.pnp
+.pnp.*
+
+# build a testy
+/.next/
+/out/
+/build
+/coverage
+/test-results/
+/playwright-report/
+*.tsbuildinfo
+next-env.d.ts
+
+# prostředí – do gitu jen .env.example
 .env*
 !.env.example
-.next/
+
+# lokální databáze (PGlite) a soukromé úložiště
+/.data/
+/storage/
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.vercel
 
 # Fotky se stahují skriptem scripts/download-photos.mjs
 public/photos/**/*.jpg

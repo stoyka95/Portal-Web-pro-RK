@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import "../design/tokens.css";
+
+@theme inline {
+  --color-bg: var(--rk-bg);
+  --color-surface: var(--rk-surface);
+  --color-ink: var(--rk-text);
+  --color-muted: var(--rk-text-muted);
+  --color-primary: var(--rk-primary);
+  --color-primary-hover: var(--rk-primary-hover);
+  --color-on-primary: var(--rk-on-primary);
+  --color-accent: var(--rk-accent);
+  --color-on-accent: var(--rk-on-accent);
+  --color-sand: var(--rk-sand);
+  --color-line: var(--rk-line);
+  --color-danger: var(--rk-danger);
+  --color-success: var(--rk-success);
+  --color-energy-a: var(--rk-energy-a);
+  --color-energy-b: var(--rk-energy-b);
+  --color-energy-c: var(--rk-energy-c);
+  --color-energy-d: var(--rk-energy-d);
+  --color-energy-e: var(--rk-energy-e);
+  --color-energy-f: var(--rk-energy-f);
+  --color-energy-g: var(--rk-energy-g);
+  --radius-sm: var(--rk-radius-sm);
+  --radius-md: var(--rk-radius);
+  --radius-lg: var(--rk-radius-lg);
+  --shadow-card: var(--rk-shadow);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--rk-bg);
+    color: var(--rk-text);
+    font-family: var(--font-sans);
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 2px solid var(--rk-primary);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
